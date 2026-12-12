@@ -1,0 +1,16 @@
+"trial","time","at_risk_control","at_risk_treated","events_control","events_treated","events_after"
+"IMvigor211, OS",2,273,274,28,41,388
+"IMvigor211, OS",6,188,198,73,62,234
+"IMvigor211, OS",12,93,122,73,62,71
+"CheckMate 057, OS",2,264,259,28,37,358
+"CheckMate 057, OS",6,194,194,67,46,229
+"CheckMate 057, OS",12,111,145,80,53,97
+"CheckMate 057, PFS",2,221,197,82,101,344
+"CheckMate 057, PFS",6,87,82,81,42,118
+"CheckMate 057, PFS",12,18,46,34,20,22
+"KEYNOTE-024, PFS",2,120,125,31,32,139
+"KEYNOTE-024, PFS",6,70,89,46,17,62
+"KEYNOTE-024, PFS",12,9,22,9,5,5
+"CheckMate 017, OS",2,116,124,17,14,168
+"CheckMate 017, OS",6,68,86,44,32,83
+"CheckMate 017, OS",12,30,52,24,20,18

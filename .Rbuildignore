@@ -1,0 +1,6 @@
+^analysis$
+^LICENSE$
+^\.gitignore$
+^README\.md$
+^.*\.Rproj$
+^\.Rproj\.user$

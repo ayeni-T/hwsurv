@@ -1,0 +1,10 @@
+.Rproj.user/
+.Rhistory
+.RData
+.DS_Store
+*.Rcheck/
+hwsurv_*.tar.gz
+analysis/logs/
+analysis/sim_out/
+analysis/sim_v2_out/
+*.rds

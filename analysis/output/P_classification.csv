@@ -1,0 +1,779 @@
+"exp","cell","scen","n","label","method","rule","true_pattern","R","correct","wrong","inconclusive","mcse_wrong"
+"III",23,"S1",300,"","Cox-PW","pattern_box","boundary",1000,0,0,1,0
+"III",24,"S2",300,"","Cox-PW","pattern_box","decreasing",1000,0.005,0.004,0.991,0.00199599599197994
+"III",25,"S3",300,"","Cox-PW","pattern_box","decreasing",1000,0,0.002,0.998,0.00141279864099595
+"III",26,"S4",300,"","Cox-PW","pattern_box","increasing",1000,0.001,0,0.999,0
+"III",27,"S5",300,"","Cox-PW","pattern_box","decreasing",1000,0.004,0.001,0.995,0.000999499874937461
+"III",28,"S6",300,"","Cox-PW","pattern_box","decreasing",1000,0.004,0.003,0.993,0.00172945077987204
+"III",29,"N0",300,"","Cox-PW","pattern_box","boundary",1000,0,0,1,0
+"III",30,"N1",300,"","Cox-PW","pattern_box","intermediate minimum",1000,0.669,0,0.331,0
+"III",31,"N2",300,"","Cox-PW","pattern_box","intermediate maximum",1000,0.118,0,0.882,0
+"III",32,"N3",300,"","Cox-PW","pattern_box","intermediate minimum",1000,0.768,0,0.232,0
+"III",33,"N4",300,"","Cox-PW","pattern_box","intermediate minimum",1000,0.07,0,0.93,0
+"III",34,"N5",300,"","Cox-PW","pattern_box","intermediate minimum",1000,0.091,0,0.909,0
+"III",35,"S1",600,"","Cox-PW","pattern_box","boundary",1000,0,0,1,0
+"III",36,"S2",600,"","Cox-PW","pattern_box","decreasing",1000,0.02,0.004,0.976,0.00199599599197994
+"III",37,"S3",600,"","Cox-PW","pattern_box","decreasing",1000,0.004,0.003,0.993,0.00172945077987204
+"III",38,"S4",600,"","Cox-PW","pattern_box","increasing",1000,0.001,0.001,0.998,0.000999499874937461
+"III",39,"S5",600,"","Cox-PW","pattern_box","decreasing",1000,0.012,0.003,0.985,0.00172945077987204
+"III",40,"S6",600,"","Cox-PW","pattern_box","decreasing",1000,0.013,0.001,0.986,0.000999499874937461
+"III",41,"N0",600,"","Cox-PW","pattern_box","boundary",1000,0,0.001,0.999,0.000999499874937461
+"III",42,"N1",600,"","Cox-PW","pattern_box","intermediate minimum",1000,0.966,0,0.034,0
+"III",43,"N2",600,"","Cox-PW","pattern_box","intermediate maximum",1000,0.409,0,0.591,0
+"III",44,"N3",600,"","Cox-PW","pattern_box","intermediate minimum",1000,0.993,0,0.007,0
+"III",45,"N4",600,"","Cox-PW","pattern_box","intermediate minimum",1000,0.184,0,0.816,0
+"III",46,"N5",600,"","Cox-PW","pattern_box","intermediate minimum",1000,0.252,0,0.748,0
+"V",47,"S2",100,"n = 100","Cox-PW","pattern_box","decreasing",1000,0,0.002,0.998,0.00141279864099595
+"V",48,"S2",1000,"n = 1000","Cox-PW","pattern_box","decreasing",1000,0.06,0.001,0.939,0.000999499874937461
+"V",49,"S2",300,"40% annual dropout","Cox-PW","pattern_box","decreasing",1000,0.001,0.005,0.994,0.00223047080231955
+"V",50,"S2",300,"analysis at 15 months","Cox-PW","pattern_box","decreasing",1000,0.002,0.003,0.995,0.00172945077987204
+"V",51,"S2",300,"prognostic covariate (HR 2)","Cox-PW","pattern_box","decreasing",1000,0.004,0.004,0.992,0.00199599599197994
+"V",52,"N1",100,"n = 100","Cox-PW","pattern_box","intermediate minimum",1000,0.133,0,0.867,0
+"V",53,"N1",1000,"n = 1000","Cox-PW","pattern_box","intermediate minimum",1000,1,0,0,0
+"V",54,"N1",300,"40% annual dropout","Cox-PW","pattern_box","intermediate minimum",1000,0.494,0,0.506,0
+"V",55,"N1",300,"analysis at 15 months","Cox-PW","pattern_box","intermediate minimum",1000,0.098,0,0.902,0
+"V",56,"N1",300,"prognostic covariate (HR 2)","Cox-PW","pattern_box","intermediate minimum",1000,0.722,0,0.278,0
+"III",23,"S1",300,"","Cox-spline","pattern_box","boundary",1000,0,0.001,0.999,0.000999499874937461
+"III",24,"S2",300,"","Cox-spline","pattern_box","decreasing",1000,0.059,0,0.941,0
+"III",25,"S3",300,"","Cox-spline","pattern_box","decreasing",1000,0.016,0,0.984,0
+"III",26,"S4",300,"","Cox-spline","pattern_box","increasing",1000,0.016,0,0.984,0
+"III",27,"S5",300,"","Cox-spline","pattern_box","decreasing",1000,0.135,0,0.865,0
+"III",28,"S6",300,"","Cox-spline","pattern_box","decreasing",1000,0.024,0,0.976,0
+"III",29,"N0",300,"","Cox-spline","pattern_box","boundary",1000,0,0.001,0.999,0.000999499874937461
+"III",30,"N1",300,"","Cox-spline","pattern_box","intermediate minimum",1000,0.178,0.001,0.821,0.000999499874937461
+"III",31,"N2",300,"","Cox-spline","pattern_box","intermediate maximum",1000,0.062,0,0.938,0
+"III",32,"N3",300,"","Cox-spline","pattern_box","intermediate minimum",1000,0.278,0,0.722,0
+"III",33,"N4",300,"","Cox-spline","pattern_box","intermediate minimum",1000,0.012,0.001,0.987,0.000999499874937461
+"III",34,"N5",300,"","Cox-spline","pattern_box","intermediate minimum",1000,0.017,0.002,0.981,0.00141279864099595
+"III",35,"S1",600,"","Cox-spline","pattern_box","boundary",1000,0,0.002,0.998,0.00141279864099595
+"III",36,"S2",600,"","Cox-spline","pattern_box","decreasing",1000,0.188,0,0.812,0
+"III",37,"S3",600,"","Cox-spline","pattern_box","decreasing",1000,0.033,0,0.967,0
+"III",38,"S4",600,"","Cox-spline","pattern_box","increasing",1000,0.046,0,0.954,0
+"III",39,"S5",600,"","Cox-spline","pattern_box","decreasing",1000,0.344,0,0.656,0
+"III",40,"S6",600,"","Cox-spline","pattern_box","decreasing",1000,0.078,0.001,0.921,0.000999499874937461
+"III",41,"N0",600,"","Cox-spline","pattern_box","boundary",1000,0,0.002,0.998,0.00141279864099595
+"III",42,"N1",600,"","Cox-spline","pattern_box","intermediate minimum",1000,0.39,0,0.61,0
+"III",43,"N2",600,"","Cox-spline","pattern_box","intermediate maximum",1000,0.244,0,0.756,0
+"III",44,"N3",600,"","Cox-spline","pattern_box","intermediate minimum",1000,0.572,0,0.428,0
+"III",45,"N4",600,"","Cox-spline","pattern_box","intermediate minimum",1000,0.038,0.001,0.961,0.000999499874937461
+"III",46,"N5",600,"","Cox-spline","pattern_box","intermediate minimum",1000,0.04,0,0.96,0
+"II",15,"S2",300,"","gamma-M2","pattern_box","decreasing",500,0.174,0,0.826,0
+"II",16,"S6",300,"","gamma-M2","pattern_box","decreasing",500,0.094,0,0.906,0
+"II",17,"N3",300,"","gamma-M2","pattern_box","intermediate minimum",500,0.958,0,0.042,0
+"II",18,"N3L",300,"","gamma-M2","pattern_box","intermediate minimum",500,0.798,0,0.202,0
+"II",19,"S2",600,"","gamma-M2","pattern_box","decreasing",500,0.576,0,0.424,0
+"II",20,"S6",600,"","gamma-M2","pattern_box","decreasing",500,0.264,0,0.736,0
+"II",21,"N3",600,"","gamma-M2","pattern_box","intermediate minimum",500,1,0,0,0
+"II",22,"N3L",600,"","gamma-M2","pattern_box","intermediate minimum",500,0.99,0,0.01,0
+"II",15,"S2",300,"","genf-M2","pattern_box","decreasing",493,0.0121703853955375,0.00405679513184584,0.983772819472617,0.00286276279876557
+"II",16,"S6",300,"","genf-M2","pattern_box","decreasing",486,0.00823045267489712,0.00205761316872428,0.989711934156379,0.00205549519269337
+"II",17,"N3",300,"","genf-M2","pattern_box","intermediate minimum",497,0.963782696177062,0,0.0362173038229376,0
+"II",18,"N3L",300,"","genf-M2","pattern_box","intermediate minimum",498,0.949799196787149,0,0.0502008032128514,0
+"II",19,"S2",600,"","genf-M2","pattern_box","decreasing",500,0.052,0,0.948,0
+"II",20,"S6",600,"","genf-M2","pattern_box","decreasing",496,0.0362903225806452,0.00403225806451613,0.959677419354839,0.00284548275264486
+"II",21,"N3",600,"","genf-M2","pattern_box","intermediate minimum",500,1,0,0,0
+"II",22,"N3L",600,"","genf-M2","pattern_box","intermediate minimum",498,0.997991967871486,0,0.00200803212851406,0
+"II",15,"S2",300,"","gengamma-M2","pattern_box","decreasing",500,0.02,0,0.98,0
+"II",16,"S6",300,"","gengamma-M2","pattern_box","decreasing",500,0.02,0,0.98,0
+"II",17,"N3",300,"","gengamma-M2","pattern_box","intermediate minimum",500,0.96,0,0.04,0
+"II",18,"N3L",300,"","gengamma-M2","pattern_box","intermediate minimum",500,0.95,0,0.05,0
+"II",19,"S2",600,"","gengamma-M2","pattern_box","decreasing",500,0.106,0,0.894,0
+"II",20,"S6",600,"","gengamma-M2","pattern_box","decreasing",500,0.074,0,0.926,0
+"II",21,"N3",600,"","gengamma-M2","pattern_box","intermediate minimum",500,1,0,0,0
+"II",22,"N3L",600,"","gengamma-M2","pattern_box","intermediate minimum",500,0.998,0,0.002,0
+"III",23,"S1",300,"","HWW-2R","pattern_box","boundary",1000,0,0.055,0.945,0.00720936890441875
+"III",24,"S2",300,"","HWW-2R","pattern_box","decreasing",1000,0.601,0,0.399,0
+"III",25,"S3",300,"","HWW-2R","pattern_box","decreasing",1000,0.227,0,0.773,0
+"III",26,"S4",300,"","HWW-2R","pattern_box","increasing",1000,0.257,0,0.743,0
+"III",27,"S5",300,"","HWW-2R","pattern_box","decreasing",1000,0.669,0,0.331,0
+"III",28,"S6",300,"","HWW-2R","pattern_box","decreasing",1000,0.431,0,0.569,0
+"III",29,"N0",300,"","HWW-2R","pattern_box","boundary",1000,0,0.058,0.942,0.00739161687318817
+"III",30,"N1",300,"","HWW-2R","pattern_box","intermediate minimum",1000,0,0.076,0.924,0.00837997613361757
+"III",31,"N2",300,"","HWW-2R","pattern_box","intermediate maximum",1000,0,0.07,0.93,0.00806845710157772
+"III",32,"N3",300,"","HWW-2R","pattern_box","intermediate minimum",1000,0,0.079,0.921,0.00852988862764339
+"III",33,"N4",300,"","HWW-2R","pattern_box","intermediate minimum",1000,0,0.073,0.927,0.0082262385085773
+"III",34,"N5",300,"","HWW-2R","pattern_box","intermediate minimum",1000,0,0.057,0.943,0.00733150734842433
+"III",35,"S1",600,"","HWW-2R","pattern_box","boundary",1000,0,0.049,0.951,0.00682634602111554
+"III",36,"S2",600,"","HWW-2R","pattern_box","decreasing",1000,0.87,0,0.13,0
+"III",37,"S3",600,"","HWW-2R","pattern_box","decreasing",1000,0.378,0,0.622,0
+"III",38,"S4",600,"","HWW-2R","pattern_box","increasing",1000,0.434,0,0.566,0
+"III",39,"S5",600,"","HWW-2R","pattern_box","decreasing",1000,0.919,0,0.081,0
+"III",40,"S6",600,"","HWW-2R","pattern_box","decreasing",1000,0.728,0,0.272,0
+"III",41,"N0",600,"","HWW-2R","pattern_box","boundary",1000,0,0.051,0.949,0.00695693898205238
+"III",42,"N1",600,"","HWW-2R","pattern_box","intermediate minimum",1000,0,0.077,0.923,0.00843036179532053
+"III",43,"N2",600,"","HWW-2R","pattern_box","intermediate maximum",1000,0,0.074,0.926,0.00827792244467173
+"III",44,"N3",600,"","HWW-2R","pattern_box","intermediate minimum",1000,0,0.087,0.913,0.00891240708226459
+"III",45,"N4",600,"","HWW-2R","pattern_box","intermediate minimum",1000,0,0.078,0.922,0.00848033018225116
+"III",46,"N5",600,"","HWW-2R","pattern_box","intermediate minimum",1000,0,0.065,0.935,0.00779583221984671
+"V",47,"S2",100,"n = 100","HWW-2R","pattern_box","decreasing",1000,0.239,0,0.761,0
+"V",48,"S2",1000,"n = 1000","HWW-2R","pattern_box","decreasing",1000,0.975,0,0.025,0
+"V",49,"S2",300,"40% annual dropout","HWW-2R","pattern_box","decreasing",1000,0.516,0,0.484,0
+"V",50,"S2",300,"analysis at 15 months","HWW-2R","pattern_box","decreasing",1000,0.517,0,0.483,0
+"V",51,"S2",300,"prognostic covariate (HR 2)","HWW-2R","pattern_box","decreasing",1000,0.692,0,0.308,0
+"V",52,"N1",100,"n = 100","HWW-2R","pattern_box","intermediate minimum",1000,0,0.057,0.943,0.00733150734842433
+"V",53,"N1",1000,"n = 1000","HWW-2R","pattern_box","intermediate minimum",1000,0,0.103,0.897,0.0096120237203203
+"V",54,"N1",300,"40% annual dropout","HWW-2R","pattern_box","intermediate minimum",1000,0,0.077,0.923,0.00843036179532053
+"V",55,"N1",300,"analysis at 15 months","HWW-2R","pattern_box","intermediate minimum",1000,0,0.586,0.414,0.0155757503832079
+"V",56,"N1",300,"prognostic covariate (HR 2)","HWW-2R","pattern_box","intermediate minimum",1000,0,0.114,0.886,0.0100500746265886
+"III",23,"S1",300,"","HWW-M0","pattern_box","boundary",1000,0,0,1,0
+"III",24,"S2",300,"","HWW-M0","pattern_box","decreasing",1000,0,0,1,0
+"III",25,"S3",300,"","HWW-M0","pattern_box","decreasing",1000,0,0,1,0
+"III",26,"S4",300,"","HWW-M0","pattern_box","increasing",1000,0,0,1,0
+"III",27,"S5",300,"","HWW-M0","pattern_box","decreasing",1000,0,0,1,0
+"III",28,"S6",300,"","HWW-M0","pattern_box","decreasing",1000,0,0,1,0
+"III",29,"N0",300,"","HWW-M0","pattern_box","boundary",1000,0,0,1,0
+"III",30,"N1",300,"","HWW-M0","pattern_box","intermediate minimum",1000,0,0,1,0
+"III",31,"N2",300,"","HWW-M0","pattern_box","intermediate maximum",1000,0,0,1,0
+"III",32,"N3",300,"","HWW-M0","pattern_box","intermediate minimum",1000,0,0,1,0
+"III",33,"N4",300,"","HWW-M0","pattern_box","intermediate minimum",1000,0,0,1,0
+"III",34,"N5",300,"","HWW-M0","pattern_box","intermediate minimum",1000,0,0,1,0
+"III",35,"S1",600,"","HWW-M0","pattern_box","boundary",1000,0,0,1,0
+"III",36,"S2",600,"","HWW-M0","pattern_box","decreasing",1000,0,0,1,0
+"III",37,"S3",600,"","HWW-M0","pattern_box","decreasing",1000,0,0,1,0
+"III",38,"S4",600,"","HWW-M0","pattern_box","increasing",1000,0,0,1,0
+"III",39,"S5",600,"","HWW-M0","pattern_box","decreasing",1000,0,0,1,0
+"III",40,"S6",600,"","HWW-M0","pattern_box","decreasing",1000,0,0,1,0
+"III",41,"N0",600,"","HWW-M0","pattern_box","boundary",1000,0,0,1,0
+"III",42,"N1",600,"","HWW-M0","pattern_box","intermediate minimum",1000,0,0,1,0
+"III",43,"N2",600,"","HWW-M0","pattern_box","intermediate maximum",1000,0,0,1,0
+"III",44,"N3",600,"","HWW-M0","pattern_box","intermediate minimum",1000,0,0,1,0
+"III",45,"N4",600,"","HWW-M0","pattern_box","intermediate minimum",1000,0,0,1,0
+"III",46,"N5",600,"","HWW-M0","pattern_box","intermediate minimum",1000,0,0,1,0
+"V",47,"S2",100,"n = 100","HWW-M0","pattern_box","decreasing",1000,0,0,1,0
+"V",48,"S2",1000,"n = 1000","HWW-M0","pattern_box","decreasing",1000,0,0,1,0
+"V",49,"S2",300,"40% annual dropout","HWW-M0","pattern_box","decreasing",1000,0,0,1,0
+"V",50,"S2",300,"analysis at 15 months","HWW-M0","pattern_box","decreasing",1000,0,0,1,0
+"V",51,"S2",300,"prognostic covariate (HR 2)","HWW-M0","pattern_box","decreasing",1000,0,0,1,0
+"V",52,"N1",100,"n = 100","HWW-M0","pattern_box","intermediate minimum",1000,0,0,1,0
+"V",53,"N1",1000,"n = 1000","HWW-M0","pattern_box","intermediate minimum",1000,0,0,1,0
+"V",54,"N1",300,"40% annual dropout","HWW-M0","pattern_box","intermediate minimum",1000,0,0,1,0
+"V",55,"N1",300,"analysis at 15 months","HWW-M0","pattern_box","intermediate minimum",1000,0,0,1,0
+"V",56,"N1",300,"prognostic covariate (HR 2)","HWW-M0","pattern_box","intermediate minimum",1000,0,0,1,0
+"III",23,"S1",300,"","HWW-M1","pattern_box","boundary",1000,0,0.001,0.999,0.000999499874937461
+"III",24,"S2",300,"","HWW-M1","pattern_box","decreasing",1000,0.007,0.003,0.99,0.00172945077987204
+"III",25,"S3",300,"","HWW-M1","pattern_box","decreasing",1000,0,0.001,0.999,0.000999499874937461
+"III",26,"S4",300,"","HWW-M1","pattern_box","increasing",1000,0.002,0,0.998,0
+"III",27,"S5",300,"","HWW-M1","pattern_box","decreasing",1000,0.01,0.002,0.988,0.00141279864099595
+"III",28,"S6",300,"","HWW-M1","pattern_box","decreasing",1000,0.009,0.003,0.988,0.00172945077987204
+"III",29,"N0",300,"","HWW-M1","pattern_box","boundary",1000,0,0,1,0
+"III",30,"N1",300,"","HWW-M1","pattern_box","intermediate minimum",1000,0.567,0,0.433,0
+"III",31,"N2",300,"","HWW-M1","pattern_box","intermediate maximum",1000,0.081,0,0.919,0
+"III",32,"N3",300,"","HWW-M1","pattern_box","intermediate minimum",1000,0.642,0,0.358,0
+"III",33,"N4",300,"","HWW-M1","pattern_box","intermediate minimum",1000,0.075,0,0.925,0
+"III",34,"N5",300,"","HWW-M1","pattern_box","intermediate minimum",1000,0.077,0,0.923,0
+"III",35,"S1",600,"","HWW-M1","pattern_box","boundary",1000,0,0.003,0.997,0.00172945077987204
+"III",36,"S2",600,"","HWW-M1","pattern_box","decreasing",1000,0.027,0.002,0.971,0.00141279864099595
+"III",37,"S3",600,"","HWW-M1","pattern_box","decreasing",1000,0.006,0.001,0.993,0.000999499874937461
+"III",38,"S4",600,"","HWW-M1","pattern_box","increasing",1000,0.002,0,0.998,0
+"III",39,"S5",600,"","HWW-M1","pattern_box","decreasing",1000,0.029,0.002,0.969,0.00141279864099595
+"III",40,"S6",600,"","HWW-M1","pattern_box","decreasing",1000,0.028,0.001,0.971,0.000999499874937461
+"III",41,"N0",600,"","HWW-M1","pattern_box","boundary",1000,0,0,1,0
+"III",42,"N1",600,"","HWW-M1","pattern_box","intermediate minimum",1000,0.939,0,0.061,0
+"III",43,"N2",600,"","HWW-M1","pattern_box","intermediate maximum",1000,0.354,0,0.646,0
+"III",44,"N3",600,"","HWW-M1","pattern_box","intermediate minimum",1000,0.959,0,0.041,0
+"III",45,"N4",600,"","HWW-M1","pattern_box","intermediate minimum",1000,0.194,0,0.806,0
+"III",46,"N5",600,"","HWW-M1","pattern_box","intermediate minimum",1000,0.232,0,0.768,0
+"V",47,"S2",100,"n = 100","HWW-M1","pattern_box","decreasing",1000,0,0.002,0.998,0.00141279864099595
+"V",48,"S2",1000,"n = 1000","HWW-M1","pattern_box","decreasing",1000,0.062,0,0.938,0
+"V",49,"S2",300,"40% annual dropout","HWW-M1","pattern_box","decreasing",1000,0.005,0.006,0.989,0.00244213021765835
+"V",50,"S2",300,"analysis at 15 months","HWW-M1","pattern_box","decreasing",1000,0.002,0.005,0.993,0.00223047080231955
+"V",51,"S2",300,"prognostic covariate (HR 2)","HWW-M1","pattern_box","decreasing",1000,0.009,0.002,0.989,0.00141279864099595
+"V",52,"N1",100,"n = 100","HWW-M1","pattern_box","intermediate minimum",1000,0.091,0,0.909,0
+"V",53,"N1",1000,"n = 1000","HWW-M1","pattern_box","intermediate minimum",1000,0.996,0,0.004,0
+"V",54,"N1",300,"40% annual dropout","HWW-M1","pattern_box","intermediate minimum",1000,0.38,0,0.62,0
+"V",55,"N1",300,"analysis at 15 months","HWW-M1","pattern_box","intermediate minimum",1000,0.088,0.001,0.911,0.000999499874937461
+"V",56,"N1",300,"prognostic covariate (HR 2)","HWW-M1","pattern_box","intermediate minimum",1000,0.575,0,0.425,0
+"II",15,"S2",300,"","HWW-M2","pattern_box","decreasing",500,0.016,0.006,0.978,0.00345369367489359
+"II",16,"S6",300,"","HWW-M2","pattern_box","decreasing",500,0.008,0.004,0.988,0.00282276460230038
+"II",17,"N3",300,"","HWW-M2","pattern_box","intermediate minimum",500,0.968,0,0.032,0
+"II",18,"N3L",300,"","HWW-M2","pattern_box","intermediate minimum",500,0.974,0,0.026,0
+"II",19,"S2",600,"","HWW-M2","pattern_box","decreasing",500,0.054,0.002,0.944,0.00199799899899875
+"II",20,"S6",600,"","HWW-M2","pattern_box","decreasing",500,0.034,0,0.966,0
+"II",21,"N3",600,"","HWW-M2","pattern_box","intermediate minimum",500,1,0,0,0
+"II",22,"N3L",600,"","HWW-M2","pattern_box","intermediate minimum",500,1,0,0,0
+"III",23,"S1",300,"","HWW-M2","pattern_box","boundary",1000,0,0,1,0
+"III",24,"S2",300,"","HWW-M2","pattern_box","decreasing",1000,0.013,0.005,0.982,0.00223047080231955
+"III",25,"S3",300,"","HWW-M2","pattern_box","decreasing",1000,0.001,0.001,0.998,0.000999499874937461
+"III",26,"S4",300,"","HWW-M2","pattern_box","increasing",1000,0.005,0.001,0.994,0.000999499874937461
+"III",27,"S5",300,"","HWW-M2","pattern_box","decreasing",1000,0.023,0.003,0.974,0.00172945077987204
+"III",28,"S6",300,"","HWW-M2","pattern_box","decreasing",1000,0.009,0.001,0.99,0.000999499874937461
+"III",29,"N0",300,"","HWW-M2","pattern_box","boundary",1000,0,0.002,0.998,0.00141279864099595
+"III",30,"N1",300,"","HWW-M2","pattern_box","intermediate minimum",1000,0.894,0,0.106,0
+"III",31,"N2",300,"","HWW-M2","pattern_box","intermediate maximum",1000,0.259,0,0.741,0
+"III",32,"N3",300,"","HWW-M2","pattern_box","intermediate minimum",1000,0.972,0,0.028,0
+"III",33,"N4",300,"","HWW-M2","pattern_box","intermediate minimum",1000,0.081,0,0.919,0
+"III",34,"N5",300,"","HWW-M2","pattern_box","intermediate minimum",1000,0.092,0,0.908,0
+"III",35,"S1",600,"","HWW-M2","pattern_box","boundary",1000,0,0.002,0.998,0.00141279864099595
+"III",36,"S2",600,"","HWW-M2","pattern_box","decreasing",1000,0.048,0.003,0.949,0.00172945077987204
+"III",37,"S3",600,"","HWW-M2","pattern_box","decreasing",1000,0.008,0.001,0.991,0.000999499874937461
+"III",38,"S4",600,"","HWW-M2","pattern_box","increasing",1000,0.012,0,0.988,0
+"III",39,"S5",600,"","HWW-M2","pattern_box","decreasing",1000,0.051,0.001,0.948,0.000999499874937461
+"III",40,"S6",600,"","HWW-M2","pattern_box","decreasing",1000,0.043,0.001,0.956,0.000999499874937461
+"III",41,"N0",600,"","HWW-M2","pattern_box","boundary",1000,0,0.001,0.999,0.000999499874937461
+"III",42,"N1",600,"","HWW-M2","pattern_box","intermediate minimum",1000,0.999,0,0.001,0
+"III",43,"N2",600,"","HWW-M2","pattern_box","intermediate maximum",1000,0.7,0,0.3,0
+"III",44,"N3",600,"","HWW-M2","pattern_box","intermediate minimum",1000,1,0,0,0
+"III",45,"N4",600,"","HWW-M2","pattern_box","intermediate minimum",1000,0.27,0,0.73,0
+"III",46,"N5",600,"","HWW-M2","pattern_box","intermediate minimum",1000,0.311,0,0.689,0
+"V",47,"S2",100,"n = 100","HWW-M2","pattern_box","decreasing",1000,0.002,0.005,0.993,0.00223047080231955
+"V",48,"S2",1000,"n = 1000","HWW-M2","pattern_box","decreasing",1000,0.094,0.002,0.904,0.00141279864099595
+"V",49,"S2",300,"40% annual dropout","HWW-M2","pattern_box","decreasing",1000,0.01,0.006,0.984,0.00244213021765835
+"V",50,"S2",300,"analysis at 15 months","HWW-M2","pattern_box","decreasing",1000,0.005,0.011,0.984,0.00329833291224521
+"V",51,"S2",300,"prognostic covariate (HR 2)","HWW-M2","pattern_box","decreasing",1000,0.027,0.003,0.97,0.00172945077987204
+"V",52,"N1",100,"n = 100","HWW-M2","pattern_box","intermediate minimum",1000,0.267,0,0.733,0
+"V",53,"N1",1000,"n = 1000","HWW-M2","pattern_box","intermediate minimum",1000,1,0,0,0
+"V",54,"N1",300,"40% annual dropout","HWW-M2","pattern_box","intermediate minimum",1000,0.794,0,0.206,0
+"V",55,"N1",300,"analysis at 15 months","HWW-M2","pattern_box","intermediate minimum",1000,0.303,0.001,0.696,0.000999499874937461
+"V",56,"N1",300,"prognostic covariate (HR 2)","HWW-M2","pattern_box","intermediate minimum",1000,0.937,0,0.063,0
+"III",23,"S1",300,"","HWW-M2 (t_M = 3)","pattern_box","boundary",1000,0,0.001,0.999,0.000999499874937461
+"III",24,"S2",300,"","HWW-M2 (t_M = 3)","pattern_box","decreasing",1000,0.042,0.001,0.957,0.000999499874937461
+"III",25,"S3",300,"","HWW-M2 (t_M = 3)","pattern_box","decreasing",1000,0.011,0.001,0.988,0.000999499874937461
+"III",26,"S4",300,"","HWW-M2 (t_M = 3)","pattern_box","increasing",1000,0.005,0,0.995,0
+"III",27,"S5",300,"","HWW-M2 (t_M = 3)","pattern_box","decreasing",1000,0.069,0.002,0.929,0.00141279864099595
+"III",28,"S6",300,"","HWW-M2 (t_M = 3)","pattern_box","decreasing",1000,0.017,0.002,0.981,0.00141279864099595
+"III",29,"N0",300,"","HWW-M2 (t_M = 3)","pattern_box","boundary",1000,0,0,1,0
+"III",30,"N1",300,"","HWW-M2 (t_M = 3)","pattern_box","intermediate minimum",1000,0.213,0,0.787,0
+"III",31,"N2",300,"","HWW-M2 (t_M = 3)","pattern_box","intermediate maximum",1000,0.105,0,0.895,0
+"III",32,"N3",300,"","HWW-M2 (t_M = 3)","pattern_box","intermediate minimum",1000,0.412,0,0.588,0
+"III",33,"N4",300,"","HWW-M2 (t_M = 3)","pattern_box","intermediate minimum",1000,0.017,0.001,0.982,0.000999499874937461
+"III",34,"N5",300,"","HWW-M2 (t_M = 3)","pattern_box","intermediate minimum",1000,0.03,0,0.97,0
+"III",35,"S1",600,"","HWW-M2 (t_M = 3)","pattern_box","boundary",1000,0,0.002,0.998,0.00141279864099595
+"III",36,"S2",600,"","HWW-M2 (t_M = 3)","pattern_box","decreasing",1000,0.1,0.001,0.899,0.000999499874937461
+"III",37,"S3",600,"","HWW-M2 (t_M = 3)","pattern_box","decreasing",1000,0.015,0,0.985,0
+"III",38,"S4",600,"","HWW-M2 (t_M = 3)","pattern_box","increasing",1000,0.021,0,0.979,0
+"III",39,"S5",600,"","HWW-M2 (t_M = 3)","pattern_box","decreasing",1000,0.151,0,0.849,0
+"III",40,"S6",600,"","HWW-M2 (t_M = 3)","pattern_box","decreasing",1000,0.04,0.001,0.959,0.000999499874937461
+"III",41,"N0",600,"","HWW-M2 (t_M = 3)","pattern_box","boundary",1000,0,0.001,0.999,0.000999499874937461
+"III",42,"N1",600,"","HWW-M2 (t_M = 3)","pattern_box","intermediate minimum",1000,0.63,0,0.37,0
+"III",43,"N2",600,"","HWW-M2 (t_M = 3)","pattern_box","intermediate maximum",1000,0.402,0,0.598,0
+"III",44,"N3",600,"","HWW-M2 (t_M = 3)","pattern_box","intermediate minimum",1000,0.889,0,0.111,0
+"III",45,"N4",600,"","HWW-M2 (t_M = 3)","pattern_box","intermediate minimum",1000,0.052,0.001,0.947,0.000999499874937461
+"III",46,"N5",600,"","HWW-M2 (t_M = 3)","pattern_box","intermediate minimum",1000,0.105,0,0.895,0
+"III",23,"S1",300,"","HWW-M2 sandwich","pattern_box","boundary",1000,0,0,1,0
+"III",24,"S2",300,"","HWW-M2 sandwich","pattern_box","decreasing",1000,0.013,0.005,0.982,0.00223047080231955
+"III",25,"S3",300,"","HWW-M2 sandwich","pattern_box","decreasing",1000,0.003,0,0.997,0
+"III",26,"S4",300,"","HWW-M2 sandwich","pattern_box","increasing",1000,0.005,0.001,0.994,0.000999499874937461
+"III",27,"S5",300,"","HWW-M2 sandwich","pattern_box","decreasing",1000,0.026,0.003,0.971,0.00172945077987204
+"III",28,"S6",300,"","HWW-M2 sandwich","pattern_box","decreasing",1000,0.008,0.002,0.99,0.00141279864099595
+"III",29,"N0",300,"","HWW-M2 sandwich","pattern_box","boundary",1000,0,0.003,0.997,0.00172945077987204
+"III",30,"N1",300,"","HWW-M2 sandwich","pattern_box","intermediate minimum",1000,0.894,0,0.106,0
+"III",31,"N2",300,"","HWW-M2 sandwich","pattern_box","intermediate maximum",1000,0.261,0,0.739,0
+"III",32,"N3",300,"","HWW-M2 sandwich","pattern_box","intermediate minimum",1000,0.971,0,0.029,0
+"III",33,"N4",300,"","HWW-M2 sandwich","pattern_box","intermediate minimum",1000,0.081,0,0.919,0
+"III",34,"N5",300,"","HWW-M2 sandwich","pattern_box","intermediate minimum",1000,0.09,0,0.91,0
+"III",35,"S1",600,"","HWW-M2 sandwich","pattern_box","boundary",1000,0,0.002,0.998,0.00141279864099595
+"III",36,"S2",600,"","HWW-M2 sandwich","pattern_box","decreasing",1000,0.051,0.003,0.946,0.00172945077987204
+"III",37,"S3",600,"","HWW-M2 sandwich","pattern_box","decreasing",1000,0.008,0.002,0.99,0.00141279864099595
+"III",38,"S4",600,"","HWW-M2 sandwich","pattern_box","increasing",1000,0.014,0,0.986,0
+"III",39,"S5",600,"","HWW-M2 sandwich","pattern_box","decreasing",1000,0.054,0.001,0.945,0.000999499874937461
+"III",40,"S6",600,"","HWW-M2 sandwich","pattern_box","decreasing",1000,0.049,0.001,0.95,0.000999499874937461
+"III",41,"N0",600,"","HWW-M2 sandwich","pattern_box","boundary",1000,0,0.001,0.999,0.000999499874937461
+"III",42,"N1",600,"","HWW-M2 sandwich","pattern_box","intermediate minimum",1000,0.999,0,0.001,0
+"III",43,"N2",600,"","HWW-M2 sandwich","pattern_box","intermediate maximum",1000,0.701,0,0.299,0
+"III",44,"N3",600,"","HWW-M2 sandwich","pattern_box","intermediate minimum",1000,1,0,0,0
+"III",45,"N4",600,"","HWW-M2 sandwich","pattern_box","intermediate minimum",1000,0.275,0,0.725,0
+"III",46,"N5",600,"","HWW-M2 sandwich","pattern_box","intermediate minimum",1000,0.307,0,0.693,0
+"V",47,"S2",100,"n = 100","HWW-M2 sandwich","pattern_box","decreasing",1000,0.003,0.006,0.991,0.00244213021765835
+"V",48,"S2",1000,"n = 1000","HWW-M2 sandwich","pattern_box","decreasing",1000,0.091,0.002,0.907,0.00141279864099595
+"V",49,"S2",300,"40% annual dropout","HWW-M2 sandwich","pattern_box","decreasing",1000,0.014,0.007,0.979,0.00263647491928143
+"V",50,"S2",300,"analysis at 15 months","HWW-M2 sandwich","pattern_box","decreasing",1000,0.005,0.012,0.983,0.00344325427466517
+"V",51,"S2",300,"prognostic covariate (HR 2)","HWW-M2 sandwich","pattern_box","decreasing",1000,0.024,0.004,0.972,0.00199599599197994
+"V",52,"N1",100,"n = 100","HWW-M2 sandwich","pattern_box","intermediate minimum",1000,0.276,0,0.724,0
+"V",53,"N1",1000,"n = 1000","HWW-M2 sandwich","pattern_box","intermediate minimum",1000,1,0,0,0
+"V",54,"N1",300,"40% annual dropout","HWW-M2 sandwich","pattern_box","intermediate minimum",1000,0.794,0,0.206,0
+"V",55,"N1",300,"analysis at 15 months","HWW-M2 sandwich","pattern_box","intermediate minimum",1000,0.307,0.001,0.692,0.000999499874937461
+"V",56,"N1",300,"prognostic covariate (HR 2)","HWW-M2 sandwich","pattern_box","intermediate minimum",1000,0.935,0,0.065,0
+"V",51,"S2",300,"prognostic covariate (HR 2)","HWW-M2 unadjusted","pattern_box","decreasing",1000,0.017,0.003,0.98,0.00172945077987204
+"V",56,"N1",300,"prognostic covariate (HR 2)","HWW-M2 unadjusted","pattern_box","intermediate minimum",1000,0.928,0,0.072,0
+"III",23,"S1",300,"","HWW-M3","pattern_box","boundary",970,0,0.00103092783505155,0.998969072164948,0.00103039629192003
+"III",24,"S2",300,"","HWW-M3","pattern_box","decreasing",1000,0.008,0,0.992,0
+"III",25,"S3",300,"","HWW-M3","pattern_box","decreasing",995,0.0100502512562814,0,0.989949748743719,0
+"III",26,"S4",300,"","HWW-M3","pattern_box","increasing",968,0.012396694214876,0,0.987603305785124,0
+"III",27,"S5",300,"","HWW-M3","pattern_box","decreasing",999,0.018018018018018,0,0.981981981981982,0
+"III",28,"S6",300,"","HWW-M3","pattern_box","decreasing",998,0.00601202404809619,0,0.993987975951904,0
+"III",29,"N0",300,"","HWW-M3","pattern_box","boundary",985,0,0.00304568527918782,0.996954314720812,0.00175574736581215
+"III",30,"N1",300,"","HWW-M3","pattern_box","intermediate minimum",1000,0,0,1,0
+"III",31,"N2",300,"","HWW-M3","pattern_box","intermediate maximum",975,0,0,1,0
+"III",32,"N3",300,"","HWW-M3","pattern_box","intermediate minimum",1000,0,0.001,0.999,0.000999499874937461
+"III",33,"N4",300,"","HWW-M3","pattern_box","intermediate minimum",997,0,0,1,0
+"III",34,"N5",300,"","HWW-M3","pattern_box","intermediate minimum",997,0,0,1,0
+"III",35,"S1",600,"","HWW-M3","pattern_box","boundary",985,0,0.00203045685279188,0.997969543147208,0.0014342914548383
+"III",36,"S2",600,"","HWW-M3","pattern_box","decreasing",999,0.026026026026026,0,0.973973973973974,0
+"III",37,"S3",600,"","HWW-M3","pattern_box","decreasing",998,0.00701402805611222,0,0.992985971943888,0
+"III",38,"S4",600,"","HWW-M3","pattern_box","increasing",988,0.0182186234817814,0,0.981781376518219,0
+"III",39,"S5",600,"","HWW-M3","pattern_box","decreasing",999,0.027027027027027,0,0.972972972972973,0
+"III",40,"S6",600,"","HWW-M3","pattern_box","decreasing",1000,0.033,0,0.967,0
+"III",41,"N0",600,"","HWW-M3","pattern_box","boundary",986,0,0.00202839756592292,0.997971602434077,0.00143283827650228
+"III",42,"N1",600,"","HWW-M3","pattern_box","intermediate minimum",1000,0,0.001,0.999,0.000999499874937461
+"III",43,"N2",600,"","HWW-M3","pattern_box","intermediate maximum",993,0,0.00201409869083585,0.997985901309164,0.00142274789697538
+"III",44,"N3",600,"","HWW-M3","pattern_box","intermediate minimum",1000,0,0.001,0.999,0.000999499874937461
+"III",45,"N4",600,"","HWW-M3","pattern_box","intermediate minimum",1000,0,0,1,0
+"III",46,"N5",600,"","HWW-M3","pattern_box","intermediate minimum",1000,0,0,1,0
+"II",15,"S2",300,"","llogis-M2","pattern_box","decreasing",500,0.028,0.004,0.968,0.00282276460230038
+"II",16,"S6",300,"","llogis-M2","pattern_box","decreasing",500,0.028,0,0.972,0
+"II",17,"N3",300,"","llogis-M2","pattern_box","intermediate minimum",500,0.988,0,0.012,0
+"II",18,"N3L",300,"","llogis-M2","pattern_box","intermediate minimum",500,0.948,0,0.052,0
+"II",19,"S2",600,"","llogis-M2","pattern_box","decreasing",500,0.04,0.004,0.956,0.00282276460230038
+"II",20,"S6",600,"","llogis-M2","pattern_box","decreasing",500,0.074,0,0.926,0
+"II",21,"N3",600,"","llogis-M2","pattern_box","intermediate minimum",500,1,0,0,0
+"II",22,"N3L",600,"","llogis-M2","pattern_box","intermediate minimum",500,0.998,0,0.002,0
+"II",15,"S2",300,"","lnorm-M2","pattern_box","decreasing",500,0.002,0.006,0.992,0.00345369367489359
+"II",16,"S6",300,"","lnorm-M2","pattern_box","decreasing",500,0.006,0.004,0.99,0.00282276460230038
+"II",17,"N3",300,"","lnorm-M2","pattern_box","intermediate minimum",500,0.942,0,0.058,0
+"II",18,"N3L",300,"","lnorm-M2","pattern_box","intermediate minimum",500,0.954,0,0.046,0
+"II",19,"S2",600,"","lnorm-M2","pattern_box","decreasing",500,0.008,0.016,0.976,0.00561141693336006
+"II",20,"S6",600,"","lnorm-M2","pattern_box","decreasing",500,0.004,0.01,0.986,0.0044497190922574
+"II",21,"N3",600,"","lnorm-M2","pattern_box","intermediate minimum",500,0.998,0,0.002,0
+"II",22,"N3L",600,"","lnorm-M2","pattern_box","intermediate minimum",500,0.998,0,0.002,0
+"III",23,"S1",300,"","RP-spline-tvc","pattern_box","boundary",1000,0,0.002,0.998,0.00141279864099595
+"III",24,"S2",300,"","RP-spline-tvc","pattern_box","decreasing",1000,0.001,0.008,0.991,0.00281709069786544
+"III",25,"S3",300,"","RP-spline-tvc","pattern_box","decreasing",1000,0,0.004,0.996,0.00199599599197994
+"III",26,"S4",300,"","RP-spline-tvc","pattern_box","increasing",1000,0.001,0.001,0.998,0.000999499874937461
+"III",27,"S5",300,"","RP-spline-tvc","pattern_box","decreasing",1000,0.001,0.004,0.995,0.00199599599197994
+"III",28,"S6",300,"","RP-spline-tvc","pattern_box","decreasing",1000,0.003,0.007,0.99,0.00263647491928143
+"III",29,"N0",300,"","RP-spline-tvc","pattern_box","boundary",1000,0,0.001,0.999,0.000999499874937461
+"III",30,"N1",300,"","RP-spline-tvc","pattern_box","intermediate minimum",1000,0.73,0,0.27,0
+"III",31,"N2",300,"","RP-spline-tvc","pattern_box","intermediate maximum",1000,0.189,0,0.811,0
+"III",32,"N3",300,"","RP-spline-tvc","pattern_box","intermediate minimum",1000,0.861,0,0.139,0
+"III",33,"N4",300,"","RP-spline-tvc","pattern_box","intermediate minimum",1000,0.101,0,0.899,0
+"III",34,"N5",300,"","RP-spline-tvc","pattern_box","intermediate minimum",1000,0.087,0,0.913,0
+"III",35,"S1",600,"","RP-spline-tvc","pattern_box","boundary",1000,0,0.003,0.997,0.00172945077987204
+"III",36,"S2",600,"","RP-spline-tvc","pattern_box","decreasing",1000,0.005,0.007,0.988,0.00263647491928143
+"III",37,"S3",600,"","RP-spline-tvc","pattern_box","decreasing",1000,0.001,0.001,0.998,0.000999499874937461
+"III",38,"S4",600,"","RP-spline-tvc","pattern_box","increasing",1000,0.005,0.002,0.993,0.00141279864099595
+"III",39,"S5",600,"","RP-spline-tvc","pattern_box","decreasing",1000,0.007,0.012,0.981,0.00344325427466517
+"III",40,"S6",600,"","RP-spline-tvc","pattern_box","decreasing",1000,0.012,0.002,0.986,0.00141279864099595
+"III",41,"N0",600,"","RP-spline-tvc","pattern_box","boundary",1000,0,0.002,0.998,0.00141279864099595
+"III",42,"N1",600,"","RP-spline-tvc","pattern_box","intermediate minimum",1000,0.976,0,0.024,0
+"III",43,"N2",600,"","RP-spline-tvc","pattern_box","intermediate maximum",1000,0.531,0,0.469,0
+"III",44,"N3",600,"","RP-spline-tvc","pattern_box","intermediate minimum",1000,0.995,0,0.005,0
+"III",45,"N4",600,"","RP-spline-tvc","pattern_box","intermediate minimum",1000,0.302,0,0.698,0
+"III",46,"N5",600,"","RP-spline-tvc","pattern_box","intermediate minimum",1000,0.22,0,0.78,0
+"III",23,"S1",300,"","RP-tvc","pattern_box","boundary",1000,0,0.03,0.97,0.00539444158370447
+"III",24,"S2",300,"","RP-tvc","pattern_box","decreasing",1000,0.499,0,0.501,0
+"III",25,"S3",300,"","RP-tvc","pattern_box","decreasing",1000,0.166,0,0.834,0
+"III",26,"S4",300,"","RP-tvc","pattern_box","increasing",1000,0.187,0,0.813,0
+"III",27,"S5",300,"","RP-tvc","pattern_box","decreasing",1000,0.401,0,0.599,0
+"III",28,"S6",300,"","RP-tvc","pattern_box","decreasing",1000,0.383,0,0.617,0
+"III",29,"N0",300,"","RP-tvc","pattern_box","boundary",1000,0,0.033,0.967,0.00564898220921256
+"III",30,"N1",300,"","RP-tvc","pattern_box","intermediate minimum",1000,0,0.024,0.976,0.00483983470792134
+"III",31,"N2",300,"","RP-tvc","pattern_box","intermediate maximum",1000,0,0.043,0.957,0.00641490451994416
+"III",32,"N3",300,"","RP-tvc","pattern_box","intermediate minimum",1000,0,0.086,0.914,0.00886588969026798
+"III",33,"N4",300,"","RP-tvc","pattern_box","intermediate minimum",1000,0,0.057,0.943,0.00733150734842433
+"III",34,"N5",300,"","RP-tvc","pattern_box","intermediate minimum",1000,0,0.026,0.974,0.00503229569878401
+"III",35,"S1",600,"","RP-tvc","pattern_box","boundary",1000,0,0.035,0.965,0.00581162627841812
+"III",36,"S2",600,"","RP-tvc","pattern_box","decreasing",1000,0.872,0,0.128,0
+"III",37,"S3",600,"","RP-tvc","pattern_box","decreasing",1000,0.337,0,0.663,0
+"III",38,"S4",600,"","RP-tvc","pattern_box","increasing",1000,0.362,0,0.638,0
+"III",39,"S5",600,"","RP-tvc","pattern_box","decreasing",1000,0.882,0,0.118,0
+"III",40,"S6",600,"","RP-tvc","pattern_box","decreasing",1000,0.723,0,0.277,0
+"III",41,"N0",600,"","RP-tvc","pattern_box","boundary",1000,0,0.032,0.968,0.00556560868189635
+"III",42,"N1",600,"","RP-tvc","pattern_box","intermediate minimum",1000,0,0.157,0.843,0.0115043904662524
+"III",43,"N2",600,"","RP-tvc","pattern_box","intermediate maximum",1000,0,0.048,0.952,0.00675988165576883
+"III",44,"N3",600,"","RP-tvc","pattern_box","intermediate minimum",1000,0,0.49,0.51,0.0158082257068907
+"III",45,"N4",600,"","RP-tvc","pattern_box","intermediate minimum",1000,0,0.112,0.888,0.00997276290703835
+"III",46,"N5",600,"","RP-tvc","pattern_box","intermediate minimum",1000,0,0.062,0.938,0.00762600813007697
+"II",15,"S2",300,"","weibull-M2","pattern_box","decreasing",500,0.192,0,0.808,0
+"II",16,"S6",300,"","weibull-M2","pattern_box","decreasing",500,0.06,0,0.94,0
+"II",17,"N3",300,"","weibull-M2","pattern_box","intermediate minimum",500,0.83,0,0.17,0
+"II",18,"N3L",300,"","weibull-M2","pattern_box","intermediate minimum",500,0.482,0,0.518,0
+"II",19,"S2",600,"","weibull-M2","pattern_box","decreasing",500,0.52,0,0.48,0
+"II",20,"S6",600,"","weibull-M2","pattern_box","decreasing",500,0.138,0,0.862,0
+"II",21,"N3",600,"","weibull-M2","pattern_box","intermediate minimum",500,0.998,0,0.002,0
+"II",22,"N3L",600,"","weibull-M2","pattern_box","intermediate minimum",500,0.894,0,0.106,0
+"III",23,"S1",300,"","Cox-PW","pattern_ellipse","boundary",1000,0,0,1,0
+"III",24,"S2",300,"","Cox-PW","pattern_ellipse","decreasing",1000,0.001,0.001,0.998,0.000999499874937461
+"III",25,"S3",300,"","Cox-PW","pattern_ellipse","decreasing",1000,0,0.002,0.998,0.00141279864099595
+"III",26,"S4",300,"","Cox-PW","pattern_ellipse","increasing",1000,0,0,1,0
+"III",27,"S5",300,"","Cox-PW","pattern_ellipse","decreasing",1000,0.001,0,0.999,0
+"III",28,"S6",300,"","Cox-PW","pattern_ellipse","decreasing",1000,0.002,0.001,0.997,0.000999499874937461
+"III",29,"N0",300,"","Cox-PW","pattern_ellipse","boundary",1000,0,0,1,0
+"III",30,"N1",300,"","Cox-PW","pattern_ellipse","intermediate minimum",1000,0.577,0,0.423,0
+"III",31,"N2",300,"","Cox-PW","pattern_ellipse","intermediate maximum",1000,0.089,0,0.911,0
+"III",32,"N3",300,"","Cox-PW","pattern_ellipse","intermediate minimum",1000,0.687,0,0.313,0
+"III",33,"N4",300,"","Cox-PW","pattern_ellipse","intermediate minimum",1000,0.041,0,0.959,0
+"III",34,"N5",300,"","Cox-PW","pattern_ellipse","intermediate minimum",1000,0.055,0,0.945,0
+"III",35,"S1",600,"","Cox-PW","pattern_ellipse","boundary",1000,0,0,1,0
+"III",36,"S2",600,"","Cox-PW","pattern_ellipse","decreasing",1000,0.01,0.004,0.986,0.00199599599197994
+"III",37,"S3",600,"","Cox-PW","pattern_ellipse","decreasing",1000,0.001,0.001,0.998,0.000999499874937461
+"III",38,"S4",600,"","Cox-PW","pattern_ellipse","increasing",1000,0.001,0.001,0.998,0.000999499874937461
+"III",39,"S5",600,"","Cox-PW","pattern_ellipse","decreasing",1000,0.006,0.002,0.992,0.00141279864099595
+"III",40,"S6",600,"","Cox-PW","pattern_ellipse","decreasing",1000,0.005,0,0.995,0
+"III",41,"N0",600,"","Cox-PW","pattern_ellipse","boundary",1000,0,0.001,0.999,0.000999499874937461
+"III",42,"N1",600,"","Cox-PW","pattern_ellipse","intermediate minimum",1000,0.943,0,0.057,0
+"III",43,"N2",600,"","Cox-PW","pattern_ellipse","intermediate maximum",1000,0.304,0,0.696,0
+"III",44,"N3",600,"","Cox-PW","pattern_ellipse","intermediate minimum",1000,0.984,0,0.016,0
+"III",45,"N4",600,"","Cox-PW","pattern_ellipse","intermediate minimum",1000,0.13,0,0.87,0
+"III",46,"N5",600,"","Cox-PW","pattern_ellipse","intermediate minimum",1000,0.182,0,0.818,0
+"V",47,"S2",100,"n = 100","Cox-PW","pattern_ellipse","decreasing",1000,0,0.001,0.999,0.000999499874937461
+"V",48,"S2",1000,"n = 1000","Cox-PW","pattern_ellipse","decreasing",1000,0.032,0,0.968,0
+"V",49,"S2",300,"40% annual dropout","Cox-PW","pattern_ellipse","decreasing",1000,0,0.002,0.998,0.00141279864099595
+"V",50,"S2",300,"analysis at 15 months","Cox-PW","pattern_ellipse","decreasing",1000,0.001,0.001,0.998,0.000999499874937461
+"V",51,"S2",300,"prognostic covariate (HR 2)","Cox-PW","pattern_ellipse","decreasing",1000,0.001,0.002,0.997,0.00141279864099595
+"V",52,"N1",100,"n = 100","Cox-PW","pattern_ellipse","intermediate minimum",1000,0.07,0,0.93,0
+"V",53,"N1",1000,"n = 1000","Cox-PW","pattern_ellipse","intermediate minimum",1000,0.999,0,0.001,0
+"V",54,"N1",300,"40% annual dropout","Cox-PW","pattern_ellipse","intermediate minimum",1000,0.39,0,0.61,0
+"V",55,"N1",300,"analysis at 15 months","Cox-PW","pattern_ellipse","intermediate minimum",1000,0.055,0,0.945,0
+"V",56,"N1",300,"prognostic covariate (HR 2)","Cox-PW","pattern_ellipse","intermediate minimum",1000,0.618,0,0.382,0
+"III",23,"S1",300,"","Cox-spline","pattern_ellipse","boundary",1000,0,0,1,0
+"III",24,"S2",300,"","Cox-spline","pattern_ellipse","decreasing",1000,0.043,0,0.957,0
+"III",25,"S3",300,"","Cox-spline","pattern_ellipse","decreasing",1000,0.007,0,0.993,0
+"III",26,"S4",300,"","Cox-spline","pattern_ellipse","increasing",1000,0.006,0,0.994,0
+"III",27,"S5",300,"","Cox-spline","pattern_ellipse","decreasing",1000,0.089,0,0.911,0
+"III",28,"S6",300,"","Cox-spline","pattern_ellipse","decreasing",1000,0.013,0,0.987,0
+"III",29,"N0",300,"","Cox-spline","pattern_ellipse","boundary",1000,0,0,1,0
+"III",30,"N1",300,"","Cox-spline","pattern_ellipse","intermediate minimum",1000,0.125,0,0.875,0
+"III",31,"N2",300,"","Cox-spline","pattern_ellipse","intermediate maximum",1000,0.037,0,0.963,0
+"III",32,"N3",300,"","Cox-spline","pattern_ellipse","intermediate minimum",1000,0.209,0,0.791,0
+"III",33,"N4",300,"","Cox-spline","pattern_ellipse","intermediate minimum",1000,0.007,0,0.993,0
+"III",34,"N5",300,"","Cox-spline","pattern_ellipse","intermediate minimum",1000,0.007,0.001,0.992,0.000999499874937461
+"III",35,"S1",600,"","Cox-spline","pattern_ellipse","boundary",1000,0,0.002,0.998,0.00141279864099595
+"III",36,"S2",600,"","Cox-spline","pattern_ellipse","decreasing",1000,0.131,0,0.869,0
+"III",37,"S3",600,"","Cox-spline","pattern_ellipse","decreasing",1000,0.022,0,0.978,0
+"III",38,"S4",600,"","Cox-spline","pattern_ellipse","increasing",1000,0.022,0,0.978,0
+"III",39,"S5",600,"","Cox-spline","pattern_ellipse","decreasing",1000,0.266,0,0.734,0
+"III",40,"S6",600,"","Cox-spline","pattern_ellipse","decreasing",1000,0.052,0.001,0.947,0.000999499874937461
+"III",41,"N0",600,"","Cox-spline","pattern_ellipse","boundary",1000,0,0.002,0.998,0.00141279864099595
+"III",42,"N1",600,"","Cox-spline","pattern_ellipse","intermediate minimum",1000,0.319,0,0.681,0
+"III",43,"N2",600,"","Cox-spline","pattern_ellipse","intermediate maximum",1000,0.173,0,0.827,0
+"III",44,"N3",600,"","Cox-spline","pattern_ellipse","intermediate minimum",1000,0.479,0,0.521,0
+"III",45,"N4",600,"","Cox-spline","pattern_ellipse","intermediate minimum",1000,0.02,0.001,0.979,0.000999499874937461
+"III",46,"N5",600,"","Cox-spline","pattern_ellipse","intermediate minimum",1000,0.017,0,0.983,0
+"II",15,"S2",300,"","gamma-M2","pattern_ellipse","decreasing",500,0.108,0,0.892,0
+"II",16,"S6",300,"","gamma-M2","pattern_ellipse","decreasing",500,0.054,0,0.946,0
+"II",17,"N3",300,"","gamma-M2","pattern_ellipse","intermediate minimum",500,0.932,0,0.068,0
+"II",18,"N3L",300,"","gamma-M2","pattern_ellipse","intermediate minimum",500,0.696,0,0.304,0
+"II",19,"S2",600,"","gamma-M2","pattern_ellipse","decreasing",500,0.512,0,0.488,0
+"II",20,"S6",600,"","gamma-M2","pattern_ellipse","decreasing",500,0.21,0,0.79,0
+"II",21,"N3",600,"","gamma-M2","pattern_ellipse","intermediate minimum",500,1,0,0,0
+"II",22,"N3L",600,"","gamma-M2","pattern_ellipse","intermediate minimum",500,0.986,0,0.014,0
+"II",15,"S2",300,"","genf-M2","pattern_ellipse","decreasing",493,0.00811359026369168,0.00202839756592292,0.989858012170385,0.00202633932331681
+"II",16,"S6",300,"","genf-M2","pattern_ellipse","decreasing",486,0.00205761316872428,0,0.997942386831276,0
+"II",17,"N3",300,"","genf-M2","pattern_ellipse","intermediate minimum",497,0.955734406438632,0,0.0442655935613682,0
+"II",18,"N3L",300,"","genf-M2","pattern_ellipse","intermediate minimum",498,0.927710843373494,0,0.072289156626506,0
+"II",19,"S2",600,"","genf-M2","pattern_ellipse","decreasing",500,0.03,0,0.97,0
+"II",20,"S6",600,"","genf-M2","pattern_ellipse","decreasing",496,0.0201612903225806,0,0.979838709677419,0
+"II",21,"N3",600,"","genf-M2","pattern_ellipse","intermediate minimum",500,1,0,0,0
+"II",22,"N3L",600,"","genf-M2","pattern_ellipse","intermediate minimum",498,0.997991967871486,0,0.00200803212851406,0
+"II",15,"S2",300,"","gengamma-M2","pattern_ellipse","decreasing",500,0.012,0,0.988,0
+"II",16,"S6",300,"","gengamma-M2","pattern_ellipse","decreasing",500,0.006,0,0.994,0
+"II",17,"N3",300,"","gengamma-M2","pattern_ellipse","intermediate minimum",500,0.944,0,0.056,0
+"II",18,"N3L",300,"","gengamma-M2","pattern_ellipse","intermediate minimum",500,0.932,0,0.068,0
+"II",19,"S2",600,"","gengamma-M2","pattern_ellipse","decreasing",500,0.068,0,0.932,0
+"II",20,"S6",600,"","gengamma-M2","pattern_ellipse","decreasing",500,0.052,0,0.948,0
+"II",21,"N3",600,"","gengamma-M2","pattern_ellipse","intermediate minimum",500,1,0,0,0
+"II",22,"N3L",600,"","gengamma-M2","pattern_ellipse","intermediate minimum",500,0.998,0,0.002,0
+"III",23,"S1",300,"","HWW-2R","pattern_ellipse","boundary",1000,0,0.015,0.985,0.00384382621875651
+"III",24,"S2",300,"","HWW-2R","pattern_ellipse","decreasing",1000,0.415,0,0.585,0
+"III",25,"S3",300,"","HWW-2R","pattern_ellipse","decreasing",1000,0.113,0,0.887,0
+"III",26,"S4",300,"","HWW-2R","pattern_ellipse","increasing",1000,0.126,0,0.874,0
+"III",27,"S5",300,"","HWW-2R","pattern_ellipse","decreasing",1000,0.486,0,0.514,0
+"III",28,"S6",300,"","HWW-2R","pattern_ellipse","decreasing",1000,0.236,0,0.764,0
+"III",29,"N0",300,"","HWW-2R","pattern_ellipse","boundary",1000,0,0.017,0.983,0.00408790900094413
+"III",30,"N1",300,"","HWW-2R","pattern_ellipse","intermediate minimum",1000,0,0.025,0.975,0.00493710441453287
+"III",31,"N2",300,"","HWW-2R","pattern_ellipse","intermediate maximum",1000,0,0.023,0.977,0.00474035863622153
+"III",32,"N3",300,"","HWW-2R","pattern_ellipse","intermediate minimum",1000,0,0.029,0.971,0.00530650544143695
+"III",33,"N4",300,"","HWW-2R","pattern_ellipse","intermediate minimum",1000,0,0.024,0.976,0.00483983470792134
+"III",34,"N5",300,"","HWW-2R","pattern_ellipse","intermediate minimum",1000,0,0.022,0.978,0.00463853425124791
+"III",35,"S1",600,"","HWW-2R","pattern_ellipse","boundary",1000,0,0.015,0.985,0.00384382621875651
+"III",36,"S2",600,"","HWW-2R","pattern_ellipse","decreasing",1000,0.736,0,0.264,0
+"III",37,"S3",600,"","HWW-2R","pattern_ellipse","decreasing",1000,0.201,0,0.799,0
+"III",38,"S4",600,"","HWW-2R","pattern_ellipse","increasing",1000,0.253,0,0.747,0
+"III",39,"S5",600,"","HWW-2R","pattern_ellipse","decreasing",1000,0.841,0,0.159,0
+"III",40,"S6",600,"","HWW-2R","pattern_ellipse","decreasing",1000,0.541,0,0.459,0
+"III",41,"N0",600,"","HWW-2R","pattern_ellipse","boundary",1000,0,0.014,0.986,0.00371537346709587
+"III",42,"N1",600,"","HWW-2R","pattern_ellipse","intermediate minimum",1000,0,0.028,0.972,0.0052168956286282
+"III",43,"N2",600,"","HWW-2R","pattern_ellipse","intermediate maximum",1000,0,0.017,0.983,0.00408790900094413
+"III",44,"N3",600,"","HWW-2R","pattern_ellipse","intermediate minimum",1000,0,0.035,0.965,0.00581162627841812
+"III",45,"N4",600,"","HWW-2R","pattern_ellipse","intermediate minimum",1000,0,0.03,0.97,0.00539444158370447
+"III",46,"N5",600,"","HWW-2R","pattern_ellipse","intermediate minimum",1000,0,0.022,0.978,0.00463853425124791
+"V",47,"S2",100,"n = 100","HWW-2R","pattern_ellipse","decreasing",1000,0.115,0,0.885,0
+"V",48,"S2",1000,"n = 1000","HWW-2R","pattern_ellipse","decreasing",1000,0.938,0,0.062,0
+"V",49,"S2",300,"40% annual dropout","HWW-2R","pattern_ellipse","decreasing",1000,0.349,0,0.651,0
+"V",50,"S2",300,"analysis at 15 months","HWW-2R","pattern_ellipse","decreasing",1000,0.327,0,0.673,0
+"V",51,"S2",300,"prognostic covariate (HR 2)","HWW-2R","pattern_ellipse","decreasing",1000,0.52,0,0.48,0
+"V",52,"N1",100,"n = 100","HWW-2R","pattern_ellipse","intermediate minimum",1000,0,0.022,0.978,0.00463853425124791
+"V",53,"N1",1000,"n = 1000","HWW-2R","pattern_ellipse","intermediate minimum",1000,0,0.03,0.97,0.00539444158370447
+"V",54,"N1",300,"40% annual dropout","HWW-2R","pattern_ellipse","intermediate minimum",1000,0,0.026,0.974,0.00503229569878401
+"V",55,"N1",300,"analysis at 15 months","HWW-2R","pattern_ellipse","intermediate minimum",1000,0,0.397,0.603,0.0154722655096143
+"V",56,"N1",300,"prognostic covariate (HR 2)","HWW-2R","pattern_ellipse","intermediate minimum",1000,0,0.036,0.964,0.00589101010014412
+"III",23,"S1",300,"","HWW-M0","pattern_ellipse","boundary",1000,0,0,1,0
+"III",24,"S2",300,"","HWW-M0","pattern_ellipse","decreasing",1000,0,0,1,0
+"III",25,"S3",300,"","HWW-M0","pattern_ellipse","decreasing",1000,0,0,1,0
+"III",26,"S4",300,"","HWW-M0","pattern_ellipse","increasing",1000,0,0,1,0
+"III",27,"S5",300,"","HWW-M0","pattern_ellipse","decreasing",1000,0,0,1,0
+"III",28,"S6",300,"","HWW-M0","pattern_ellipse","decreasing",1000,0,0,1,0
+"III",29,"N0",300,"","HWW-M0","pattern_ellipse","boundary",1000,0,0,1,0
+"III",30,"N1",300,"","HWW-M0","pattern_ellipse","intermediate minimum",1000,0,0,1,0
+"III",31,"N2",300,"","HWW-M0","pattern_ellipse","intermediate maximum",1000,0,0,1,0
+"III",32,"N3",300,"","HWW-M0","pattern_ellipse","intermediate minimum",1000,0,0,1,0
+"III",33,"N4",300,"","HWW-M0","pattern_ellipse","intermediate minimum",1000,0,0,1,0
+"III",34,"N5",300,"","HWW-M0","pattern_ellipse","intermediate minimum",1000,0,0,1,0
+"III",35,"S1",600,"","HWW-M0","pattern_ellipse","boundary",1000,0,0,1,0
+"III",36,"S2",600,"","HWW-M0","pattern_ellipse","decreasing",1000,0,0,1,0
+"III",37,"S3",600,"","HWW-M0","pattern_ellipse","decreasing",1000,0,0,1,0
+"III",38,"S4",600,"","HWW-M0","pattern_ellipse","increasing",1000,0,0,1,0
+"III",39,"S5",600,"","HWW-M0","pattern_ellipse","decreasing",1000,0,0,1,0
+"III",40,"S6",600,"","HWW-M0","pattern_ellipse","decreasing",1000,0,0,1,0
+"III",41,"N0",600,"","HWW-M0","pattern_ellipse","boundary",1000,0,0,1,0
+"III",42,"N1",600,"","HWW-M0","pattern_ellipse","intermediate minimum",1000,0,0,1,0
+"III",43,"N2",600,"","HWW-M0","pattern_ellipse","intermediate maximum",1000,0,0,1,0
+"III",44,"N3",600,"","HWW-M0","pattern_ellipse","intermediate minimum",1000,0,0,1,0
+"III",45,"N4",600,"","HWW-M0","pattern_ellipse","intermediate minimum",1000,0,0,1,0
+"III",46,"N5",600,"","HWW-M0","pattern_ellipse","intermediate minimum",1000,0,0,1,0
+"V",47,"S2",100,"n = 100","HWW-M0","pattern_ellipse","decreasing",1000,0,0,1,0
+"V",48,"S2",1000,"n = 1000","HWW-M0","pattern_ellipse","decreasing",1000,0,0,1,0
+"V",49,"S2",300,"40% annual dropout","HWW-M0","pattern_ellipse","decreasing",1000,0,0,1,0
+"V",50,"S2",300,"analysis at 15 months","HWW-M0","pattern_ellipse","decreasing",1000,0,0,1,0
+"V",51,"S2",300,"prognostic covariate (HR 2)","HWW-M0","pattern_ellipse","decreasing",1000,0,0,1,0
+"V",52,"N1",100,"n = 100","HWW-M0","pattern_ellipse","intermediate minimum",1000,0,0,1,0
+"V",53,"N1",1000,"n = 1000","HWW-M0","pattern_ellipse","intermediate minimum",1000,0,0,1,0
+"V",54,"N1",300,"40% annual dropout","HWW-M0","pattern_ellipse","intermediate minimum",1000,0,0,1,0
+"V",55,"N1",300,"analysis at 15 months","HWW-M0","pattern_ellipse","intermediate minimum",1000,0,0,1,0
+"V",56,"N1",300,"prognostic covariate (HR 2)","HWW-M0","pattern_ellipse","intermediate minimum",1000,0,0,1,0
+"III",23,"S1",300,"","HWW-M1","pattern_ellipse","boundary",1000,0,0,1,0
+"III",24,"S2",300,"","HWW-M1","pattern_ellipse","decreasing",1000,0.003,0.001,0.996,0.000999499874937461
+"III",25,"S3",300,"","HWW-M1","pattern_ellipse","decreasing",1000,0,0.001,0.999,0.000999499874937461
+"III",26,"S4",300,"","HWW-M1","pattern_ellipse","increasing",1000,0,0,1,0
+"III",27,"S5",300,"","HWW-M1","pattern_ellipse","decreasing",1000,0.003,0,0.997,0
+"III",28,"S6",300,"","HWW-M1","pattern_ellipse","decreasing",1000,0.005,0,0.995,0
+"III",29,"N0",300,"","HWW-M1","pattern_ellipse","boundary",1000,0,0,1,0
+"III",30,"N1",300,"","HWW-M1","pattern_ellipse","intermediate minimum",1000,0.452,0,0.548,0
+"III",31,"N2",300,"","HWW-M1","pattern_ellipse","intermediate maximum",1000,0.054,0,0.946,0
+"III",32,"N3",300,"","HWW-M1","pattern_ellipse","intermediate minimum",1000,0.548,0,0.452,0
+"III",33,"N4",300,"","HWW-M1","pattern_ellipse","intermediate minimum",1000,0.035,0,0.965,0
+"III",34,"N5",300,"","HWW-M1","pattern_ellipse","intermediate minimum",1000,0.047,0,0.953,0
+"III",35,"S1",600,"","HWW-M1","pattern_ellipse","boundary",1000,0,0,1,0
+"III",36,"S2",600,"","HWW-M1","pattern_ellipse","decreasing",1000,0.012,0.002,0.986,0.00141279864099595
+"III",37,"S3",600,"","HWW-M1","pattern_ellipse","decreasing",1000,0.004,0.001,0.995,0.000999499874937461
+"III",38,"S4",600,"","HWW-M1","pattern_ellipse","increasing",1000,0,0,1,0
+"III",39,"S5",600,"","HWW-M1","pattern_ellipse","decreasing",1000,0.013,0,0.987,0
+"III",40,"S6",600,"","HWW-M1","pattern_ellipse","decreasing",1000,0.013,0,0.987,0
+"III",41,"N0",600,"","HWW-M1","pattern_ellipse","boundary",1000,0,0,1,0
+"III",42,"N1",600,"","HWW-M1","pattern_ellipse","intermediate minimum",1000,0.893,0,0.107,0
+"III",43,"N2",600,"","HWW-M1","pattern_ellipse","intermediate maximum",1000,0.254,0,0.746,0
+"III",44,"N3",600,"","HWW-M1","pattern_ellipse","intermediate minimum",1000,0.933,0,0.067,0
+"III",45,"N4",600,"","HWW-M1","pattern_ellipse","intermediate minimum",1000,0.135,0,0.865,0
+"III",46,"N5",600,"","HWW-M1","pattern_ellipse","intermediate minimum",1000,0.164,0,0.836,0
+"V",47,"S2",100,"n = 100","HWW-M1","pattern_ellipse","decreasing",1000,0,0.001,0.999,0.000999499874937461
+"V",48,"S2",1000,"n = 1000","HWW-M1","pattern_ellipse","decreasing",1000,0.04,0,0.96,0
+"V",49,"S2",300,"40% annual dropout","HWW-M1","pattern_ellipse","decreasing",1000,0.002,0.003,0.995,0.00172945077987204
+"V",50,"S2",300,"analysis at 15 months","HWW-M1","pattern_ellipse","decreasing",1000,0.001,0.001,0.998,0.000999499874937461
+"V",51,"S2",300,"prognostic covariate (HR 2)","HWW-M1","pattern_ellipse","decreasing",1000,0.005,0.001,0.994,0.000999499874937461
+"V",52,"N1",100,"n = 100","HWW-M1","pattern_ellipse","intermediate minimum",1000,0.048,0,0.952,0
+"V",53,"N1",1000,"n = 1000","HWW-M1","pattern_ellipse","intermediate minimum",1000,0.989,0,0.011,0
+"V",54,"N1",300,"40% annual dropout","HWW-M1","pattern_ellipse","intermediate minimum",1000,0.28,0,0.72,0
+"V",55,"N1",300,"analysis at 15 months","HWW-M1","pattern_ellipse","intermediate minimum",1000,0.064,0,0.936,0
+"V",56,"N1",300,"prognostic covariate (HR 2)","HWW-M1","pattern_ellipse","intermediate minimum",1000,0.472,0,0.528,0
+"II",15,"S2",300,"","HWW-M2","pattern_ellipse","decreasing",500,0.008,0.004,0.988,0.00282276460230038
+"II",16,"S6",300,"","HWW-M2","pattern_ellipse","decreasing",500,0.004,0.004,0.992,0.00282276460230038
+"II",17,"N3",300,"","HWW-M2","pattern_ellipse","intermediate minimum",500,0.952,0,0.048,0
+"II",18,"N3L",300,"","HWW-M2","pattern_ellipse","intermediate minimum",500,0.95,0,0.05,0
+"II",19,"S2",600,"","HWW-M2","pattern_ellipse","decreasing",500,0.024,0,0.976,0
+"II",20,"S6",600,"","HWW-M2","pattern_ellipse","decreasing",500,0.018,0,0.982,0
+"II",21,"N3",600,"","HWW-M2","pattern_ellipse","intermediate minimum",500,1,0,0,0
+"II",22,"N3L",600,"","HWW-M2","pattern_ellipse","intermediate minimum",500,0.998,0,0.002,0
+"III",23,"S1",300,"","HWW-M2","pattern_ellipse","boundary",1000,0,0,1,0
+"III",24,"S2",300,"","HWW-M2","pattern_ellipse","decreasing",1000,0.005,0.003,0.992,0.00172945077987204
+"III",25,"S3",300,"","HWW-M2","pattern_ellipse","decreasing",1000,0.001,0,0.999,0
+"III",26,"S4",300,"","HWW-M2","pattern_ellipse","increasing",1000,0.003,0,0.997,0
+"III",27,"S5",300,"","HWW-M2","pattern_ellipse","decreasing",1000,0.015,0.001,0.984,0.000999499874937461
+"III",28,"S6",300,"","HWW-M2","pattern_ellipse","decreasing",1000,0.004,0,0.996,0
+"III",29,"N0",300,"","HWW-M2","pattern_ellipse","boundary",1000,0,0,1,0
+"III",30,"N1",300,"","HWW-M2","pattern_ellipse","intermediate minimum",1000,0.846,0,0.154,0
+"III",31,"N2",300,"","HWW-M2","pattern_ellipse","intermediate maximum",1000,0.183,0,0.817,0
+"III",32,"N3",300,"","HWW-M2","pattern_ellipse","intermediate minimum",1000,0.946,0,0.054,0
+"III",33,"N4",300,"","HWW-M2","pattern_ellipse","intermediate minimum",1000,0.049,0,0.951,0
+"III",34,"N5",300,"","HWW-M2","pattern_ellipse","intermediate minimum",1000,0.057,0,0.943,0
+"III",35,"S1",600,"","HWW-M2","pattern_ellipse","boundary",1000,0,0.001,0.999,0.000999499874937461
+"III",36,"S2",600,"","HWW-M2","pattern_ellipse","decreasing",1000,0.027,0.002,0.971,0.00141279864099595
+"III",37,"S3",600,"","HWW-M2","pattern_ellipse","decreasing",1000,0.003,0,0.997,0
+"III",38,"S4",600,"","HWW-M2","pattern_ellipse","increasing",1000,0.004,0,0.996,0
+"III",39,"S5",600,"","HWW-M2","pattern_ellipse","decreasing",1000,0.036,0.001,0.963,0.000999499874937461
+"III",40,"S6",600,"","HWW-M2","pattern_ellipse","decreasing",1000,0.018,0.001,0.981,0.000999499874937461
+"III",41,"N0",600,"","HWW-M2","pattern_ellipse","boundary",1000,0,0,1,0
+"III",42,"N1",600,"","HWW-M2","pattern_ellipse","intermediate minimum",1000,0.999,0,0.001,0
+"III",43,"N2",600,"","HWW-M2","pattern_ellipse","intermediate maximum",1000,0.609,0,0.391,0
+"III",44,"N3",600,"","HWW-M2","pattern_ellipse","intermediate minimum",1000,1,0,0,0
+"III",45,"N4",600,"","HWW-M2","pattern_ellipse","intermediate minimum",1000,0.206,0,0.794,0
+"III",46,"N5",600,"","HWW-M2","pattern_ellipse","intermediate minimum",1000,0.229,0,0.771,0
+"V",47,"S2",100,"n = 100","HWW-M2","pattern_ellipse","decreasing",1000,0,0.001,0.999,0.000999499874937461
+"V",48,"S2",1000,"n = 1000","HWW-M2","pattern_ellipse","decreasing",1000,0.057,0.001,0.942,0.000999499874937461
+"V",49,"S2",300,"40% annual dropout","HWW-M2","pattern_ellipse","decreasing",1000,0.004,0.005,0.991,0.00223047080231955
+"V",50,"S2",300,"analysis at 15 months","HWW-M2","pattern_ellipse","decreasing",1000,0.002,0.007,0.991,0.00263647491928143
+"V",51,"S2",300,"prognostic covariate (HR 2)","HWW-M2","pattern_ellipse","decreasing",1000,0.014,0.001,0.985,0.000999499874937461
+"V",52,"N1",100,"n = 100","HWW-M2","pattern_ellipse","intermediate minimum",1000,0.195,0,0.805,0
+"V",53,"N1",1000,"n = 1000","HWW-M2","pattern_ellipse","intermediate minimum",1000,1,0,0,0
+"V",54,"N1",300,"40% annual dropout","HWW-M2","pattern_ellipse","intermediate minimum",1000,0.728,0,0.272,0
+"V",55,"N1",300,"analysis at 15 months","HWW-M2","pattern_ellipse","intermediate minimum",1000,0.232,0.001,0.767,0.000999499874937461
+"V",56,"N1",300,"prognostic covariate (HR 2)","HWW-M2","pattern_ellipse","intermediate minimum",1000,0.905,0,0.095,0
+"III",23,"S1",300,"","HWW-M2 (t_M = 3)","pattern_ellipse","boundary",1000,0,0.001,0.999,0.000999499874937461
+"III",24,"S2",300,"","HWW-M2 (t_M = 3)","pattern_ellipse","decreasing",1000,0.029,0.001,0.97,0.000999499874937461
+"III",25,"S3",300,"","HWW-M2 (t_M = 3)","pattern_ellipse","decreasing",1000,0.003,0,0.997,0
+"III",26,"S4",300,"","HWW-M2 (t_M = 3)","pattern_ellipse","increasing",1000,0,0,1,0
+"III",27,"S5",300,"","HWW-M2 (t_M = 3)","pattern_ellipse","decreasing",1000,0.045,0,0.955,0
+"III",28,"S6",300,"","HWW-M2 (t_M = 3)","pattern_ellipse","decreasing",1000,0.011,0.001,0.988,0.000999499874937461
+"III",29,"N0",300,"","HWW-M2 (t_M = 3)","pattern_ellipse","boundary",1000,0,0,1,0
+"III",30,"N1",300,"","HWW-M2 (t_M = 3)","pattern_ellipse","intermediate minimum",1000,0.131,0,0.869,0
+"III",31,"N2",300,"","HWW-M2 (t_M = 3)","pattern_ellipse","intermediate maximum",1000,0.065,0,0.935,0
+"III",32,"N3",300,"","HWW-M2 (t_M = 3)","pattern_ellipse","intermediate minimum",1000,0.305,0,0.695,0
+"III",33,"N4",300,"","HWW-M2 (t_M = 3)","pattern_ellipse","intermediate minimum",1000,0.009,0,0.991,0
+"III",34,"N5",300,"","HWW-M2 (t_M = 3)","pattern_ellipse","intermediate minimum",1000,0.014,0,0.986,0
+"III",35,"S1",600,"","HWW-M2 (t_M = 3)","pattern_ellipse","boundary",1000,0,0.002,0.998,0.00141279864099595
+"III",36,"S2",600,"","HWW-M2 (t_M = 3)","pattern_ellipse","decreasing",1000,0.066,0.001,0.933,0.000999499874937461
+"III",37,"S3",600,"","HWW-M2 (t_M = 3)","pattern_ellipse","decreasing",1000,0.009,0,0.991,0
+"III",38,"S4",600,"","HWW-M2 (t_M = 3)","pattern_ellipse","increasing",1000,0.01,0,0.99,0
+"III",39,"S5",600,"","HWW-M2 (t_M = 3)","pattern_ellipse","decreasing",1000,0.115,0,0.885,0
+"III",40,"S6",600,"","HWW-M2 (t_M = 3)","pattern_ellipse","decreasing",1000,0.024,0.001,0.975,0.000999499874937461
+"III",41,"N0",600,"","HWW-M2 (t_M = 3)","pattern_ellipse","boundary",1000,0,0.001,0.999,0.000999499874937461
+"III",42,"N1",600,"","HWW-M2 (t_M = 3)","pattern_ellipse","intermediate minimum",1000,0.531,0,0.469,0
+"III",43,"N2",600,"","HWW-M2 (t_M = 3)","pattern_ellipse","intermediate maximum",1000,0.301,0,0.699,0
+"III",44,"N3",600,"","HWW-M2 (t_M = 3)","pattern_ellipse","intermediate minimum",1000,0.836,0,0.164,0
+"III",45,"N4",600,"","HWW-M2 (t_M = 3)","pattern_ellipse","intermediate minimum",1000,0.034,0.001,0.965,0.000999499874937461
+"III",46,"N5",600,"","HWW-M2 (t_M = 3)","pattern_ellipse","intermediate minimum",1000,0.062,0,0.938,0
+"III",23,"S1",300,"","HWW-M2 sandwich","pattern_ellipse","boundary",1000,0,0,1,0
+"III",24,"S2",300,"","HWW-M2 sandwich","pattern_ellipse","decreasing",1000,0.006,0.003,0.991,0.00172945077987204
+"III",25,"S3",300,"","HWW-M2 sandwich","pattern_ellipse","decreasing",1000,0.001,0,0.999,0
+"III",26,"S4",300,"","HWW-M2 sandwich","pattern_ellipse","increasing",1000,0.003,0,0.997,0
+"III",27,"S5",300,"","HWW-M2 sandwich","pattern_ellipse","decreasing",1000,0.016,0.001,0.983,0.000999499874937461
+"III",28,"S6",300,"","HWW-M2 sandwich","pattern_ellipse","decreasing",1000,0.004,0,0.996,0
+"III",29,"N0",300,"","HWW-M2 sandwich","pattern_ellipse","boundary",1000,0,0.001,0.999,0.000999499874937461
+"III",30,"N1",300,"","HWW-M2 sandwich","pattern_ellipse","intermediate minimum",1000,0.853,0,0.147,0
+"III",31,"N2",300,"","HWW-M2 sandwich","pattern_ellipse","intermediate maximum",1000,0.185,0,0.815,0
+"III",32,"N3",300,"","HWW-M2 sandwich","pattern_ellipse","intermediate minimum",1000,0.941,0,0.059,0
+"III",33,"N4",300,"","HWW-M2 sandwich","pattern_ellipse","intermediate minimum",1000,0.049,0,0.951,0
+"III",34,"N5",300,"","HWW-M2 sandwich","pattern_ellipse","intermediate minimum",1000,0.061,0,0.939,0
+"III",35,"S1",600,"","HWW-M2 sandwich","pattern_ellipse","boundary",1000,0,0.001,0.999,0.000999499874937461
+"III",36,"S2",600,"","HWW-M2 sandwich","pattern_ellipse","decreasing",1000,0.026,0.003,0.971,0.00172945077987204
+"III",37,"S3",600,"","HWW-M2 sandwich","pattern_ellipse","decreasing",1000,0.002,0,0.998,0
+"III",38,"S4",600,"","HWW-M2 sandwich","pattern_ellipse","increasing",1000,0.003,0,0.997,0
+"III",39,"S5",600,"","HWW-M2 sandwich","pattern_ellipse","decreasing",1000,0.033,0.001,0.966,0.000999499874937461
+"III",40,"S6",600,"","HWW-M2 sandwich","pattern_ellipse","decreasing",1000,0.021,0.001,0.978,0.000999499874937461
+"III",41,"N0",600,"","HWW-M2 sandwich","pattern_ellipse","boundary",1000,0,0,1,0
+"III",42,"N1",600,"","HWW-M2 sandwich","pattern_ellipse","intermediate minimum",1000,0.999,0,0.001,0
+"III",43,"N2",600,"","HWW-M2 sandwich","pattern_ellipse","intermediate maximum",1000,0.625,0,0.375,0
+"III",44,"N3",600,"","HWW-M2 sandwich","pattern_ellipse","intermediate minimum",1000,1,0,0,0
+"III",45,"N4",600,"","HWW-M2 sandwich","pattern_ellipse","intermediate minimum",1000,0.204,0,0.796,0
+"III",46,"N5",600,"","HWW-M2 sandwich","pattern_ellipse","intermediate minimum",1000,0.227,0,0.773,0
+"V",47,"S2",100,"n = 100","HWW-M2 sandwich","pattern_ellipse","decreasing",1000,0.001,0.003,0.996,0.00172945077987204
+"V",48,"S2",1000,"n = 1000","HWW-M2 sandwich","pattern_ellipse","decreasing",1000,0.066,0.001,0.933,0.000999499874937461
+"V",49,"S2",300,"40% annual dropout","HWW-M2 sandwich","pattern_ellipse","decreasing",1000,0.003,0.005,0.992,0.00223047080231955
+"V",50,"S2",300,"analysis at 15 months","HWW-M2 sandwich","pattern_ellipse","decreasing",1000,0,0.004,0.996,0.00199599599197994
+"V",51,"S2",300,"prognostic covariate (HR 2)","HWW-M2 sandwich","pattern_ellipse","decreasing",1000,0.012,0,0.988,0
+"V",52,"N1",100,"n = 100","HWW-M2 sandwich","pattern_ellipse","intermediate minimum",1000,0.203,0,0.797,0
+"V",53,"N1",1000,"n = 1000","HWW-M2 sandwich","pattern_ellipse","intermediate minimum",1000,1,0,0,0
+"V",54,"N1",300,"40% annual dropout","HWW-M2 sandwich","pattern_ellipse","intermediate minimum",1000,0.719,0,0.281,0
+"V",55,"N1",300,"analysis at 15 months","HWW-M2 sandwich","pattern_ellipse","intermediate minimum",1000,0.239,0.001,0.76,0.000999499874937461
+"V",56,"N1",300,"prognostic covariate (HR 2)","HWW-M2 sandwich","pattern_ellipse","intermediate minimum",1000,0.901,0,0.099,0
+"V",51,"S2",300,"prognostic covariate (HR 2)","HWW-M2 unadjusted","pattern_ellipse","decreasing",1000,0.01,0.001,0.989,0.000999499874937461
+"V",56,"N1",300,"prognostic covariate (HR 2)","HWW-M2 unadjusted","pattern_ellipse","intermediate minimum",1000,0.896,0,0.104,0
+"III",23,"S1",300,"","HWW-M3","pattern_ellipse","boundary",970,0,0.00721649484536083,0.992783505154639,0.00271771907234606
+"III",24,"S2",300,"","HWW-M3","pattern_ellipse","decreasing",1000,0.005,0,0.995,0
+"III",25,"S3",300,"","HWW-M3","pattern_ellipse","decreasing",995,0.00402010050251256,0,0.995979899497487,0
+"III",26,"S4",300,"","HWW-M3","pattern_ellipse","increasing",968,0.0144628099173554,0,0.985537190082645,0
+"III",27,"S5",300,"","HWW-M3","pattern_ellipse","decreasing",999,0.012012012012012,0.001001001001001,0.986986986986987,0.00100049987406046
+"III",28,"S6",300,"","HWW-M3","pattern_ellipse","decreasing",998,0.00501002004008016,0.00100200400801603,0.993987975951904,0.00100150187618394
+"III",29,"N0",300,"","HWW-M3","pattern_ellipse","boundary",985,0,0.0111675126903553,0.988832487309645,0.00334827773755147
+"III",30,"N1",300,"","HWW-M3","pattern_ellipse","intermediate minimum",1000,0,0.003,0.997,0.00172945077987204
+"III",31,"N2",300,"","HWW-M3","pattern_ellipse","intermediate maximum",975,0,0.00205128205128205,0.997948717948718,0.00144898701777134
+"III",32,"N3",300,"","HWW-M3","pattern_ellipse","intermediate minimum",1000,0,0.002,0.998,0.00141279864099595
+"III",33,"N4",300,"","HWW-M3","pattern_ellipse","intermediate minimum",997,0,0.00200601805416249,0.997993981945838,0.00141704551787444
+"III",34,"N5",300,"","HWW-M3","pattern_ellipse","intermediate minimum",997,0,0.00702106318956871,0.992978936810431,0.00264438009740571
+"III",35,"S1",600,"","HWW-M3","pattern_ellipse","boundary",985,0,0.00304568527918782,0.996954314720812,0.00175574736581215
+"III",36,"S2",600,"","HWW-M3","pattern_ellipse","decreasing",999,0.019019019019019,0,0.980980980980981,0
+"III",37,"S3",600,"","HWW-M3","pattern_ellipse","decreasing",998,0.0030060120240481,0,0.996993987975952,0
+"III",38,"S4",600,"","HWW-M3","pattern_ellipse","increasing",988,0.0101214574898785,0,0.989878542510121,0
+"III",39,"S5",600,"","HWW-M3","pattern_ellipse","decreasing",999,0.019019019019019,0,0.980980980980981,0
+"III",40,"S6",600,"","HWW-M3","pattern_ellipse","decreasing",1000,0.022,0,0.978,0
+"III",41,"N0",600,"","HWW-M3","pattern_ellipse","boundary",986,0,0.0050709939148073,0.994929006085193,0.00226206006907615
+"III",42,"N1",600,"","HWW-M3","pattern_ellipse","intermediate minimum",1000,0,0,1,0
+"III",43,"N2",600,"","HWW-M3","pattern_ellipse","intermediate maximum",993,0,0.00201409869083585,0.997985901309164,0.00142274789697538
+"III",44,"N3",600,"","HWW-M3","pattern_ellipse","intermediate minimum",1000,0,0.001,0.999,0.000999499874937461
+"III",45,"N4",600,"","HWW-M3","pattern_ellipse","intermediate minimum",1000,0,0,1,0
+"III",46,"N5",600,"","HWW-M3","pattern_ellipse","intermediate minimum",1000,0,0.003,0.997,0.00172945077987204
+"II",15,"S2",300,"","llogis-M2","pattern_ellipse","decreasing",500,0.018,0,0.982,0
+"II",16,"S6",300,"","llogis-M2","pattern_ellipse","decreasing",500,0.016,0,0.984,0
+"II",17,"N3",300,"","llogis-M2","pattern_ellipse","intermediate minimum",500,0.984,0,0.016,0
+"II",18,"N3L",300,"","llogis-M2","pattern_ellipse","intermediate minimum",500,0.922,0,0.078,0
+"II",19,"S2",600,"","llogis-M2","pattern_ellipse","decreasing",500,0.03,0.002,0.968,0.00199799899899875
+"II",20,"S6",600,"","llogis-M2","pattern_ellipse","decreasing",500,0.04,0,0.96,0
+"II",21,"N3",600,"","llogis-M2","pattern_ellipse","intermediate minimum",500,1,0,0,0
+"II",22,"N3L",600,"","llogis-M2","pattern_ellipse","intermediate minimum",500,0.998,0,0.002,0
+"II",15,"S2",300,"","lnorm-M2","pattern_ellipse","decreasing",500,0.002,0.004,0.994,0.00282276460230038
+"II",16,"S6",300,"","lnorm-M2","pattern_ellipse","decreasing",500,0.002,0.002,0.996,0.00199799899899875
+"II",17,"N3",300,"","lnorm-M2","pattern_ellipse","intermediate minimum",500,0.916,0,0.084,0
+"II",18,"N3L",300,"","lnorm-M2","pattern_ellipse","intermediate minimum",500,0.94,0,0.06,0
+"II",19,"S2",600,"","lnorm-M2","pattern_ellipse","decreasing",500,0,0.008,0.992,0.00398396787135639
+"II",20,"S6",600,"","lnorm-M2","pattern_ellipse","decreasing",500,0.004,0.006,0.99,0.00345369367489359
+"II",21,"N3",600,"","lnorm-M2","pattern_ellipse","intermediate minimum",500,0.998,0,0.002,0
+"II",22,"N3L",600,"","lnorm-M2","pattern_ellipse","intermediate minimum",500,0.998,0,0.002,0
+"III",23,"S1",300,"","RP-spline-tvc","pattern_ellipse","boundary",1000,0,0,1,0
+"III",24,"S2",300,"","RP-spline-tvc","pattern_ellipse","decreasing",1000,0,0.005,0.995,0.00223047080231955
+"III",25,"S3",300,"","RP-spline-tvc","pattern_ellipse","decreasing",1000,0,0.002,0.998,0.00141279864099595
+"III",26,"S4",300,"","RP-spline-tvc","pattern_ellipse","increasing",1000,0,0,1,0
+"III",27,"S5",300,"","RP-spline-tvc","pattern_ellipse","decreasing",1000,0.001,0.001,0.998,0.000999499874937461
+"III",28,"S6",300,"","RP-spline-tvc","pattern_ellipse","decreasing",1000,0.001,0.003,0.996,0.00172945077987204
+"III",29,"N0",300,"","RP-spline-tvc","pattern_ellipse","boundary",1000,0,0.001,0.999,0.000999499874937461
+"III",30,"N1",300,"","RP-spline-tvc","pattern_ellipse","intermediate minimum",1000,0.642,0,0.358,0
+"III",31,"N2",300,"","RP-spline-tvc","pattern_ellipse","intermediate maximum",1000,0.139,0,0.861,0
+"III",32,"N3",300,"","RP-spline-tvc","pattern_ellipse","intermediate minimum",1000,0.801,0,0.199,0
+"III",33,"N4",300,"","RP-spline-tvc","pattern_ellipse","intermediate minimum",1000,0.064,0,0.936,0
+"III",34,"N5",300,"","RP-spline-tvc","pattern_ellipse","intermediate minimum",1000,0.06,0,0.94,0
+"III",35,"S1",600,"","RP-spline-tvc","pattern_ellipse","boundary",1000,0,0,1,0
+"III",36,"S2",600,"","RP-spline-tvc","pattern_ellipse","decreasing",1000,0.001,0.005,0.994,0.00223047080231955
+"III",37,"S3",600,"","RP-spline-tvc","pattern_ellipse","decreasing",1000,0.001,0.001,0.998,0.000999499874937461
+"III",38,"S4",600,"","RP-spline-tvc","pattern_ellipse","increasing",1000,0,0.002,0.998,0.00141279864099595
+"III",39,"S5",600,"","RP-spline-tvc","pattern_ellipse","decreasing",1000,0.001,0.005,0.994,0.00223047080231955
+"III",40,"S6",600,"","RP-spline-tvc","pattern_ellipse","decreasing",1000,0.001,0.001,0.998,0.000999499874937461
+"III",41,"N0",600,"","RP-spline-tvc","pattern_ellipse","boundary",1000,0,0.001,0.999,0.000999499874937461
+"III",42,"N1",600,"","RP-spline-tvc","pattern_ellipse","intermediate minimum",1000,0.96,0,0.04,0
+"III",43,"N2",600,"","RP-spline-tvc","pattern_ellipse","intermediate maximum",1000,0.442,0,0.558,0
+"III",44,"N3",600,"","RP-spline-tvc","pattern_ellipse","intermediate minimum",1000,0.991,0,0.009,0
+"III",45,"N4",600,"","RP-spline-tvc","pattern_ellipse","intermediate minimum",1000,0.216,0,0.784,0
+"III",46,"N5",600,"","RP-spline-tvc","pattern_ellipse","intermediate minimum",1000,0.159,0,0.841,0
+"III",23,"S1",300,"","RP-tvc","pattern_ellipse","boundary",1000,0,0.008,0.992,0.00281709069786544
+"III",24,"S2",300,"","RP-tvc","pattern_ellipse","decreasing",1000,0.336,0,0.664,0
+"III",25,"S3",300,"","RP-tvc","pattern_ellipse","decreasing",1000,0.09,0,0.91,0
+"III",26,"S4",300,"","RP-tvc","pattern_ellipse","increasing",1000,0.09,0,0.91,0
+"III",27,"S5",300,"","RP-tvc","pattern_ellipse","decreasing",1000,0.25,0,0.75,0
+"III",28,"S6",300,"","RP-tvc","pattern_ellipse","decreasing",1000,0.23,0,0.77,0
+"III",29,"N0",300,"","RP-tvc","pattern_ellipse","boundary",1000,0,0.012,0.988,0.00344325427466517
+"III",30,"N1",300,"","RP-tvc","pattern_ellipse","intermediate minimum",1000,0,0.007,0.993,0.00263647491928143
+"III",31,"N2",300,"","RP-tvc","pattern_ellipse","intermediate maximum",1000,0,0.019,0.981,0.00431729081716764
+"III",32,"N3",300,"","RP-tvc","pattern_ellipse","intermediate minimum",1000,0,0.032,0.968,0.00556560868189635
+"III",33,"N4",300,"","RP-tvc","pattern_ellipse","intermediate minimum",1000,0,0.022,0.978,0.00463853425124791
+"III",34,"N5",300,"","RP-tvc","pattern_ellipse","intermediate minimum",1000,0,0.008,0.992,0.00281709069786544
+"III",35,"S1",600,"","RP-tvc","pattern_ellipse","boundary",1000,0,0.009,0.991,0.00298646948753876
+"III",36,"S2",600,"","RP-tvc","pattern_ellipse","decreasing",1000,0.745,0,0.255,0
+"III",37,"S3",600,"","RP-tvc","pattern_ellipse","decreasing",1000,0.194,0,0.806,0
+"III",38,"S4",600,"","RP-tvc","pattern_ellipse","increasing",1000,0.191,0,0.809,0
+"III",39,"S5",600,"","RP-tvc","pattern_ellipse","decreasing",1000,0.758,0,0.242,0
+"III",40,"S6",600,"","RP-tvc","pattern_ellipse","decreasing",1000,0.571,0,0.429,0
+"III",41,"N0",600,"","RP-tvc","pattern_ellipse","boundary",1000,0,0.012,0.988,0.00344325427466517
+"III",42,"N1",600,"","RP-tvc","pattern_ellipse","intermediate minimum",1000,0,0.079,0.921,0.00852988862764339
+"III",43,"N2",600,"","RP-tvc","pattern_ellipse","intermediate maximum",1000,0,0.009,0.991,0.00298646948753876
+"III",44,"N3",600,"","RP-tvc","pattern_ellipse","intermediate minimum",1000,0,0.311,0.689,0.0146382717559144
+"III",45,"N4",600,"","RP-tvc","pattern_ellipse","intermediate minimum",1000,0,0.056,0.944,0.00727076337120113
+"III",46,"N5",600,"","RP-tvc","pattern_ellipse","intermediate minimum",1000,0,0.019,0.981,0.00431729081716764
+"II",15,"S2",300,"","weibull-M2","pattern_ellipse","decreasing",500,0.132,0,0.868,0
+"II",16,"S6",300,"","weibull-M2","pattern_ellipse","decreasing",500,0.038,0,0.962,0
+"II",17,"N3",300,"","weibull-M2","pattern_ellipse","intermediate minimum",500,0.776,0,0.224,0
+"II",18,"N3L",300,"","weibull-M2","pattern_ellipse","intermediate minimum",500,0.396,0,0.604,0
+"II",19,"S2",600,"","weibull-M2","pattern_ellipse","decreasing",500,0.41,0,0.59,0
+"II",20,"S6",600,"","weibull-M2","pattern_ellipse","decreasing",500,0.084,0,0.916,0
+"II",21,"N3",600,"","weibull-M2","pattern_ellipse","intermediate minimum",500,0.992,0,0.008,0
+"II",22,"N3L",600,"","weibull-M2","pattern_ellipse","intermediate minimum",500,0.838,0,0.162,0
+"I",1,"constant",300,"","HWW","shape_ci","boundary",1000,0,0.016,0.984,0.00396787096564392
+"I",2,"weibull_inc",300,"","HWW","shape_ci","increasing",1000,0.12,0,0.88,0
+"I",3,"increasing",300,"","HWW","shape_ci","increasing",1000,0.003,0,0.997,0
+"I",4,"decreasing",300,"","HWW","shape_ci","decreasing",1000,0.503,0,0.497,0
+"I",5,"bathtub",300,"","HWW","shape_ci","bathtub",1000,0,0.245,0.755,0.0136005514594078
+"I",6,"unimodal",300,"","HWW","shape_ci","unimodal",1000,0.689,0,0.311,0
+"I",7,"near_boundary",300,"","HWW","shape_ci","unimodal",1000,0.858,0,0.142,0
+"I",8,"constant",600,"","HWW","shape_ci","boundary",1000,0,0.01,0.99,0.00314642654451045
+"I",9,"weibull_inc",600,"","HWW","shape_ci","increasing",1000,0.732,0,0.268,0
+"I",10,"increasing",600,"","HWW","shape_ci","increasing",1000,0.612,0,0.388,0
+"I",11,"decreasing",600,"","HWW","shape_ci","decreasing",1000,0.491,0,0.509,0
+"I",12,"bathtub",600,"","HWW","shape_ci","bathtub",1000,0,0.162,0.838,0.0116514376795312
+"I",13,"unimodal",600,"","HWW","shape_ci","unimodal",1000,0.881,0,0.119,0
+"I",14,"near_boundary",600,"","HWW","shape_ci","unimodal",1000,0.996,0,0.004,0
