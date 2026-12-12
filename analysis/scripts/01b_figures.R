@@ -47,8 +47,8 @@ save_fig(f1, "Fig1_distribution.png", height = 5.6)
 # 1. Panel a: three-regime log hazard ratio eta(t) = beta0 + D q + 4K q(1 - q), q = q(kappa t), t_M = 6,
 #    built from hazard ratios at 2, 6 and 12 months: decreasing (1.5, 0.8, 0.6), increasing (0.6, 0.8, 1.2),
 #    intermediate minimum (1.4, 0.5, 1.3, two crossings) and intermediate maximum (0.8, 1.5, 0.8).
-# 2. Panel b: proportional (M0), piecewise (M1, cuts 3 and 9 months), two-regime, three-regime (M2)
-#    and logistic-switch (M3) forms at illustrative values; no data are used.
+# 2. Panel b: proportional (HWW-PH), piecewise (HWW-PW, cuts 3 and 9 months), two-regime (HWW-2R), three-regime (HWW-3R)
+#    and logistic-switch (HWW-LS) forms at illustrative values; no data are used.
 t2 <- exp(seq(log(0.3), log(18), length.out = 400))
 shp <- list("Decreasing" = c(1.5, 0.8, 0.6), "Increasing" = c(0.6, 0.8, 1.2),
             "Intermediate minimum" = c(1.4, 0.5, 1.3), "Intermediate maximum" = c(0.8, 1.5, 0.8))
@@ -67,11 +67,11 @@ pa <- ggplot(E, aes(t, hr, colour = form)) + geom_hline(yintercept = 1, colour =
 sp2r <- hwsurv:::.effect_spec("tworegime", tM = 6); sp2 <- hwsurv:::.effect_spec("smooth", tM = 6)
 sp3 <- hwsurv:::.effect_spec("logistic")
 F <- rbind(
-  data.frame(t = t2, hr = 0.75, model = "M0 proportional"),
-  data.frame(t = t2, hr = exp(c(log(1.4), log(0.75), log(0.6))[findInterval(t2, PW_CUTS) + 1]), model = "M1 piecewise"),
-  data.frame(t = t2, hr = exp(sp2r$eta(t2, c(log(0.6), 0.8))), model = "Two-regime"),
-  data.frame(t = t2, hr = exp(eta_anchor3(c(1.3, 0.55, 0.8), THETA_TIMES, 6)(t2)), model = "M2 three-regime"),
-  data.frame(t = t2, hr = exp(sp3$eta(t2, c(log(1.5), log(0.6), log(3), qlogis(4 / 20)))), model = "M3 logistic switch"))
+  data.frame(t = t2, hr = 0.75, model = "HWW-PH (proportional)"),
+  data.frame(t = t2, hr = exp(c(log(1.4), log(0.75), log(0.6))[findInterval(t2, PW_CUTS) + 1]), model = "HWW-PW (piecewise)"),
+  data.frame(t = t2, hr = exp(sp2r$eta(t2, c(log(0.6), 0.8))), model = "HWW-2R (two-regime)"),
+  data.frame(t = t2, hr = exp(eta_anchor3(c(1.3, 0.55, 0.8), THETA_TIMES, 6)(t2)), model = "HWW-3R (three-regime)"),
+  data.frame(t = t2, hr = exp(sp3$eta(t2, c(log(1.5), log(0.6), log(3), qlogis(4 / 20)))), model = "HWW-LS (logistic switch)"))
 F$model <- factor(F$model, unique(F$model))
 pb <- ggplot(F, aes(t, hr, colour = model)) + geom_hline(yintercept = 1, colour = "grey60", linewidth = 0.3) +
   geom_line(linewidth = 0.7) +
@@ -86,7 +86,7 @@ save_fig(pa + pb, "Fig2_effect_forms.png", height = 3.9)
 ## ---------------------------------------------------------------------
 # Methods: Fig3_survival_fits.png
 # 1. Panels a-e: Kaplan-Meier curves of the reconstructed trial data (thin steps) and survival from the
-#    primary model, HWW three-regime (M2) with t_M = 6 months fixed (thick lines), by arm.
+#    primary model, HWW three-regime (HWW-3R) with t_M = 6 months fixed (thick lines), by arm.
 # 2. Panel f: Rotterdam cohort; HWW and Weibull baselines fitted to follow-up censored at 5 years and
 #    extrapolated to 15 years, against the Kaplan-Meier curve from full follow-up (no covariates).
 ext <- function(f) system.file("extdata", f, package = "hwsurv", mustWork = TRUE)
@@ -131,7 +131,7 @@ save_fig(f3, "Fig3_survival_fits.png", height = 5.2)
 # 1. HWW three-regime model (t_M = 6) fitted to each reconstructed trial; line = estimated hazard ratio.
 # 2. Dark band: 95% Scheffe simultaneous band (critical value sqrt(chi^2_3)); dashed lines: pointwise 95%.
 # 3. Black steps: Cox model with piecewise-constant effect on 0-3, 3-9 and over 9 months, with 95% intervals.
-# 4. Orange bar under the axis: crossing-location confidence set {t in [1, tau]: band contains HR = 1}.
+# 4. Orange bar under the axis: zero-location confidence set {t in [1, tau]: band contains HR = 1}.
 pl4 <- list()
 for (i in seq_len(nrow(R$trials))) {
   tr <- R$trials[i, ]; d <- read.csv(ext(paste0(tr$key, ".csv"))); m2 <- R$fits[[tr$key]]$M2
@@ -156,7 +156,7 @@ for (i in seq_len(nrow(R$trials))) {
 }
 f4 <- wrap_plots(pl4, ncol = 3) + plot_annotation(caption = paste(
   "Green line: HWW three-regime estimate (t_M = 6). Shaded: 95% simultaneous (Scheffe) band. Dashed: 95% pointwise interval.",
-  "Black steps with dotted boxes: piecewise Cox estimate and 95% CI. Orange bar: crossing-location set in the window [1, tau].", sep = "\n"),
+  "Black steps with dotted boxes: piecewise Cox estimate and 95% CI. Orange bar: zero-location set for possible crossings in [1, tau].", sep = "\n"),
   theme = theme(plot.caption = element_text(size = 7, hjust = 0)))
 save_fig(f4, "Fig4_hazard_ratio.png", height = 5.2)
 cat("figures done\n")
