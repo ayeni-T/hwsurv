@@ -2,7 +2,7 @@ Package: hwsurv
 Type: Package
 Title: Hazard-Weighted Weibull Regression for Non-Proportional Hazards
 Version: 0.2.1
-Authors@R: person("Taiwo", "Ayeni", email = "tayeni2@gsu.edu",
+Authors@R: person("Taiwo", "Ayeni", email = "ayenitaiwomichael24@gmail.com",
     role = c("aut", "cre"), comment = c(ORCID = "0000-0002-6823-1417"))
 Description: The hazard-weighted Weibull (HWW) model, with baseline hazard
     h0(t) = lambda (lambda t)^b (1 - exp(-lambda t))^(a - b), lambda > 0,
@@ -11,17 +11,16 @@ Description: The hazard-weighted Weibull (HWW) model, with baseline hazard
     right censoring, covariates and time-varying treatment effects
     (proportional, piecewise, two-regime, three-regime smooth and
     logistic-transition forms), finite-time hazard ratios with simultaneous
-    intervals, uncertainty-aware classification of the hazard-ratio
-    pattern, Scheffe bands and crossing-location confidence sets, analytic
-    crossing times (Lambert W), survival differences, restricted mean
-    survival time and its interval decomposition, the same effect forms
-    on Weibull, gamma, Gompertz, generalized gamma, generalized F,
-    log-normal and log-logistic baselines, and simulation tools.
+    intervals, uncertainty-aware classification of the ordering of
+    finite-time hazard ratios, Scheffe bands and zero-location confidence
+    sets for possible crossings, analytic crossing times (Lambert W),
+    survival differences, restricted mean survival time and its interval
+    decomposition, the same effect forms on Weibull, gamma, Gompertz,
+    generalized gamma, generalized F, log-normal and log-logistic
+    baselines, and simulation tools.
 License: GPL (>= 3)
 Encoding: UTF-8
 Depends: R (>= 4.0.0)
 Suggests: testthat (>= 3.0.0), flexsurv
 Config/testthat/edition: 3
 NeedsCompilation: no
-Author: Taiwo Ayeni [aut, cre] (<https://orcid.org/0000-0002-6823-1417>)
-Maintainer: Taiwo Ayeni <tayeni2@gsu.edu>
