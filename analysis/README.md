@@ -10,6 +10,7 @@ Run from this folder (`analysis/`) after installing the package from the reposit
 | `scripts/02_distribution_comparison.R` | Distribution comparison (`output/D1`, supplement) and baseline swap (`output/D2`). |
 | `scripts/04_simulation_v2.R` | One task of the simulation study (Experiments I–V, 56 cells). |
 | `scripts/05_summarise_v2.R` | Simulation summaries `output/P_*.csv`. |
+| `scripts/06_usable_coverage.R` | Experiment I: share of replicates both usable and covering (`output/P_expI_usable_cov.csv`, Supplementary Table S6); reads the task files in `sim_v2_out/`. |
 | `scripts/*.slurm` | SLURM batch files used on the Georgia State ARCTIC cluster. |
 
 ## Real data (about 2 minutes on a laptop)

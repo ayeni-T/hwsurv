@@ -32,7 +32,7 @@ panel1 <- function(f, ttl, ylim = NULL, tag = NULL) {
     scale_colour_manual(values = SHAPE_COL) +
     coord_cartesian(ylim = ylim) + labs(x = "Time", y = f, title = ttl, tag = tag) + theme_paper()
 }
-f1 <- (panel1("Hazard", "Signs of a and b fix the hazard shape", c(0, 1.6), "a") +
+f1 <- (panel1("Hazard", "Hazard function", c(0, 1.6), "a") +
        panel1("Density", "Density", c(0, 0.6), "b") +
        panel1("Survival", "Survival function", c(0, 1), "c") +
        panel1("Distribution function", "Distribution function", c(0, 1), "d")) +
@@ -62,7 +62,7 @@ pa <- ggplot(E, aes(t, hr, colour = form)) + geom_hline(yintercept = 1, colour =
   scale_colour_manual(values = SHAPE_COL) +
   scale_y_log10(breaks = c(0.4, 0.6, 1, 1.5, 2.5)) + coord_cartesian(ylim = c(0.3, 3.2)) + scale_x_continuous(breaks = c(0, 2, 6, 12, 18)) +
   labs(x = "Months", y = "Hazard ratio", tag = "a",
-       title = "Three-regime shapes (dots: anchor HRs)") +
+       title = "Three-regime hazard-ratio trajectories") +
   theme_paper() + theme(legend.position = "bottom") + guides(colour = guide_legend(ncol = 2))
 sp2r <- hwsurv:::.effect_spec("tworegime", tM = 6); sp2 <- hwsurv:::.effect_spec("smooth", tM = 6)
 sp3 <- hwsurv:::.effect_spec("logistic")
@@ -77,7 +77,7 @@ pb <- ggplot(F, aes(t, hr, colour = model)) + geom_hline(yintercept = 1, colour 
   geom_line(linewidth = 0.7) +
   scale_colour_manual(values = c("#999999", "#E69F00", "#56B4E9", "#009E73", "#0072B2")) +
   scale_y_log10(breaks = c(0.4, 0.6, 1, 1.5, 2.5)) + coord_cartesian(ylim = c(0.3, 3.2)) + scale_x_continuous(breaks = c(0, 3, 9, 12, 18)) +
-  labs(x = "Months", y = "Hazard ratio", tag = "b", title = "Effect forms compared") +
+  labs(x = "Months", y = "Hazard ratio", tag = "b", title = "Comparison of treatment-effect specifications") +
   theme_paper() + theme(legend.position = "bottom") + guides(colour = guide_legend(ncol = 2))
 save_fig(pa + pb, "Fig2_effect_forms.png", height = 3.9)
 
@@ -117,7 +117,7 @@ pl[[6]] <- ggplot() + annotate("rect", xmin = 5, xmax = 15, ymin = -Inf, ymax = 
   scale_colour_manual(values = c(HWW = "#009E73", Weibull = "#D55E00")) +
   annotate("text", x = 10, y = 0.97, label = "extrapolated", size = 2.5, colour = "grey30") +
   scale_y_continuous(limits = c(0, 1)) +
-  labs(x = "Years", y = "Survival", title = "Rotterdam, extrapolation", tag = "f") +
+  labs(x = "Years", y = "Survival", title = "Rotterdam cohort: extrapolation", tag = "f") +
   theme_paper() + theme(legend.position = c(0.02, 0.02), legend.justification = c(0, 0))
 f3 <- wrap_plots(pl, ncol = 3) +
   plot_annotation(caption = "Thin steps: Kaplan-Meier. Thick lines: HWW three-regime model (t_M = 6). Panel f: grey steps, Kaplan-Meier from full follow-up.",
