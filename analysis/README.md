@@ -36,3 +36,14 @@ sbatch scripts/run_summary_v2.slurm           # after all 1040 task files exist
 ```
 
 The per-task result files are not stored in the repository; `output/` holds the summaries reported in the paper.
+
+
+
+
+## Software versions used for the paper
+
+The results were produced on the Georgia State ARCTIC cluster with R 4.4.3, hwsurv 0.2.0,
+survival 3.8.12, flexsurv 2.4.0 and ggplot2 4.0.5. The released hwsurv 0.2.1 differs from
+0.2.0 only in returning "inconclusive" instead of an error from the ordering classification
+when a contrast variance cannot be estimated; the simulation script already recorded such
+cases as inconclusive, so all results are unchanged.
