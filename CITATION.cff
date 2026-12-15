@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "hwsurv: Hazard-Weighted Weibull Regression for Non-Proportional Hazards"
+version: 0.3.0
+date-released: 2026-12-15
+license: GPL-3.0-or-later
+repository-code: "https://github.com/ayeni-T/hwsurv"
+authors:
+  - family-names: Ayeni
+    given-names: Taiwo M.
+    orcid: "https://orcid.org/0000-0002-6823-1417"
+    affiliation: "Department of Mathematics and Statistics, Georgia State University"
+keywords:
+  - survival analysis
+  - non-proportional hazards
+  - hazard ratio
+  - crossing hazards
+  - simultaneous inference
+  - restricted mean survival time
+  - R

@@ -7,6 +7,10 @@ h0_hww <- function(lambda, a, b) function(t) exp(.logh0(t, lambda, a, b))
 h0_weibull <- function(shape, scale) function(t) shape / scale * (t / scale)^(shape - 1)
 h0_loglogistic <- function(shape, scale)
   function(t) (shape / scale) * (t / scale)^(shape - 1) / (1 + (t / scale)^shape)
+## mixture-cure version of an HWW baseline: S(t) = pi + (1 - pi) S_HWW(t), hazard f/S
+h0_cure_hww <- function(lambda, a, b, cure)
+  function(t) { Su <- shww(t, lambda, a, b)
+    (1 - cure) * hhww(t, lambda, a, b) * Su / (cure + (1 - cure) * Su) }
 ## any baseline defined in tv_baselines.R, with its unconstrained parameter vector
 h0_base <- function(baseline, par) { b <- .base_defs[[baseline]]; function(t) exp(b$logh(t, par)) }
 

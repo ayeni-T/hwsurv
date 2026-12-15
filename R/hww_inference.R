@@ -109,6 +109,20 @@ hww_anchor <- function(fit, anchors, level = 0.95) {
   stats::quantile(apply(abs(Z), 1, max), level, names = FALSE)
 }
 
+.supz_crit <- function(B, V, se, level, nsim = 1e4, seed = 20261214) {
+  if (exists(".Random.seed", envir = globalenv())) {
+    old <- get(".Random.seed", envir = globalenv())
+    on.exit(assign(".Random.seed", old, envir = globalenv()))
+  } else on.exit(rm(".Random.seed", envir = globalenv()))
+  set.seed(seed)
+  ev <- eigen((V + t(V)) / 2, symmetric = TRUE)
+  L <- ev$vectors %*% diag(sqrt(pmax(ev$values, 0)), ncol(V))
+  P <- matrix(stats::rnorm(nsim * ncol(V)), nsim) %*% t(L)      # draws of psi - psi_hat
+  ok <- se > 0
+  M <- abs(P %*% t(B[ok, , drop = FALSE])) / rep(se[ok], each = nsim)
+  stats::quantile(apply(M, 1, max), level, names = FALSE)
+}
+
 hww_simultaneous <- function(theta, level = 0.95, nsim = 2e5) {
   est <- theta$table$log_hr; V <- theta$vcov; se <- sqrt(diag(V))
   R <- stats::cov2cor(V)
@@ -129,14 +143,19 @@ hww_simultaneous <- function(theta, level = 0.95, nsim = 2e5) {
 ## when the whole confidence region for C lies in one open quadrant.
 ## rule "ellipse": chi^2_2 region (its projection on axis j is C_j +/- sqrt(c V_jj));
 ## rule "box": simultaneous max-|Z| intervals for the two contrasts.
-hww_classify <- function(theta, level = 0.95, rule = c("ellipse", "box")) {
+## rule "holm": step-down (Holm) directional claims; the larger |Z| is compared with
+## z_{1-alpha/4}, the other with z_{1-alpha/2}; a pattern needs both claims.
+hww_classify <- function(theta, level = 0.95, rule = c("ellipse", "box", "holm")) {
   rule <- match.arg(rule)
   stopifnot(length(theta$table$log_hr) == 3)
   L <- rbind(c(-1, 1, 0), c(0, -1, 1))
   C <- drop(L %*% theta$table$log_hr); VC <- L %*% theta$vcov %*% t(L)
-  se <- sqrt(diag(VC))
-  crit <- if (rule == "ellipse") sqrt(stats::qchisq(level, 2)) else
-    .maxz_crit(stats::cov2cor(VC), level)
+  se <- sqrt(diag(VC)); al <- 1 - level
+  crit <- switch(rule,
+    ellipse = rep(sqrt(stats::qchisq(level, 2)), 2),
+    box = rep(.maxz_crit(stats::cov2cor(VC), level), 2),
+    holm = { z <- abs(C / se); cc <- rep(stats::qnorm(1 - al / 2), 2)
+             if (all(is.finite(z))) cc[which.max(z)] <- stats::qnorm(1 - al / 4); cc })
   lo <- C - crit * se; hi <- C + crit * se
   sgn <- ifelse(lo > 0, 1, ifelse(hi < 0, -1, 0))
   sgn[!is.finite(lo) | !is.finite(hi)] <- 0      # non-estimable contrast: no definite answer
@@ -161,19 +180,27 @@ hww_true_pattern <- function(theta, tol = 1e-8) {
 ## ---- simultaneous band for eta(t) --------------------------------------
 ## For effects linear in psi (ph, pw, tworegime, smooth) the Scheffe band with
 ## critical value sqrt(chi^2_k) covers eta(.) simultaneously over all t.
-hww_band <- function(fit, times, level = 0.95, type = c("scheffe", "pointwise")) {
+## type "supz": critical value of sup_t |Z(t)| over the supplied grid of times,
+## simulated from N(0, V) of psi (narrower than Scheffe on a bounded window).
+hww_band <- function(fit, times, level = 0.95, type = c("scheffe", "pointwise", "supz"),
+                     nsim = 1e4) {
   type <- match.arg(type)
   idx <- .psi_idx(fit); spec <- fit$spec
   psi <- fit$par[idx]; V <- fit$vcov[idx, idx, drop = FALSE]
-  if (!is.null(spec$basis) && spec$effect != "logistic") {
+  if (!is.null(spec$basis) && !spec$effect %in% c("logistic", "smoothrho")) {
     B <- spec$basis(times); est <- drop(B %*% psi)
-    se <- sqrt(pmax(rowSums((B %*% V) * B), 0))
   } else {
-    d <- .delta(function(ps) spec$eta(times, ps), psi, V)
-    est <- d$est; se <- sqrt(pmax(diag(d$vcov), 0))
+    J <- vapply(seq_along(psi), function(j) {
+      h <- 1e-5 * max(1, abs(psi[j])); pp <- psi; pm <- psi
+      pp[j] <- pp[j] + h; pm[j] <- pm[j] - h
+      (spec$eta(times, pp) - spec$eta(times, pm)) / (2 * h) }, numeric(length(times)))
+    B <- matrix(J, nrow = length(times)); est <- spec$eta(times, psi)
   }
-  crit <- if (type == "scheffe") sqrt(stats::qchisq(level, spec$npsi)) else
-    stats::qnorm(1 - (1 - level) / 2)
+  se <- sqrt(pmax(rowSums((B %*% V) * B), 0))
+  crit <- switch(type,
+    scheffe = sqrt(stats::qchisq(level, spec$npsi)),
+    pointwise = stats::qnorm(1 - (1 - level) / 2),
+    supz = .supz_crit(B, V, se, level, nsim))
   data.frame(time = times, log_hr = est, se = se,
              lower = est - crit * se, upper = est + crit * se, crit = crit)
 }
@@ -184,7 +211,8 @@ hww_band <- function(fit, times, level = 0.95, type = c("scheffe", "pointwise"))
 ## crossing is supported when the band is wholly above 0 at one time and wholly
 ## below 0 at a later time.
 hww_crossing_set <- function(fit, window = c(1, fit$tmax), level = 0.95,
-                             ngrid = 2000, type = "scheffe") {
+                             ngrid = 2000, type = c("scheffe", "supz")) {
+  type <- match.arg(type)
   tt <- exp(seq(log(window[1]), log(window[2]), length.out = ngrid))
   bd <- hww_band(fit, tt, level, type)
   inset <- bd$lower <= 0 & bd$upper >= 0

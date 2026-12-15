@@ -85,6 +85,24 @@
              cbind(1, q, 4 * q * (1 - q))
            })
     },
+    ## quadratic in log time (Quantin et al. 1996), centred at tM: a comparator basis
+    quadlog = {
+      if (is.null(tM)) stop("effect = 'quadlog' needs tM (centring time)")
+      list(effect = "quadlog", npsi = 3, tM = tM,
+           names = c("beta0", "beta1", "beta2"),
+           basis = function(t) { L <- log(t / tM); cbind(1, L, L^2) })
+    },
+    ## three-regime form with a steepness parameter: q((kappa t)^rho), q = 1/2 at tM
+    smoothrho = {
+      if (is.null(tM)) stop("effect = 'smoothrho' needs tM")
+      list(effect = "smoothrho", npsi = 4, tM = tM,
+           names = c("beta0", "D", "K", "log_rho"),
+           eta = function(t, psi) {
+             rho <- exp(psi[4]); u <- .KAPPA0 * (t / tM)^rho
+             q <- hww_q(u)
+             psi[1] + psi[2] * q + 4 * psi[3] * q * (1 - q)
+           })
+    },
     logistic = list(effect = "logistic", npsi = 4,
                     names = c("beta_early", "beta_late", "log_tau", "logit_r"),
                     ## steepness r = RMAX * plogis(psi4) is bounded: an unbounded r
@@ -94,7 +112,7 @@
                       L <- stats::plogis(.RMAX * stats::plogis(psi[4]) * (log(t) - psi[3]))
                       psi[1] + (psi[2] - psi[1]) * L
                     }),
-    stop("effect must be 'ph', 'pw', 'tworegime', 'smooth' or 'logistic'"))
+    stop("effect must be 'ph', 'pw', 'tworegime', 'smooth', 'quadlog', 'smoothrho' or 'logistic'"))
   if (is.null(sp$eta)) { B <- sp$basis; sp$eta <- function(t, psi) drop(B(t) %*% psi) }
   sp
 }
@@ -113,7 +131,7 @@
     G <- .grid_H(th$lambda, th$a, th$b, tmax)
     return(list(H0 = .eval_grid(G, t), H1 = NULL))
   }
-  if (spec$effect %in% c("tworegime", "smooth", "logistic")) {
+  if (spec$effect %in% c("tworegime", "smooth", "quadlog", "smoothrho", "logistic")) {
     eta <- function(u) spec$eta(u, th$psi)
     G <- .grid_H(th$lambda, th$a, th$b, tmax, eta = eta)
     return(list(H0 = .eval_grid(G, t), H1 = .eval_grid(G, t, "H1")))
@@ -154,9 +172,10 @@ hww_loglik <- function(par, time, status, z = NULL, x = NULL, spec = NULL) {
 
 ## ---- fitting ------------------------------------------------------------
 hww_reg <- function(time, status, z = NULL, x = NULL,
-                   effect = c("ph", "pw", "tworegime", "smooth", "logistic"), cuts = NULL, tM = NULL,
+                   effect = c("ph", "pw", "tworegime", "smooth", "quadlog", "smoothrho", "logistic"),
+                   cuts = NULL, tM = NULL,
                    times = NULL, start = NULL, control = list(),
-                   vcov_type = c("model", "sandwich")) {
+                   vcov_type = c("model", "sandwich"), multistart = TRUE) {
   vcov_type <- match.arg(vcov_type)
   effect <- match.arg(effect)
   stopifnot(all(time > 0), all(status %in% c(0, 1)))
@@ -181,8 +200,10 @@ hww_reg <- function(time, status, z = NULL, x = NULL,
   negll <- function(par) -hww_loglik(par, time, status, z, x, spec)
   best <- NULL
   ## a few starts for (a, b) because the shape surface can be multimodal
-  for (ab in list(c(0, 0), c(log(0.5), log(1.5)), c(log(1.5), log(0.5)))) {
-    st <- start; st[2:3] <- ab
+  ## multistart = FALSE (e.g. bootstrap refits from the original estimate): the given start only
+  abl <- if (multistart) list(c(0, 0), c(log(0.5), log(1.5)), c(log(1.5), log(0.5))) else list(NULL)
+  for (ab in abl) {
+    st <- start; if (!is.null(ab)) st[2:3] <- ab
     o <- try(stats::nlminb(st, negll,
                            control = utils::modifyList(list(eval.max = 2000,
                                      iter.max = 1000, rel.tol = 1e-10), control)),

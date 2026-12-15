@@ -17,13 +17,15 @@ The package provides:
 - finite-time hazard ratios with simultaneous intervals, classification of the hazard-ratio ordering, Scheffé bands, crossing-location sets and analytic crossing times;
 - survival differences, RMST differences and their interval decomposition;
 - the same effect forms on Weibull, gamma, Gompertz, generalized gamma, generalized F, log-normal and log-logistic baselines (`tv_reg()`);
-- simulation tools.
+- quadratic-in-log-time and steepness (`rho`) effect forms (`effect = "quadlog"`, `"smoothrho"`), the Holm ordering rule (`hww_classify(rule = "holm")`) and simulated sup-|Z| bands (`hww_band(type = "supz")`, `hww_crossing_set(type = "supz")`) (version 0.3.0);
+- companion analyses for the transition time and the baseline: profile likelihood, model averaging and a bootstrap that re-selects the transition time (`hww_tm_profile()`, `hww_tm_average()`, `hww_tm_boot()`), and AIC-weighted baseline averaging (`hww_baseline_average()`) (version 0.3.0);
+- simulation tools, including a cure-fraction baseline (`h0_cure_hww()`).
 
 ## Installation
 
 ```r
 # install.packages("remotes")
-remotes::install_github("ayeni-T/hwsurv")
+remotes::install_github("GITHUB_USER/hwsurv")
 ```
 
 `flexsurv` is needed only for the generalized F baseline; `testthat` for the tests.
@@ -46,7 +48,9 @@ A fuller example is in `inst/scripts/imvigor211_analysis.R`.
 
 The `analysis/` folder holds the scripts that reproduce every table and figure of
 
-> Ayeni, T. M., Zhao, Y. and Nadarajah, S. A hazard-weighted Weibull regression model for non-proportional hazards: finite-time hazard ratios, crossing-time inference and application to immunotherapy trials. (Manuscript in preparation.)
+> Ayeni, T. M., Zhao, Y. and Nadarajah, S. Finite-time hazard ratios, ordering and crossing inference under nonproportional hazards: a three-regime regression model with application to immunotherapy trials. (Manuscript in preparation.)
+
+Scripts `01`–`06` produce the original analyses (hwsurv 0.2.0); scripts `07`–`11` and `run_rev_*.slurm` produce the revision simulations (Experiments 1–5 additions), the companion and sensitivity analyses of the applications, and the v9 figures (hwsurv 0.3.0).
 
 See `analysis/README.md`.
 

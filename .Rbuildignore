@@ -4,3 +4,6 @@
 ^README\.md$
 ^.*\.Rproj$
 ^\.Rproj\.user$
+^CITATION\.cff$
+^\.zenodo\.json$
+^NEWS\.md$

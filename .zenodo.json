@@ -1,0 +1,15 @@
+{
+  "title": "hwsurv: Hazard-Weighted Weibull Regression for Non-Proportional Hazards (R package)",
+  "description": "R package implementing the three-regime treatment-effect regression model for non-proportional hazards with a hazard-weighted Weibull (HWW) or other parametric baseline: finite-time hazard ratios with simultaneous intervals, ordering classification (ellipse, max-|Z| and Holm rules), Scheffé and sup-|Z| simultaneous bands with zero-location sets for hazard-ratio crossings, survival and restricted mean survival time differences, bootstrap and model-averaging companion analyses for the transition time and the baseline, and simulation tools. The analysis/ folder contains the scripts, batch files and summary outputs that reproduce the tables and figures of the accompanying manuscript by Ayeni, Zhao and Nadarajah.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Ayeni, Taiwo M.",
+      "affiliation": "Department of Mathematics and Statistics, Georgia State University",
+      "orcid": "0000-0002-6823-1417"
+    }
+  ],
+  "license": "GPL-3.0-or-later",
+  "keywords": ["survival analysis", "non-proportional hazards", "hazard ratio", "crossing hazards", "simultaneous inference", "restricted mean survival time", "R package"],
+  "version": "0.3.0"
+}

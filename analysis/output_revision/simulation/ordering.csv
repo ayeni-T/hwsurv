@@ -1,0 +1,1339 @@
+"exp","cell","scen","n","label","method","rule","true","R","definitive","correct","incorrect"
+"G",58,"E_early",300,"","HWW-3R","box","decreasing",500,0,0,0
+"G",59,"E_late",300,"","HWW-3R","box","increasing",500,1,0,1
+"A",7,"N0",300,"","HWW-3R","box","boundary",500,0,0,0
+"A",8,"N1",300,"","HWW-3R","box","intermediate minimum",500,447,447,0
+"B",25,"N1",300,"","HWW-3R","box","intermediate minimum",200,184,184,0
+"B",26,"N1_tM3",300,"","HWW-3R","box","intermediate minimum",200,134,134,0
+"B",27,"N1_tM9",300,"","HWW-3R","box","intermediate minimum",200,184,184,0
+"A",9,"N2",300,"","HWW-3R","box","intermediate maximum",500,121,121,0
+"A",10,"N3",300,"","HWW-3R","box","intermediate minimum",500,486,486,0
+"B",28,"N3",300,"","HWW-3R","box","intermediate minimum",200,194,194,0
+"F",47,"N3",300,"","HWW-3R","box","intermediate minimum",500,485,485,0
+"F",49,"N3_llogis",300,"","HWW-3R","box","intermediate minimum",500,437,437,0
+"F",48,"N3_lnorm",300,"","HWW-3R","box","intermediate minimum",500,484,484,0
+"G",60,"N3_mild",300,"","HWW-3R","box","intermediate minimum",500,41,41,0
+"B",29,"N3_tM3",300,"","HWW-3R","box","intermediate minimum",200,170,170,0
+"B",30,"N3_tM9",300,"","HWW-3R","box","intermediate minimum",200,198,198,0
+"F",50,"N3_weib",300,"","HWW-3R","box","intermediate minimum",500,489,489,0
+"A",11,"N4",300,"","HWW-3R","box","intermediate minimum",500,43,43,0
+"A",12,"N5",300,"","HWW-3R","box","intermediate minimum",500,49,49,0
+"D",41,"PH_llogis",300,"","HWW-3R","box","boundary",500,0,0,0
+"D",40,"PH_lnorm",300,"","HWW-3R","box","boundary",500,0,0,0
+"D",42,"PH_weib",300,"","HWW-3R","box","boundary",500,1,0,1
+"A",1,"S1",300,"","HWW-3R","box","boundary",500,0,0,0
+"A",2,"S2",300,"","HWW-3R","box","decreasing",500,10,10,0
+"A",3,"S3",300,"","HWW-3R","box","decreasing",500,0,0,0
+"A",4,"S4",300,"","HWW-3R","box","increasing",500,3,3,0
+"A",5,"S5",300,"","HWW-3R","box","decreasing",500,10,9,1
+"A",6,"S6",300,"","HWW-3R","box","decreasing",500,4,4,0
+"G",57,"T_miss",300,"","HWW-3R","box","intermediate maximum",500,16,15,1
+"G",56,"T_pair",300,"","HWW-3R","box","intermediate maximum",500,13,13,0
+"G",55,"T_tangent",300,"","HWW-3R","box","intermediate maximum",500,8,8,0
+"G",64,"E_early",600,"","HWW-3R","box","decreasing",500,1,1,0
+"G",65,"E_late",600,"","HWW-3R","box","increasing",500,3,2,1
+"A",19,"N0",600,"","HWW-3R","box","boundary",500,0,0,0
+"A",20,"N1",600,"","HWW-3R","box","intermediate minimum",500,500,500,0
+"A",21,"N2",600,"","HWW-3R","box","intermediate maximum",500,350,350,0
+"A",22,"N3",600,"","HWW-3R","box","intermediate minimum",500,500,500,0
+"F",51,"N3",600,"","HWW-3R","box","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","HWW-3R","box","intermediate minimum",500,499,499,0
+"F",52,"N3_lnorm",600,"","HWW-3R","box","intermediate minimum",500,500,500,0
+"G",66,"N3_mild",600,"","HWW-3R","box","intermediate minimum",500,133,133,0
+"F",54,"N3_weib",600,"","HWW-3R","box","intermediate minimum",500,500,500,0
+"A",23,"N4",600,"","HWW-3R","box","intermediate minimum",500,149,149,0
+"A",24,"N5",600,"","HWW-3R","box","intermediate minimum",500,153,153,0
+"D",44,"PH_llogis",600,"","HWW-3R","box","boundary",500,1,0,1
+"D",43,"PH_lnorm",600,"","HWW-3R","box","boundary",500,5,0,5
+"D",45,"PH_weib",600,"","HWW-3R","box","boundary",500,0,0,0
+"A",13,"S1",600,"","HWW-3R","box","boundary",500,1,0,1
+"A",14,"S2",600,"","HWW-3R","box","decreasing",500,28,28,0
+"A",15,"S3",600,"","HWW-3R","box","decreasing",500,11,10,1
+"A",16,"S4",600,"","HWW-3R","box","increasing",500,10,10,0
+"A",17,"S5",600,"","HWW-3R","box","decreasing",500,28,28,0
+"A",18,"S6",600,"","HWW-3R","box","decreasing",500,22,22,0
+"G",63,"T_miss",600,"","HWW-3R","box","intermediate maximum",500,48,48,0
+"G",62,"T_pair",600,"","HWW-3R","box","intermediate maximum",500,54,54,0
+"G",61,"T_tangent",600,"","HWW-3R","box","intermediate maximum",500,48,48,0
+"C",36,"N1",300,"2:1 allocation","HWW-3R","box","intermediate minimum",500,447,447,0
+"C",39,"N3",300,"2:1 allocation","HWW-3R","box","intermediate minimum",500,484,484,0
+"C",33,"S2",300,"2:1 allocation","HWW-3R","box","decreasing",500,7,4,3
+"C",34,"N1_cure",300,"cure fraction 30%","HWW-3R","box","intermediate minimum",500,279,279,0
+"C",37,"N3_cure",300,"cure fraction 30%","HWW-3R","box","intermediate minimum",500,382,382,0
+"C",31,"S2_cure",300,"cure fraction 30%","HWW-3R","box","decreasing",500,49,49,0
+"C",35,"N1",300,"heavy censoring","HWW-3R","box","intermediate minimum",500,342,342,0
+"C",38,"N3",300,"heavy censoring","HWW-3R","box","intermediate minimum",500,377,377,0
+"C",32,"S2",300,"heavy censoring","HWW-3R","box","decreasing",500,9,3,6
+"G",58,"E_early",300,"","HWW-3R (s = 3)","box","decreasing",500,1,1,0
+"G",59,"E_late",300,"","HWW-3R (s = 3)","box","increasing",500,0,0,0
+"A",7,"N0",300,"","HWW-3R (s = 3)","box","boundary",500,0,0,0
+"A",8,"N1",300,"","HWW-3R (s = 3)","box","intermediate minimum",500,116,116,0
+"B",25,"N1",300,"","HWW-3R (s = 3)","box","intermediate minimum",200,46,46,0
+"B",26,"N1_tM3",300,"","HWW-3R (s = 3)","box","intermediate minimum",200,185,185,0
+"B",27,"N1_tM9",300,"","HWW-3R (s = 3)","box","intermediate minimum",200,16,16,0
+"A",9,"N2",300,"","HWW-3R (s = 3)","box","intermediate maximum",500,55,55,0
+"A",10,"N3",300,"","HWW-3R (s = 3)","box","intermediate minimum",500,211,211,0
+"B",28,"N3",300,"","HWW-3R (s = 3)","box","intermediate minimum",200,87,87,0
+"F",47,"N3",300,"","HWW-3R (s = 3)","box","intermediate minimum",500,206,206,0
+"F",49,"N3_llogis",300,"","HWW-3R (s = 3)","box","intermediate minimum",500,164,164,0
+"F",48,"N3_lnorm",300,"","HWW-3R (s = 3)","box","intermediate minimum",500,234,234,0
+"G",60,"N3_mild",300,"","HWW-3R (s = 3)","box","intermediate minimum",500,10,10,0
+"B",29,"N3_tM3",300,"","HWW-3R (s = 3)","box","intermediate minimum",200,190,190,0
+"B",30,"N3_tM9",300,"","HWW-3R (s = 3)","box","intermediate minimum",200,40,40,0
+"F",50,"N3_weib",300,"","HWW-3R (s = 3)","box","intermediate minimum",500,227,227,0
+"A",11,"N4",300,"","HWW-3R (s = 3)","box","intermediate minimum",500,5,5,0
+"A",12,"N5",300,"","HWW-3R (s = 3)","box","intermediate minimum",500,16,16,0
+"D",41,"PH_llogis",300,"","HWW-3R (s = 3)","box","boundary",500,0,0,0
+"D",40,"PH_lnorm",300,"","HWW-3R (s = 3)","box","boundary",500,0,0,0
+"D",42,"PH_weib",300,"","HWW-3R (s = 3)","box","boundary",500,0,0,0
+"A",1,"S1",300,"","HWW-3R (s = 3)","box","boundary",500,0,0,0
+"A",2,"S2",300,"","HWW-3R (s = 3)","box","decreasing",500,24,24,0
+"A",3,"S3",300,"","HWW-3R (s = 3)","box","decreasing",500,2,2,0
+"A",4,"S4",300,"","HWW-3R (s = 3)","box","increasing",500,2,2,0
+"A",5,"S5",300,"","HWW-3R (s = 3)","box","decreasing",500,38,38,0
+"A",6,"S6",300,"","HWW-3R (s = 3)","box","decreasing",500,10,9,1
+"G",57,"T_miss",300,"","HWW-3R (s = 3)","box","intermediate maximum",500,3,3,0
+"G",56,"T_pair",300,"","HWW-3R (s = 3)","box","intermediate maximum",500,12,12,0
+"G",55,"T_tangent",300,"","HWW-3R (s = 3)","box","intermediate maximum",500,2,2,0
+"G",64,"E_early",600,"","HWW-3R (s = 3)","box","decreasing",500,3,0,3
+"G",65,"E_late",600,"","HWW-3R (s = 3)","box","increasing",500,3,3,0
+"A",19,"N0",600,"","HWW-3R (s = 3)","box","boundary",500,0,0,0
+"A",20,"N1",600,"","HWW-3R (s = 3)","box","intermediate minimum",500,341,341,0
+"A",21,"N2",600,"","HWW-3R (s = 3)","box","intermediate maximum",500,186,186,0
+"A",22,"N3",600,"","HWW-3R (s = 3)","box","intermediate minimum",500,452,452,0
+"F",51,"N3",600,"","HWW-3R (s = 3)","box","intermediate minimum",500,454,454,0
+"F",53,"N3_llogis",600,"","HWW-3R (s = 3)","box","intermediate minimum",500,368,368,0
+"F",52,"N3_lnorm",600,"","HWW-3R (s = 3)","box","intermediate minimum",500,409,409,0
+"G",66,"N3_mild",600,"","HWW-3R (s = 3)","box","intermediate minimum",500,12,12,0
+"F",54,"N3_weib",600,"","HWW-3R (s = 3)","box","intermediate minimum",500,455,455,0
+"A",23,"N4",600,"","HWW-3R (s = 3)","box","intermediate minimum",500,21,21,0
+"A",24,"N5",600,"","HWW-3R (s = 3)","box","intermediate minimum",500,50,50,0
+"D",44,"PH_llogis",600,"","HWW-3R (s = 3)","box","boundary",500,0,0,0
+"D",43,"PH_lnorm",600,"","HWW-3R (s = 3)","box","boundary",500,1,0,1
+"D",45,"PH_weib",600,"","HWW-3R (s = 3)","box","boundary",500,0,0,0
+"A",13,"S1",600,"","HWW-3R (s = 3)","box","boundary",500,0,0,0
+"A",14,"S2",600,"","HWW-3R (s = 3)","box","decreasing",500,53,53,0
+"A",15,"S3",600,"","HWW-3R (s = 3)","box","decreasing",500,13,13,0
+"A",16,"S4",600,"","HWW-3R (s = 3)","box","increasing",500,10,10,0
+"A",17,"S5",600,"","HWW-3R (s = 3)","box","decreasing",500,61,61,0
+"A",18,"S6",600,"","HWW-3R (s = 3)","box","decreasing",500,18,18,0
+"G",63,"T_miss",600,"","HWW-3R (s = 3)","box","intermediate maximum",500,16,16,0
+"G",62,"T_pair",600,"","HWW-3R (s = 3)","box","intermediate maximum",500,15,15,0
+"G",61,"T_tangent",600,"","HWW-3R (s = 3)","box","intermediate maximum",500,19,19,0
+"C",36,"N1",300,"2:1 allocation","HWW-3R (s = 3)","box","intermediate minimum",500,87,87,0
+"C",39,"N3",300,"2:1 allocation","HWW-3R (s = 3)","box","intermediate minimum",500,168,168,0
+"C",33,"S2",300,"2:1 allocation","HWW-3R (s = 3)","box","decreasing",500,21,20,1
+"C",34,"N1_cure",300,"cure fraction 30%","HWW-3R (s = 3)","box","intermediate minimum",500,58,58,0
+"C",37,"N3_cure",300,"cure fraction 30%","HWW-3R (s = 3)","box","intermediate minimum",500,108,108,0
+"C",31,"S2_cure",300,"cure fraction 30%","HWW-3R (s = 3)","box","decreasing",500,118,118,0
+"C",35,"N1",300,"heavy censoring","HWW-3R (s = 3)","box","intermediate minimum",500,50,50,0
+"C",38,"N3",300,"heavy censoring","HWW-3R (s = 3)","box","intermediate minimum",500,93,93,0
+"C",32,"S2",300,"heavy censoring","HWW-3R (s = 3)","box","decreasing",500,25,24,1
+"G",58,"E_early",300,"","HWW-3R (s = 9)","box","decreasing",500,1,1,0
+"G",59,"E_late",300,"","HWW-3R (s = 9)","box","increasing",500,0,0,0
+"A",7,"N0",300,"","HWW-3R (s = 9)","box","boundary",500,0,0,0
+"A",8,"N1",300,"","HWW-3R (s = 9)","box","intermediate minimum",500,368,368,0
+"B",25,"N1",300,"","HWW-3R (s = 9)","box","intermediate minimum",200,165,165,0
+"B",26,"N1_tM3",300,"","HWW-3R (s = 9)","box","intermediate minimum",200,14,14,0
+"B",27,"N1_tM9",300,"","HWW-3R (s = 9)","box","intermediate minimum",200,182,182,0
+"A",9,"N2",300,"","HWW-3R (s = 9)","box","intermediate maximum",500,89,89,0
+"A",10,"N3",300,"","HWW-3R (s = 9)","box","intermediate minimum",500,460,460,0
+"B",28,"N3",300,"","HWW-3R (s = 9)","box","intermediate minimum",200,178,178,0
+"F",47,"N3",300,"","HWW-3R (s = 9)","box","intermediate minimum",500,452,452,0
+"F",49,"N3_llogis",300,"","HWW-3R (s = 9)","box","intermediate minimum",500,360,360,0
+"F",48,"N3_lnorm",300,"","HWW-3R (s = 9)","box","intermediate minimum",500,453,453,0
+"G",60,"N3_mild",300,"","HWW-3R (s = 9)","box","intermediate minimum",500,17,17,0
+"B",29,"N3_tM3",300,"","HWW-3R (s = 9)","box","intermediate minimum",200,38,38,0
+"B",30,"N3_tM9",300,"","HWW-3R (s = 9)","box","intermediate minimum",200,197,197,0
+"F",50,"N3_weib",300,"","HWW-3R (s = 9)","box","intermediate minimum",500,462,462,0
+"A",11,"N4",300,"","HWW-3R (s = 9)","box","intermediate minimum",500,11,11,0
+"A",12,"N5",300,"","HWW-3R (s = 9)","box","intermediate minimum",500,12,12,0
+"D",41,"PH_llogis",300,"","HWW-3R (s = 9)","box","boundary",500,2,0,2
+"D",40,"PH_lnorm",300,"","HWW-3R (s = 9)","box","boundary",500,1,0,1
+"D",42,"PH_weib",300,"","HWW-3R (s = 9)","box","boundary",500,0,0,0
+"A",1,"S1",300,"","HWW-3R (s = 9)","box","boundary",500,1,0,1
+"A",2,"S2",300,"","HWW-3R (s = 9)","box","decreasing",500,28,28,0
+"A",3,"S3",300,"","HWW-3R (s = 9)","box","decreasing",500,3,3,0
+"A",4,"S4",300,"","HWW-3R (s = 9)","box","increasing",500,6,6,0
+"A",5,"S5",300,"","HWW-3R (s = 9)","box","decreasing",500,31,31,0
+"A",6,"S6",300,"","HWW-3R (s = 9)","box","decreasing",500,20,20,0
+"G",57,"T_miss",300,"","HWW-3R (s = 9)","box","intermediate maximum",500,9,8,1
+"G",56,"T_pair",300,"","HWW-3R (s = 9)","box","intermediate maximum",500,7,7,0
+"G",55,"T_tangent",300,"","HWW-3R (s = 9)","box","intermediate maximum",500,3,3,0
+"G",64,"E_early",600,"","HWW-3R (s = 9)","box","decreasing",500,1,1,0
+"G",65,"E_late",600,"","HWW-3R (s = 9)","box","increasing",500,3,3,0
+"A",19,"N0",600,"","HWW-3R (s = 9)","box","boundary",500,0,0,0
+"A",20,"N1",600,"","HWW-3R (s = 9)","box","intermediate minimum",500,498,498,0
+"A",21,"N2",600,"","HWW-3R (s = 9)","box","intermediate maximum",500,275,275,0
+"A",22,"N3",600,"","HWW-3R (s = 9)","box","intermediate minimum",500,498,498,0
+"F",51,"N3",600,"","HWW-3R (s = 9)","box","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","HWW-3R (s = 9)","box","intermediate minimum",500,492,492,0
+"F",52,"N3_lnorm",600,"","HWW-3R (s = 9)","box","intermediate minimum",500,500,500,0
+"G",66,"N3_mild",600,"","HWW-3R (s = 9)","box","intermediate minimum",500,72,72,0
+"F",54,"N3_weib",600,"","HWW-3R (s = 9)","box","intermediate minimum",500,498,498,0
+"A",23,"N4",600,"","HWW-3R (s = 9)","box","intermediate minimum",500,33,33,0
+"A",24,"N5",600,"","HWW-3R (s = 9)","box","intermediate minimum",500,55,55,0
+"D",44,"PH_llogis",600,"","HWW-3R (s = 9)","box","boundary",500,3,0,3
+"D",43,"PH_lnorm",600,"","HWW-3R (s = 9)","box","boundary",500,1,0,1
+"D",45,"PH_weib",600,"","HWW-3R (s = 9)","box","boundary",500,0,0,0
+"A",13,"S1",600,"","HWW-3R (s = 9)","box","boundary",500,1,0,1
+"A",14,"S2",600,"","HWW-3R (s = 9)","box","decreasing",500,73,73,0
+"A",15,"S3",600,"","HWW-3R (s = 9)","box","decreasing",500,30,30,0
+"A",16,"S4",600,"","HWW-3R (s = 9)","box","increasing",500,20,20,0
+"A",17,"S5",600,"","HWW-3R (s = 9)","box","decreasing",500,74,74,0
+"A",18,"S6",600,"","HWW-3R (s = 9)","box","decreasing",500,72,72,0
+"G",63,"T_miss",600,"","HWW-3R (s = 9)","box","intermediate maximum",500,14,14,0
+"G",62,"T_pair",600,"","HWW-3R (s = 9)","box","intermediate maximum",500,27,27,0
+"G",61,"T_tangent",600,"","HWW-3R (s = 9)","box","intermediate maximum",500,25,25,0
+"C",36,"N1",300,"2:1 allocation","HWW-3R (s = 9)","box","intermediate minimum",500,373,373,0
+"C",39,"N3",300,"2:1 allocation","HWW-3R (s = 9)","box","intermediate minimum",500,439,439,0
+"C",33,"S2",300,"2:1 allocation","HWW-3R (s = 9)","box","decreasing",500,28,27,1
+"C",34,"N1_cure",300,"cure fraction 30%","HWW-3R (s = 9)","box","intermediate minimum",500,141,141,0
+"C",37,"N3_cure",300,"cure fraction 30%","HWW-3R (s = 9)","box","intermediate minimum",500,244,244,0
+"C",31,"S2_cure",300,"cure fraction 30%","HWW-3R (s = 9)","box","decreasing",500,91,91,0
+"C",35,"N1",300,"heavy censoring","HWW-3R (s = 9)","box","intermediate minimum",500,271,271,0
+"C",38,"N3",300,"heavy censoring","HWW-3R (s = 9)","box","intermediate minimum",500,333,333,0
+"C",32,"S2",300,"heavy censoring","HWW-3R (s = 9)","box","decreasing",500,8,5,3
+"G",58,"E_early",300,"","HWW-3R MA","box","decreasing",500,0,0,0
+"G",59,"E_late",300,"","HWW-3R MA","box","increasing",500,1,1,0
+"A",7,"N0",300,"","HWW-3R MA","box","boundary",500,0,0,0
+"A",8,"N1",300,"","HWW-3R MA","box","intermediate minimum",500,406,406,0
+"B",25,"N1",300,"","HWW-3R MA","box","intermediate minimum",200,176,176,0
+"B",26,"N1_tM3",300,"","HWW-3R MA","box","intermediate minimum",200,124,124,0
+"B",27,"N1_tM9",300,"","HWW-3R MA","box","intermediate minimum",200,182,182,0
+"A",9,"N2",300,"","HWW-3R MA","box","intermediate maximum",500,96,96,0
+"A",10,"N3",300,"","HWW-3R MA","box","intermediate minimum",500,476,476,0
+"B",28,"N3",300,"","HWW-3R MA","box","intermediate minimum",200,190,190,0
+"F",47,"N3",300,"","HWW-3R MA","box","intermediate minimum",500,469,469,0
+"F",49,"N3_llogis",300,"","HWW-3R MA","box","intermediate minimum",500,405,405,0
+"F",48,"N3_lnorm",300,"","HWW-3R MA","box","intermediate minimum",500,473,473,0
+"G",60,"N3_mild",300,"","HWW-3R MA","box","intermediate minimum",500,21,21,0
+"B",29,"N3_tM3",300,"","HWW-3R MA","box","intermediate minimum",200,136,136,0
+"B",30,"N3_tM9",300,"","HWW-3R MA","box","intermediate minimum",200,197,197,0
+"F",50,"N3_weib",300,"","HWW-3R MA","box","intermediate minimum",500,476,476,0
+"A",11,"N4",300,"","HWW-3R MA","box","intermediate minimum",500,21,21,0
+"A",12,"N5",300,"","HWW-3R MA","box","intermediate minimum",500,24,24,0
+"D",41,"PH_llogis",300,"","HWW-3R MA","box","boundary",500,0,0,0
+"D",40,"PH_lnorm",300,"","HWW-3R MA","box","boundary",500,1,0,1
+"D",42,"PH_weib",300,"","HWW-3R MA","box","boundary",500,0,0,0
+"A",1,"S1",300,"","HWW-3R MA","box","boundary",500,0,0,0
+"A",2,"S2",300,"","HWW-3R MA","box","decreasing",500,16,16,0
+"A",3,"S3",300,"","HWW-3R MA","box","decreasing",500,3,3,0
+"A",4,"S4",300,"","HWW-3R MA","box","increasing",500,2,2,0
+"A",5,"S5",300,"","HWW-3R MA","box","decreasing",500,16,16,0
+"A",6,"S6",300,"","HWW-3R MA","box","decreasing",500,5,5,0
+"G",57,"T_miss",300,"","HWW-3R MA","box","intermediate maximum",500,11,11,0
+"G",56,"T_pair",300,"","HWW-3R MA","box","intermediate maximum",500,9,9,0
+"G",55,"T_tangent",300,"","HWW-3R MA","box","intermediate maximum",500,4,4,0
+"G",64,"E_early",600,"","HWW-3R MA","box","decreasing",500,2,1,1
+"G",65,"E_late",600,"","HWW-3R MA","box","increasing",500,2,1,1
+"A",19,"N0",600,"","HWW-3R MA","box","boundary",500,0,0,0
+"A",20,"N1",600,"","HWW-3R MA","box","intermediate minimum",500,500,500,0
+"A",21,"N2",600,"","HWW-3R MA","box","intermediate maximum",500,318,318,0
+"A",22,"N3",600,"","HWW-3R MA","box","intermediate minimum",500,499,499,0
+"F",51,"N3",600,"","HWW-3R MA","box","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","HWW-3R MA","box","intermediate minimum",500,498,498,0
+"F",52,"N3_lnorm",600,"","HWW-3R MA","box","intermediate minimum",500,500,500,0
+"G",66,"N3_mild",600,"","HWW-3R MA","box","intermediate minimum",500,91,91,0
+"F",54,"N3_weib",600,"","HWW-3R MA","box","intermediate minimum",500,500,500,0
+"A",23,"N4",600,"","HWW-3R MA","box","intermediate minimum",500,75,75,0
+"A",24,"N5",600,"","HWW-3R MA","box","intermediate minimum",500,112,112,0
+"D",44,"PH_llogis",600,"","HWW-3R MA","box","boundary",500,1,0,1
+"D",43,"PH_lnorm",600,"","HWW-3R MA","box","boundary",500,0,0,0
+"D",45,"PH_weib",600,"","HWW-3R MA","box","boundary",500,1,0,1
+"A",13,"S1",600,"","HWW-3R MA","box","boundary",500,0,0,0
+"A",14,"S2",600,"","HWW-3R MA","box","decreasing",500,34,34,0
+"A",15,"S3",600,"","HWW-3R MA","box","decreasing",500,9,8,1
+"A",16,"S4",600,"","HWW-3R MA","box","increasing",500,10,10,0
+"A",17,"S5",600,"","HWW-3R MA","box","decreasing",500,42,42,0
+"A",18,"S6",600,"","HWW-3R MA","box","decreasing",500,15,15,0
+"G",63,"T_miss",600,"","HWW-3R MA","box","intermediate maximum",500,23,23,0
+"G",62,"T_pair",600,"","HWW-3R MA","box","intermediate maximum",500,36,36,0
+"G",61,"T_tangent",600,"","HWW-3R MA","box","intermediate maximum",500,32,32,0
+"C",36,"N1",300,"2:1 allocation","HWW-3R MA","box","intermediate minimum",500,418,418,0
+"C",39,"N3",300,"2:1 allocation","HWW-3R MA","box","intermediate minimum",500,458,458,0
+"C",33,"S2",300,"2:1 allocation","HWW-3R MA","box","decreasing",500,9,7,2
+"C",34,"N1_cure",300,"cure fraction 30%","HWW-3R MA","box","intermediate minimum",500,167,167,0
+"C",37,"N3_cure",300,"cure fraction 30%","HWW-3R MA","box","intermediate minimum",500,282,282,0
+"C",31,"S2_cure",300,"cure fraction 30%","HWW-3R MA","box","decreasing",500,71,71,0
+"C",35,"N1",300,"heavy censoring","HWW-3R MA","box","intermediate minimum",500,259,259,0
+"C",38,"N3",300,"heavy censoring","HWW-3R MA","box","intermediate minimum",500,320,320,0
+"C",32,"S2",300,"heavy censoring","HWW-3R MA","box","decreasing",500,7,4,3
+"G",58,"E_early",300,"","HWW-3R selected","box","decreasing",500,3,2,1
+"G",59,"E_late",300,"","HWW-3R selected","box","increasing",500,3,2,1
+"A",7,"N0",300,"","HWW-3R selected","box","boundary",500,0,0,0
+"A",8,"N1",300,"","HWW-3R selected","box","intermediate minimum",500,438,438,0
+"B",25,"N1",300,"","HWW-3R selected","box","intermediate minimum",200,183,183,0
+"B",26,"N1_tM3",300,"","HWW-3R selected","box","intermediate minimum",200,168,168,0
+"B",27,"N1_tM9",300,"","HWW-3R selected","box","intermediate minimum",200,182,182,0
+"A",9,"N2",300,"","HWW-3R selected","box","intermediate maximum",500,128,128,0
+"A",10,"N3",300,"","HWW-3R selected","box","intermediate minimum",500,485,485,0
+"B",28,"N3",300,"","HWW-3R selected","box","intermediate minimum",200,194,194,0
+"F",47,"N3",300,"","HWW-3R selected","box","intermediate minimum",500,481,481,0
+"F",49,"N3_llogis",300,"","HWW-3R selected","box","intermediate minimum",500,430,430,0
+"F",48,"N3_lnorm",300,"","HWW-3R selected","box","intermediate minimum",500,482,482,0
+"G",60,"N3_mild",300,"","HWW-3R selected","box","intermediate minimum",500,37,37,0
+"B",29,"N3_tM3",300,"","HWW-3R selected","box","intermediate minimum",200,178,178,0
+"B",30,"N3_tM9",300,"","HWW-3R selected","box","intermediate minimum",200,198,198,0
+"F",50,"N3_weib",300,"","HWW-3R selected","box","intermediate minimum",500,486,486,0
+"A",11,"N4",300,"","HWW-3R selected","box","intermediate minimum",500,52,48,4
+"A",12,"N5",300,"","HWW-3R selected","box","intermediate minimum",500,65,61,4
+"D",41,"PH_llogis",300,"","HWW-3R selected","box","boundary",500,3,0,3
+"D",40,"PH_lnorm",300,"","HWW-3R selected","box","boundary",500,3,0,3
+"D",42,"PH_weib",300,"","HWW-3R selected","box","boundary",500,4,0,4
+"A",1,"S1",300,"","HWW-3R selected","box","boundary",500,1,0,1
+"A",2,"S2",300,"","HWW-3R selected","box","decreasing",500,77,77,0
+"A",3,"S3",300,"","HWW-3R selected","box","decreasing",500,16,15,1
+"A",4,"S4",300,"","HWW-3R selected","box","increasing",500,9,9,0
+"A",5,"S5",300,"","HWW-3R selected","box","decreasing",500,91,91,0
+"A",6,"S6",300,"","HWW-3R selected","box","decreasing",500,34,33,1
+"G",57,"T_miss",300,"","HWW-3R selected","box","intermediate maximum",500,19,17,2
+"G",56,"T_pair",300,"","HWW-3R selected","box","intermediate maximum",500,17,16,1
+"G",55,"T_tangent",300,"","HWW-3R selected","box","intermediate maximum",500,10,8,2
+"G",64,"E_early",600,"","HWW-3R selected","box","decreasing",500,9,4,5
+"G",65,"E_late",600,"","HWW-3R selected","box","increasing",500,9,6,3
+"A",19,"N0",600,"","HWW-3R selected","box","boundary",500,1,0,1
+"A",20,"N1",600,"","HWW-3R selected","box","intermediate minimum",500,500,500,0
+"A",21,"N2",600,"","HWW-3R selected","box","intermediate maximum",500,350,350,0
+"A",22,"N3",600,"","HWW-3R selected","box","intermediate minimum",500,500,500,0
+"F",51,"N3",600,"","HWW-3R selected","box","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","HWW-3R selected","box","intermediate minimum",500,499,499,0
+"F",52,"N3_lnorm",600,"","HWW-3R selected","box","intermediate minimum",500,500,500,0
+"G",66,"N3_mild",600,"","HWW-3R selected","box","intermediate minimum",500,131,129,2
+"F",54,"N3_weib",600,"","HWW-3R selected","box","intermediate minimum",500,500,500,0
+"A",23,"N4",600,"","HWW-3R selected","box","intermediate minimum",500,158,154,4
+"A",24,"N5",600,"","HWW-3R selected","box","intermediate minimum",500,170,170,0
+"D",44,"PH_llogis",600,"","HWW-3R selected","box","boundary",500,2,0,2
+"D",43,"PH_lnorm",600,"","HWW-3R selected","box","boundary",500,5,0,5
+"D",45,"PH_weib",600,"","HWW-3R selected","box","boundary",500,3,0,3
+"A",13,"S1",600,"","HWW-3R selected","box","boundary",500,6,0,6
+"A",14,"S2",600,"","HWW-3R selected","box","decreasing",500,140,139,1
+"A",15,"S3",600,"","HWW-3R selected","box","decreasing",500,53,52,1
+"A",16,"S4",600,"","HWW-3R selected","box","increasing",500,31,31,0
+"A",17,"S5",600,"","HWW-3R selected","box","decreasing",500,173,173,0
+"A",18,"S6",600,"","HWW-3R selected","box","decreasing",500,66,66,0
+"G",63,"T_miss",600,"","HWW-3R selected","box","intermediate maximum",500,52,52,0
+"G",62,"T_pair",600,"","HWW-3R selected","box","intermediate maximum",500,52,52,0
+"G",61,"T_tangent",600,"","HWW-3R selected","box","intermediate maximum",500,49,49,0
+"C",36,"N1",300,"2:1 allocation","HWW-3R selected","box","intermediate minimum",500,442,442,0
+"C",39,"N3",300,"2:1 allocation","HWW-3R selected","box","intermediate minimum",500,480,480,0
+"C",33,"S2",300,"2:1 allocation","HWW-3R selected","box","decreasing",500,69,66,3
+"C",34,"N1_cure",300,"cure fraction 30%","HWW-3R selected","box","intermediate minimum",500,251,251,0
+"C",37,"N3_cure",300,"cure fraction 30%","HWW-3R selected","box","intermediate minimum",500,366,366,0
+"C",31,"S2_cure",300,"cure fraction 30%","HWW-3R selected","box","decreasing",500,162,162,0
+"C",35,"N1",300,"heavy censoring","HWW-3R selected","box","intermediate minimum",500,340,340,0
+"C",38,"N3",300,"heavy censoring","HWW-3R selected","box","intermediate minimum",500,371,371,0
+"C",32,"S2",300,"heavy censoring","HWW-3R selected","box","decreasing",500,67,62,5
+"A",7,"N0",300,"","QuadLog","box","boundary",500,2,0,2
+"A",8,"N1",300,"","QuadLog","box","intermediate minimum",500,20,0,20
+"A",9,"N2",300,"","QuadLog","box","intermediate maximum",500,25,25,0
+"A",10,"N3",300,"","QuadLog","box","intermediate minimum",500,15,0,15
+"A",11,"N4",300,"","QuadLog","box","intermediate minimum",500,5,0,5
+"A",12,"N5",300,"","QuadLog","box","intermediate minimum",500,10,0,10
+"A",1,"S1",300,"","QuadLog","box","boundary",500,1,0,1
+"A",2,"S2",300,"","QuadLog","box","decreasing",500,134,134,0
+"A",3,"S3",300,"","QuadLog","box","decreasing",500,24,24,0
+"A",4,"S4",300,"","QuadLog","box","increasing",500,20,20,0
+"A",5,"S5",300,"","QuadLog","box","decreasing",500,206,206,0
+"A",6,"S6",300,"","QuadLog","box","decreasing",500,50,50,0
+"A",19,"N0",600,"","QuadLog","box","boundary",500,1,0,1
+"A",20,"N1",600,"","QuadLog","box","intermediate minimum",500,7,0,7
+"A",21,"N2",600,"","QuadLog","box","intermediate maximum",500,100,100,0
+"A",22,"N3",600,"","QuadLog","box","intermediate minimum",500,17,0,17
+"A",23,"N4",600,"","QuadLog","box","intermediate minimum",500,3,0,3
+"A",24,"N5",600,"","QuadLog","box","intermediate minimum",500,5,0,5
+"A",13,"S1",600,"","QuadLog","box","boundary",500,2,0,2
+"A",14,"S2",600,"","QuadLog","box","decreasing",500,263,263,0
+"A",15,"S3",600,"","QuadLog","box","decreasing",500,64,64,0
+"A",16,"S4",600,"","QuadLog","box","increasing",500,45,45,0
+"A",17,"S5",600,"","QuadLog","box","decreasing",500,392,392,0
+"A",18,"S6",600,"","QuadLog","box","decreasing",500,132,132,0
+"C",36,"N1",300,"2:1 allocation","QuadLog","box","intermediate minimum",500,10,0,10
+"C",39,"N3",300,"2:1 allocation","QuadLog","box","intermediate minimum",500,48,0,48
+"C",33,"S2",300,"2:1 allocation","QuadLog","box","decreasing",500,136,136,0
+"C",34,"N1_cure",300,"cure fraction 30%","QuadLog","box","intermediate minimum",500,10,0,10
+"C",37,"N3_cure",300,"cure fraction 30%","QuadLog","box","intermediate minimum",500,9,0,9
+"C",31,"S2_cure",300,"cure fraction 30%","QuadLog","box","decreasing",500,253,253,0
+"C",35,"N1",300,"heavy censoring","QuadLog","box","intermediate minimum",500,28,0,28
+"C",38,"N3",300,"heavy censoring","QuadLog","box","intermediate minimum",500,148,0,148
+"C",32,"S2",300,"heavy censoring","QuadLog","box","decreasing",500,131,131,0
+"F",47,"N3",300,"","base AIC-average","box","intermediate minimum",500,478,478,0
+"F",49,"N3_llogis",300,"","base AIC-average","box","intermediate minimum",500,424,424,0
+"F",48,"N3_lnorm",300,"","base AIC-average","box","intermediate minimum",500,467,467,0
+"F",50,"N3_weib",300,"","base AIC-average","box","intermediate minimum",500,494,494,0
+"F",51,"N3",600,"","base AIC-average","box","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","base AIC-average","box","intermediate minimum",500,499,499,0
+"F",52,"N3_lnorm",600,"","base AIC-average","box","intermediate minimum",500,500,500,0
+"F",54,"N3_weib",600,"","base AIC-average","box","intermediate minimum",500,500,500,0
+"F",47,"N3",300,"","base AIC-selected","box","intermediate minimum",500,490,490,0
+"F",49,"N3_llogis",300,"","base AIC-selected","box","intermediate minimum",500,455,455,0
+"F",48,"N3_lnorm",300,"","base AIC-selected","box","intermediate minimum",500,465,465,0
+"F",50,"N3_weib",300,"","base AIC-selected","box","intermediate minimum",500,494,494,0
+"F",51,"N3",600,"","base AIC-selected","box","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","base AIC-selected","box","intermediate minimum",500,499,499,0
+"F",52,"N3_lnorm",600,"","base AIC-selected","box","intermediate minimum",500,500,500,0
+"F",54,"N3_weib",600,"","base AIC-selected","box","intermediate minimum",500,500,500,0
+"F",47,"N3",300,"","base HWW","box","intermediate minimum",500,485,485,0
+"F",49,"N3_llogis",300,"","base HWW","box","intermediate minimum",500,437,437,0
+"F",48,"N3_lnorm",300,"","base HWW","box","intermediate minimum",500,484,484,0
+"F",50,"N3_weib",300,"","base HWW","box","intermediate minimum",500,489,489,0
+"F",51,"N3",600,"","base HWW","box","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","base HWW","box","intermediate minimum",500,499,499,0
+"F",52,"N3_lnorm",600,"","base HWW","box","intermediate minimum",500,500,500,0
+"F",54,"N3_weib",600,"","base HWW","box","intermediate minimum",500,500,500,0
+"F",47,"N3",300,"","base gamma","box","intermediate minimum",500,472,472,0
+"F",49,"N3_llogis",300,"","base gamma","box","intermediate minimum",500,400,400,0
+"F",48,"N3_lnorm",300,"","base gamma","box","intermediate minimum",500,373,373,0
+"F",50,"N3_weib",300,"","base gamma","box","intermediate minimum",500,500,500,0
+"F",51,"N3",600,"","base gamma","box","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","base gamma","box","intermediate minimum",500,494,494,0
+"F",52,"N3_lnorm",600,"","base gamma","box","intermediate minimum",500,490,490,0
+"F",54,"N3_weib",600,"","base gamma","box","intermediate minimum",500,500,500,0
+"F",47,"N3",300,"","base gengamma","box","intermediate minimum",500,480,480,0
+"F",49,"N3_llogis",300,"","base gengamma","box","intermediate minimum",500,411,411,0
+"F",48,"N3_lnorm",300,"","base gengamma","box","intermediate minimum",500,464,464,0
+"F",50,"N3_weib",300,"","base gengamma","box","intermediate minimum",500,487,487,0
+"F",51,"N3",600,"","base gengamma","box","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","base gengamma","box","intermediate minimum",500,499,499,0
+"F",52,"N3_lnorm",600,"","base gengamma","box","intermediate minimum",499,499,499,0
+"F",54,"N3_weib",600,"","base gengamma","box","intermediate minimum",500,500,500,0
+"F",47,"N3",300,"","base llogis","box","intermediate minimum",500,497,497,0
+"F",49,"N3_llogis",300,"","base llogis","box","intermediate minimum",500,468,468,0
+"F",48,"N3_lnorm",300,"","base llogis","box","intermediate minimum",500,460,460,0
+"F",50,"N3_weib",300,"","base llogis","box","intermediate minimum",500,500,500,0
+"F",51,"N3",600,"","base llogis","box","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","base llogis","box","intermediate minimum",500,500,500,0
+"F",52,"N3_lnorm",600,"","base llogis","box","intermediate minimum",500,500,500,0
+"F",54,"N3_weib",600,"","base llogis","box","intermediate minimum",500,500,500,0
+"F",47,"N3",300,"","base lnorm","box","intermediate minimum",500,459,459,0
+"F",49,"N3_llogis",300,"","base lnorm","box","intermediate minimum",500,404,404,0
+"F",48,"N3_lnorm",300,"","base lnorm","box","intermediate minimum",500,463,463,0
+"F",50,"N3_weib",300,"","base lnorm","box","intermediate minimum",500,462,462,0
+"F",51,"N3",600,"","base lnorm","box","intermediate minimum",500,499,499,0
+"F",53,"N3_llogis",600,"","base lnorm","box","intermediate minimum",500,496,496,0
+"F",52,"N3_lnorm",600,"","base lnorm","box","intermediate minimum",500,500,500,0
+"F",54,"N3_weib",600,"","base lnorm","box","intermediate minimum",500,499,499,0
+"F",47,"N3",300,"","base weibull","box","intermediate minimum",500,424,424,0
+"F",49,"N3_llogis",300,"","base weibull","box","intermediate minimum",500,297,297,0
+"F",48,"N3_lnorm",300,"","base weibull","box","intermediate minimum",500,213,213,0
+"F",50,"N3_weib",300,"","base weibull","box","intermediate minimum",500,500,500,0
+"F",51,"N3",600,"","base weibull","box","intermediate minimum",500,499,499,0
+"F",53,"N3_llogis",600,"","base weibull","box","intermediate minimum",500,471,471,0
+"F",52,"N3_lnorm",600,"","base weibull","box","intermediate minimum",500,451,451,0
+"F",54,"N3_weib",600,"","base weibull","box","intermediate minimum",500,500,500,0
+"D",41,"PH_llogis",300,"","gengamma-3R","box","boundary",500,0,0,0
+"D",40,"PH_lnorm",300,"","gengamma-3R","box","boundary",500,0,0,0
+"D",42,"PH_weib",300,"","gengamma-3R","box","boundary",500,0,0,0
+"D",44,"PH_llogis",600,"","gengamma-3R","box","boundary",500,2,0,2
+"D",43,"PH_lnorm",600,"","gengamma-3R","box","boundary",500,0,0,0
+"D",45,"PH_weib",600,"","gengamma-3R","box","boundary",500,0,0,0
+"D",41,"PH_llogis",300,"","llogis-3R","box","boundary",500,0,0,0
+"D",40,"PH_lnorm",300,"","llogis-3R","box","boundary",500,1,0,1
+"D",42,"PH_weib",300,"","llogis-3R","box","boundary",500,11,0,11
+"D",44,"PH_llogis",600,"","llogis-3R","box","boundary",500,1,0,1
+"D",43,"PH_lnorm",600,"","llogis-3R","box","boundary",500,0,0,0
+"D",45,"PH_weib",600,"","llogis-3R","box","boundary",500,27,0,27
+"D",41,"PH_llogis",300,"","lnorm-3R","box","boundary",500,1,0,1
+"D",40,"PH_lnorm",300,"","lnorm-3R","box","boundary",500,0,0,0
+"D",42,"PH_weib",300,"","lnorm-3R","box","boundary",500,18,0,18
+"D",44,"PH_llogis",600,"","lnorm-3R","box","boundary",500,1,0,1
+"D",43,"PH_lnorm",600,"","lnorm-3R","box","boundary",500,0,0,0
+"D",45,"PH_weib",600,"","lnorm-3R","box","boundary",500,42,0,42
+"D",41,"PH_llogis",300,"","weibull-3R","box","boundary",500,6,0,6
+"D",40,"PH_lnorm",300,"","weibull-3R","box","boundary",500,13,0,13
+"D",42,"PH_weib",300,"","weibull-3R","box","boundary",500,1,0,1
+"D",44,"PH_llogis",600,"","weibull-3R","box","boundary",500,65,0,65
+"D",43,"PH_lnorm",600,"","weibull-3R","box","boundary",500,53,0,53
+"D",45,"PH_weib",600,"","weibull-3R","box","boundary",500,0,0,0
+"G",58,"E_early",300,"","HWW-3R","ellipse","decreasing",500,0,0,0
+"G",59,"E_late",300,"","HWW-3R","ellipse","increasing",500,0,0,0
+"A",7,"N0",300,"","HWW-3R","ellipse","boundary",500,0,0,0
+"A",8,"N1",300,"","HWW-3R","ellipse","intermediate minimum",500,420,420,0
+"B",25,"N1",300,"","HWW-3R","ellipse","intermediate minimum",200,178,178,0
+"B",26,"N1_tM3",300,"","HWW-3R","ellipse","intermediate minimum",200,119,119,0
+"B",27,"N1_tM9",300,"","HWW-3R","ellipse","intermediate minimum",200,175,175,0
+"A",9,"N2",300,"","HWW-3R","ellipse","intermediate maximum",500,82,82,0
+"A",10,"N3",300,"","HWW-3R","ellipse","intermediate minimum",500,478,478,0
+"B",28,"N3",300,"","HWW-3R","ellipse","intermediate minimum",200,191,191,0
+"F",47,"N3",300,"","HWW-3R","ellipse","intermediate minimum",500,476,476,0
+"F",49,"N3_llogis",300,"","HWW-3R","ellipse","intermediate minimum",500,410,410,0
+"F",48,"N3_lnorm",300,"","HWW-3R","ellipse","intermediate minimum",500,474,474,0
+"G",60,"N3_mild",300,"","HWW-3R","ellipse","intermediate minimum",500,23,23,0
+"B",29,"N3_tM3",300,"","HWW-3R","ellipse","intermediate minimum",200,156,156,0
+"B",30,"N3_tM9",300,"","HWW-3R","ellipse","intermediate minimum",200,197,197,0
+"F",50,"N3_weib",300,"","HWW-3R","ellipse","intermediate minimum",500,487,487,0
+"A",11,"N4",300,"","HWW-3R","ellipse","intermediate minimum",500,29,29,0
+"A",12,"N5",300,"","HWW-3R","ellipse","intermediate minimum",500,33,33,0
+"D",41,"PH_llogis",300,"","HWW-3R","ellipse","boundary",500,0,0,0
+"D",40,"PH_lnorm",300,"","HWW-3R","ellipse","boundary",500,0,0,0
+"D",42,"PH_weib",300,"","HWW-3R","ellipse","boundary",500,0,0,0
+"A",1,"S1",300,"","HWW-3R","ellipse","boundary",500,0,0,0
+"A",2,"S2",300,"","HWW-3R","ellipse","decreasing",500,3,3,0
+"A",3,"S3",300,"","HWW-3R","ellipse","decreasing",500,0,0,0
+"A",4,"S4",300,"","HWW-3R","ellipse","increasing",500,1,1,0
+"A",5,"S5",300,"","HWW-3R","ellipse","decreasing",500,5,5,0
+"A",6,"S6",300,"","HWW-3R","ellipse","decreasing",500,2,2,0
+"G",57,"T_miss",300,"","HWW-3R","ellipse","intermediate maximum",500,9,8,1
+"G",56,"T_pair",300,"","HWW-3R","ellipse","intermediate maximum",500,5,5,0
+"G",55,"T_tangent",300,"","HWW-3R","ellipse","intermediate maximum",500,2,2,0
+"G",64,"E_early",600,"","HWW-3R","ellipse","decreasing",500,0,0,0
+"G",65,"E_late",600,"","HWW-3R","ellipse","increasing",500,1,0,1
+"A",19,"N0",600,"","HWW-3R","ellipse","boundary",500,0,0,0
+"A",20,"N1",600,"","HWW-3R","ellipse","intermediate minimum",500,500,500,0
+"A",21,"N2",600,"","HWW-3R","ellipse","intermediate maximum",500,301,301,0
+"A",22,"N3",600,"","HWW-3R","ellipse","intermediate minimum",500,499,499,0
+"F",51,"N3",600,"","HWW-3R","ellipse","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","HWW-3R","ellipse","intermediate minimum",500,498,498,0
+"F",52,"N3_lnorm",600,"","HWW-3R","ellipse","intermediate minimum",500,500,500,0
+"G",66,"N3_mild",600,"","HWW-3R","ellipse","intermediate minimum",500,101,101,0
+"F",54,"N3_weib",600,"","HWW-3R","ellipse","intermediate minimum",500,500,500,0
+"A",23,"N4",600,"","HWW-3R","ellipse","intermediate minimum",500,105,105,0
+"A",24,"N5",600,"","HWW-3R","ellipse","intermediate minimum",500,112,112,0
+"D",44,"PH_llogis",600,"","HWW-3R","ellipse","boundary",500,0,0,0
+"D",43,"PH_lnorm",600,"","HWW-3R","ellipse","boundary",500,0,0,0
+"D",45,"PH_weib",600,"","HWW-3R","ellipse","boundary",500,0,0,0
+"A",13,"S1",600,"","HWW-3R","ellipse","boundary",500,0,0,0
+"A",14,"S2",600,"","HWW-3R","ellipse","decreasing",500,15,15,0
+"A",15,"S3",600,"","HWW-3R","ellipse","decreasing",500,2,2,0
+"A",16,"S4",600,"","HWW-3R","ellipse","increasing",500,6,6,0
+"A",17,"S5",600,"","HWW-3R","ellipse","decreasing",500,13,13,0
+"A",18,"S6",600,"","HWW-3R","ellipse","decreasing",500,12,12,0
+"G",63,"T_miss",600,"","HWW-3R","ellipse","intermediate maximum",500,23,23,0
+"G",62,"T_pair",600,"","HWW-3R","ellipse","intermediate maximum",500,31,31,0
+"G",61,"T_tangent",600,"","HWW-3R","ellipse","intermediate maximum",500,27,27,0
+"C",36,"N1",300,"2:1 allocation","HWW-3R","ellipse","intermediate minimum",500,422,422,0
+"C",39,"N3",300,"2:1 allocation","HWW-3R","ellipse","intermediate minimum",500,475,475,0
+"C",33,"S2",300,"2:1 allocation","HWW-3R","ellipse","decreasing",500,4,2,2
+"C",34,"N1_cure",300,"cure fraction 30%","HWW-3R","ellipse","intermediate minimum",500,220,220,0
+"C",37,"N3_cure",300,"cure fraction 30%","HWW-3R","ellipse","intermediate minimum",500,343,343,0
+"C",31,"S2_cure",300,"cure fraction 30%","HWW-3R","ellipse","decreasing",500,22,22,0
+"C",35,"N1",300,"heavy censoring","HWW-3R","ellipse","intermediate minimum",500,287,287,0
+"C",38,"N3",300,"heavy censoring","HWW-3R","ellipse","intermediate minimum",500,343,343,0
+"C",32,"S2",300,"heavy censoring","HWW-3R","ellipse","decreasing",500,7,3,4
+"G",58,"E_early",300,"","HWW-3R (s = 3)","ellipse","decreasing",500,0,0,0
+"G",59,"E_late",300,"","HWW-3R (s = 3)","ellipse","increasing",500,0,0,0
+"A",7,"N0",300,"","HWW-3R (s = 3)","ellipse","boundary",500,0,0,0
+"A",8,"N1",300,"","HWW-3R (s = 3)","ellipse","intermediate minimum",500,75,75,0
+"B",25,"N1",300,"","HWW-3R (s = 3)","ellipse","intermediate minimum",200,28,28,0
+"B",26,"N1_tM3",300,"","HWW-3R (s = 3)","ellipse","intermediate minimum",200,180,180,0
+"B",27,"N1_tM9",300,"","HWW-3R (s = 3)","ellipse","intermediate minimum",200,9,9,0
+"A",9,"N2",300,"","HWW-3R (s = 3)","ellipse","intermediate maximum",500,32,32,0
+"A",10,"N3",300,"","HWW-3R (s = 3)","ellipse","intermediate minimum",500,145,145,0
+"B",28,"N3",300,"","HWW-3R (s = 3)","ellipse","intermediate minimum",200,64,64,0
+"F",47,"N3",300,"","HWW-3R (s = 3)","ellipse","intermediate minimum",500,147,147,0
+"F",49,"N3_llogis",300,"","HWW-3R (s = 3)","ellipse","intermediate minimum",500,107,107,0
+"F",48,"N3_lnorm",300,"","HWW-3R (s = 3)","ellipse","intermediate minimum",500,198,198,0
+"G",60,"N3_mild",300,"","HWW-3R (s = 3)","ellipse","intermediate minimum",500,5,5,0
+"B",29,"N3_tM3",300,"","HWW-3R (s = 3)","ellipse","intermediate minimum",200,185,185,0
+"B",30,"N3_tM9",300,"","HWW-3R (s = 3)","ellipse","intermediate minimum",200,27,27,0
+"F",50,"N3_weib",300,"","HWW-3R (s = 3)","ellipse","intermediate minimum",500,162,162,0
+"A",11,"N4",300,"","HWW-3R (s = 3)","ellipse","intermediate minimum",500,2,2,0
+"A",12,"N5",300,"","HWW-3R (s = 3)","ellipse","intermediate minimum",500,5,5,0
+"D",41,"PH_llogis",300,"","HWW-3R (s = 3)","ellipse","boundary",500,0,0,0
+"D",40,"PH_lnorm",300,"","HWW-3R (s = 3)","ellipse","boundary",500,0,0,0
+"D",42,"PH_weib",300,"","HWW-3R (s = 3)","ellipse","boundary",500,0,0,0
+"A",1,"S1",300,"","HWW-3R (s = 3)","ellipse","boundary",500,0,0,0
+"A",2,"S2",300,"","HWW-3R (s = 3)","ellipse","decreasing",500,17,17,0
+"A",3,"S3",300,"","HWW-3R (s = 3)","ellipse","decreasing",500,1,1,0
+"A",4,"S4",300,"","HWW-3R (s = 3)","ellipse","increasing",500,2,2,0
+"A",5,"S5",300,"","HWW-3R (s = 3)","ellipse","decreasing",500,24,24,0
+"A",6,"S6",300,"","HWW-3R (s = 3)","ellipse","decreasing",500,6,5,1
+"G",57,"T_miss",300,"","HWW-3R (s = 3)","ellipse","intermediate maximum",500,2,2,0
+"G",56,"T_pair",300,"","HWW-3R (s = 3)","ellipse","intermediate maximum",500,8,8,0
+"G",55,"T_tangent",300,"","HWW-3R (s = 3)","ellipse","intermediate maximum",500,0,0,0
+"G",64,"E_early",600,"","HWW-3R (s = 3)","ellipse","decreasing",500,2,0,2
+"G",65,"E_late",600,"","HWW-3R (s = 3)","ellipse","increasing",500,0,0,0
+"A",19,"N0",600,"","HWW-3R (s = 3)","ellipse","boundary",500,0,0,0
+"A",20,"N1",600,"","HWW-3R (s = 3)","ellipse","intermediate minimum",500,287,287,0
+"A",21,"N2",600,"","HWW-3R (s = 3)","ellipse","intermediate maximum",500,132,132,0
+"A",22,"N3",600,"","HWW-3R (s = 3)","ellipse","intermediate minimum",500,426,426,0
+"F",51,"N3",600,"","HWW-3R (s = 3)","ellipse","intermediate minimum",500,426,426,0
+"F",53,"N3_llogis",600,"","HWW-3R (s = 3)","ellipse","intermediate minimum",500,323,323,0
+"F",52,"N3_lnorm",600,"","HWW-3R (s = 3)","ellipse","intermediate minimum",500,366,366,0
+"G",66,"N3_mild",600,"","HWW-3R (s = 3)","ellipse","intermediate minimum",500,6,6,0
+"F",54,"N3_weib",600,"","HWW-3R (s = 3)","ellipse","intermediate minimum",500,426,426,0
+"A",23,"N4",600,"","HWW-3R (s = 3)","ellipse","intermediate minimum",500,14,14,0
+"A",24,"N5",600,"","HWW-3R (s = 3)","ellipse","intermediate minimum",500,22,22,0
+"D",44,"PH_llogis",600,"","HWW-3R (s = 3)","ellipse","boundary",500,0,0,0
+"D",43,"PH_lnorm",600,"","HWW-3R (s = 3)","ellipse","boundary",500,0,0,0
+"D",45,"PH_weib",600,"","HWW-3R (s = 3)","ellipse","boundary",500,0,0,0
+"A",13,"S1",600,"","HWW-3R (s = 3)","ellipse","boundary",500,0,0,0
+"A",14,"S2",600,"","HWW-3R (s = 3)","ellipse","decreasing",500,36,36,0
+"A",15,"S3",600,"","HWW-3R (s = 3)","ellipse","decreasing",500,8,8,0
+"A",16,"S4",600,"","HWW-3R (s = 3)","ellipse","increasing",500,8,8,0
+"A",17,"S5",600,"","HWW-3R (s = 3)","ellipse","decreasing",500,40,40,0
+"A",18,"S6",600,"","HWW-3R (s = 3)","ellipse","decreasing",500,10,10,0
+"G",63,"T_miss",600,"","HWW-3R (s = 3)","ellipse","intermediate maximum",500,7,7,0
+"G",62,"T_pair",600,"","HWW-3R (s = 3)","ellipse","intermediate maximum",500,6,6,0
+"G",61,"T_tangent",600,"","HWW-3R (s = 3)","ellipse","intermediate maximum",500,10,10,0
+"C",36,"N1",300,"2:1 allocation","HWW-3R (s = 3)","ellipse","intermediate minimum",500,70,70,0
+"C",39,"N3",300,"2:1 allocation","HWW-3R (s = 3)","ellipse","intermediate minimum",500,122,122,0
+"C",33,"S2",300,"2:1 allocation","HWW-3R (s = 3)","ellipse","decreasing",500,13,12,1
+"C",34,"N1_cure",300,"cure fraction 30%","HWW-3R (s = 3)","ellipse","intermediate minimum",500,35,35,0
+"C",37,"N3_cure",300,"cure fraction 30%","HWW-3R (s = 3)","ellipse","intermediate minimum",500,65,65,0
+"C",31,"S2_cure",300,"cure fraction 30%","HWW-3R (s = 3)","ellipse","decreasing",500,84,84,0
+"C",35,"N1",300,"heavy censoring","HWW-3R (s = 3)","ellipse","intermediate minimum",500,33,33,0
+"C",38,"N3",300,"heavy censoring","HWW-3R (s = 3)","ellipse","intermediate minimum",500,47,47,0
+"C",32,"S2",300,"heavy censoring","HWW-3R (s = 3)","ellipse","decreasing",500,18,17,1
+"G",58,"E_early",300,"","HWW-3R (s = 9)","ellipse","decreasing",500,0,0,0
+"G",59,"E_late",300,"","HWW-3R (s = 9)","ellipse","increasing",500,0,0,0
+"A",7,"N0",300,"","HWW-3R (s = 9)","ellipse","boundary",500,0,0,0
+"A",8,"N1",300,"","HWW-3R (s = 9)","ellipse","intermediate minimum",500,332,332,0
+"B",25,"N1",300,"","HWW-3R (s = 9)","ellipse","intermediate minimum",200,140,140,0
+"B",26,"N1_tM3",300,"","HWW-3R (s = 9)","ellipse","intermediate minimum",200,7,7,0
+"B",27,"N1_tM9",300,"","HWW-3R (s = 9)","ellipse","intermediate minimum",200,178,178,0
+"A",9,"N2",300,"","HWW-3R (s = 9)","ellipse","intermediate maximum",500,56,56,0
+"A",10,"N3",300,"","HWW-3R (s = 9)","ellipse","intermediate minimum",500,438,438,0
+"B",28,"N3",300,"","HWW-3R (s = 9)","ellipse","intermediate minimum",200,172,172,0
+"F",47,"N3",300,"","HWW-3R (s = 9)","ellipse","intermediate minimum",500,433,433,0
+"F",49,"N3_llogis",300,"","HWW-3R (s = 9)","ellipse","intermediate minimum",500,309,309,0
+"F",48,"N3_lnorm",300,"","HWW-3R (s = 9)","ellipse","intermediate minimum",500,425,425,0
+"G",60,"N3_mild",300,"","HWW-3R (s = 9)","ellipse","intermediate minimum",500,10,10,0
+"B",29,"N3_tM3",300,"","HWW-3R (s = 9)","ellipse","intermediate minimum",200,29,29,0
+"B",30,"N3_tM9",300,"","HWW-3R (s = 9)","ellipse","intermediate minimum",200,197,197,0
+"F",50,"N3_weib",300,"","HWW-3R (s = 9)","ellipse","intermediate minimum",500,450,450,0
+"A",11,"N4",300,"","HWW-3R (s = 9)","ellipse","intermediate minimum",500,5,5,0
+"A",12,"N5",300,"","HWW-3R (s = 9)","ellipse","intermediate minimum",500,2,2,0
+"D",41,"PH_llogis",300,"","HWW-3R (s = 9)","ellipse","boundary",500,2,0,2
+"D",40,"PH_lnorm",300,"","HWW-3R (s = 9)","ellipse","boundary",500,0,0,0
+"D",42,"PH_weib",300,"","HWW-3R (s = 9)","ellipse","boundary",500,0,0,0
+"A",1,"S1",300,"","HWW-3R (s = 9)","ellipse","boundary",500,0,0,0
+"A",2,"S2",300,"","HWW-3R (s = 9)","ellipse","decreasing",500,14,14,0
+"A",3,"S3",300,"","HWW-3R (s = 9)","ellipse","decreasing",500,1,1,0
+"A",4,"S4",300,"","HWW-3R (s = 9)","ellipse","increasing",500,4,4,0
+"A",5,"S5",300,"","HWW-3R (s = 9)","ellipse","decreasing",500,15,15,0
+"A",6,"S6",300,"","HWW-3R (s = 9)","ellipse","decreasing",500,9,9,0
+"G",57,"T_miss",300,"","HWW-3R (s = 9)","ellipse","intermediate maximum",500,5,4,1
+"G",56,"T_pair",300,"","HWW-3R (s = 9)","ellipse","intermediate maximum",500,1,1,0
+"G",55,"T_tangent",300,"","HWW-3R (s = 9)","ellipse","intermediate maximum",500,2,2,0
+"G",64,"E_early",600,"","HWW-3R (s = 9)","ellipse","decreasing",500,0,0,0
+"G",65,"E_late",600,"","HWW-3R (s = 9)","ellipse","increasing",500,2,2,0
+"A",19,"N0",600,"","HWW-3R (s = 9)","ellipse","boundary",500,0,0,0
+"A",20,"N1",600,"","HWW-3R (s = 9)","ellipse","intermediate minimum",500,495,495,0
+"A",21,"N2",600,"","HWW-3R (s = 9)","ellipse","intermediate maximum",500,211,211,0
+"A",22,"N3",600,"","HWW-3R (s = 9)","ellipse","intermediate minimum",500,497,497,0
+"F",51,"N3",600,"","HWW-3R (s = 9)","ellipse","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","HWW-3R (s = 9)","ellipse","intermediate minimum",500,482,482,0
+"F",52,"N3_lnorm",600,"","HWW-3R (s = 9)","ellipse","intermediate minimum",500,500,500,0
+"G",66,"N3_mild",600,"","HWW-3R (s = 9)","ellipse","intermediate minimum",500,47,47,0
+"F",54,"N3_weib",600,"","HWW-3R (s = 9)","ellipse","intermediate minimum",500,498,498,0
+"A",23,"N4",600,"","HWW-3R (s = 9)","ellipse","intermediate minimum",500,18,18,0
+"A",24,"N5",600,"","HWW-3R (s = 9)","ellipse","intermediate minimum",500,33,33,0
+"D",44,"PH_llogis",600,"","HWW-3R (s = 9)","ellipse","boundary",500,0,0,0
+"D",43,"PH_lnorm",600,"","HWW-3R (s = 9)","ellipse","boundary",500,0,0,0
+"D",45,"PH_weib",600,"","HWW-3R (s = 9)","ellipse","boundary",500,0,0,0
+"A",13,"S1",600,"","HWW-3R (s = 9)","ellipse","boundary",500,0,0,0
+"A",14,"S2",600,"","HWW-3R (s = 9)","ellipse","decreasing",500,52,52,0
+"A",15,"S3",600,"","HWW-3R (s = 9)","ellipse","decreasing",500,21,21,0
+"A",16,"S4",600,"","HWW-3R (s = 9)","ellipse","increasing",500,14,14,0
+"A",17,"S5",600,"","HWW-3R (s = 9)","ellipse","decreasing",500,53,53,0
+"A",18,"S6",600,"","HWW-3R (s = 9)","ellipse","decreasing",500,42,42,0
+"G",63,"T_miss",600,"","HWW-3R (s = 9)","ellipse","intermediate maximum",500,6,6,0
+"G",62,"T_pair",600,"","HWW-3R (s = 9)","ellipse","intermediate maximum",500,17,17,0
+"G",61,"T_tangent",600,"","HWW-3R (s = 9)","ellipse","intermediate maximum",500,15,15,0
+"C",36,"N1",300,"2:1 allocation","HWW-3R (s = 9)","ellipse","intermediate minimum",500,317,317,0
+"C",39,"N3",300,"2:1 allocation","HWW-3R (s = 9)","ellipse","intermediate minimum",500,409,409,0
+"C",33,"S2",300,"2:1 allocation","HWW-3R (s = 9)","ellipse","decreasing",500,20,20,0
+"C",34,"N1_cure",300,"cure fraction 30%","HWW-3R (s = 9)","ellipse","intermediate minimum",500,91,91,0
+"C",37,"N3_cure",300,"cure fraction 30%","HWW-3R (s = 9)","ellipse","intermediate minimum",500,199,199,0
+"C",31,"S2_cure",300,"cure fraction 30%","HWW-3R (s = 9)","ellipse","decreasing",500,57,57,0
+"C",35,"N1",300,"heavy censoring","HWW-3R (s = 9)","ellipse","intermediate minimum",500,222,222,0
+"C",38,"N3",300,"heavy censoring","HWW-3R (s = 9)","ellipse","intermediate minimum",500,293,293,0
+"C",32,"S2",300,"heavy censoring","HWW-3R (s = 9)","ellipse","decreasing",500,4,2,2
+"G",58,"E_early",300,"","HWW-3R MA","ellipse","decreasing",500,0,0,0
+"G",59,"E_late",300,"","HWW-3R MA","ellipse","increasing",500,0,0,0
+"A",7,"N0",300,"","HWW-3R MA","ellipse","boundary",500,0,0,0
+"A",8,"N1",300,"","HWW-3R MA","ellipse","intermediate minimum",500,363,363,0
+"B",25,"N1",300,"","HWW-3R MA","ellipse","intermediate minimum",200,157,157,0
+"B",26,"N1_tM3",300,"","HWW-3R MA","ellipse","intermediate minimum",200,107,107,0
+"B",27,"N1_tM9",300,"","HWW-3R MA","ellipse","intermediate minimum",200,176,176,0
+"A",9,"N2",300,"","HWW-3R MA","ellipse","intermediate maximum",500,68,68,0
+"A",10,"N3",300,"","HWW-3R MA","ellipse","intermediate minimum",500,452,452,0
+"B",28,"N3",300,"","HWW-3R MA","ellipse","intermediate minimum",200,180,180,0
+"F",47,"N3",300,"","HWW-3R MA","ellipse","intermediate minimum",500,449,449,0
+"F",49,"N3_llogis",300,"","HWW-3R MA","ellipse","intermediate minimum",500,352,352,0
+"F",48,"N3_lnorm",300,"","HWW-3R MA","ellipse","intermediate minimum",500,452,452,0
+"G",60,"N3_mild",300,"","HWW-3R MA","ellipse","intermediate minimum",500,10,10,0
+"B",29,"N3_tM3",300,"","HWW-3R MA","ellipse","intermediate minimum",200,123,123,0
+"B",30,"N3_tM9",300,"","HWW-3R MA","ellipse","intermediate minimum",200,196,196,0
+"F",50,"N3_weib",300,"","HWW-3R MA","ellipse","intermediate minimum",500,457,457,0
+"A",11,"N4",300,"","HWW-3R MA","ellipse","intermediate minimum",500,8,8,0
+"A",12,"N5",300,"","HWW-3R MA","ellipse","intermediate minimum",500,12,12,0
+"D",41,"PH_llogis",300,"","HWW-3R MA","ellipse","boundary",500,0,0,0
+"D",40,"PH_lnorm",300,"","HWW-3R MA","ellipse","boundary",500,1,0,1
+"D",42,"PH_weib",300,"","HWW-3R MA","ellipse","boundary",500,0,0,0
+"A",1,"S1",300,"","HWW-3R MA","ellipse","boundary",500,0,0,0
+"A",2,"S2",300,"","HWW-3R MA","ellipse","decreasing",500,7,7,0
+"A",3,"S3",300,"","HWW-3R MA","ellipse","decreasing",500,2,2,0
+"A",4,"S4",300,"","HWW-3R MA","ellipse","increasing",500,1,1,0
+"A",5,"S5",300,"","HWW-3R MA","ellipse","decreasing",500,6,6,0
+"A",6,"S6",300,"","HWW-3R MA","ellipse","decreasing",500,2,2,0
+"G",57,"T_miss",300,"","HWW-3R MA","ellipse","intermediate maximum",500,5,5,0
+"G",56,"T_pair",300,"","HWW-3R MA","ellipse","intermediate maximum",500,5,5,0
+"G",55,"T_tangent",300,"","HWW-3R MA","ellipse","intermediate maximum",500,1,1,0
+"G",64,"E_early",600,"","HWW-3R MA","ellipse","decreasing",500,0,0,0
+"G",65,"E_late",600,"","HWW-3R MA","ellipse","increasing",500,1,0,1
+"A",19,"N0",600,"","HWW-3R MA","ellipse","boundary",500,0,0,0
+"A",20,"N1",600,"","HWW-3R MA","ellipse","intermediate minimum",500,499,499,0
+"A",21,"N2",600,"","HWW-3R MA","ellipse","intermediate maximum",500,256,256,0
+"A",22,"N3",600,"","HWW-3R MA","ellipse","intermediate minimum",500,499,499,0
+"F",51,"N3",600,"","HWW-3R MA","ellipse","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","HWW-3R MA","ellipse","intermediate minimum",500,498,498,0
+"F",52,"N3_lnorm",600,"","HWW-3R MA","ellipse","intermediate minimum",500,500,500,0
+"G",66,"N3_mild",600,"","HWW-3R MA","ellipse","intermediate minimum",500,59,59,0
+"F",54,"N3_weib",600,"","HWW-3R MA","ellipse","intermediate minimum",500,498,498,0
+"A",23,"N4",600,"","HWW-3R MA","ellipse","intermediate minimum",500,46,46,0
+"A",24,"N5",600,"","HWW-3R MA","ellipse","intermediate minimum",500,79,79,0
+"D",44,"PH_llogis",600,"","HWW-3R MA","ellipse","boundary",500,0,0,0
+"D",43,"PH_lnorm",600,"","HWW-3R MA","ellipse","boundary",500,0,0,0
+"D",45,"PH_weib",600,"","HWW-3R MA","ellipse","boundary",500,0,0,0
+"A",13,"S1",600,"","HWW-3R MA","ellipse","boundary",500,0,0,0
+"A",14,"S2",600,"","HWW-3R MA","ellipse","decreasing",500,20,20,0
+"A",15,"S3",600,"","HWW-3R MA","ellipse","decreasing",500,3,3,0
+"A",16,"S4",600,"","HWW-3R MA","ellipse","increasing",500,5,5,0
+"A",17,"S5",600,"","HWW-3R MA","ellipse","decreasing",500,22,22,0
+"A",18,"S6",600,"","HWW-3R MA","ellipse","decreasing",500,12,12,0
+"G",63,"T_miss",600,"","HWW-3R MA","ellipse","intermediate maximum",500,9,9,0
+"G",62,"T_pair",600,"","HWW-3R MA","ellipse","intermediate maximum",500,21,21,0
+"G",61,"T_tangent",600,"","HWW-3R MA","ellipse","intermediate maximum",500,21,21,0
+"C",36,"N1",300,"2:1 allocation","HWW-3R MA","ellipse","intermediate minimum",500,371,371,0
+"C",39,"N3",300,"2:1 allocation","HWW-3R MA","ellipse","intermediate minimum",500,441,441,0
+"C",33,"S2",300,"2:1 allocation","HWW-3R MA","ellipse","decreasing",500,3,3,0
+"C",34,"N1_cure",300,"cure fraction 30%","HWW-3R MA","ellipse","intermediate minimum",500,120,120,0
+"C",37,"N3_cure",300,"cure fraction 30%","HWW-3R MA","ellipse","intermediate minimum",500,223,223,0
+"C",31,"S2_cure",300,"cure fraction 30%","HWW-3R MA","ellipse","decreasing",500,45,45,0
+"C",35,"N1",300,"heavy censoring","HWW-3R MA","ellipse","intermediate minimum",500,207,207,0
+"C",38,"N3",300,"heavy censoring","HWW-3R MA","ellipse","intermediate minimum",500,267,267,0
+"C",32,"S2",300,"heavy censoring","HWW-3R MA","ellipse","decreasing",500,3,1,2
+"G",58,"E_early",300,"","HWW-3R selected","ellipse","decreasing",500,1,1,0
+"G",59,"E_late",300,"","HWW-3R selected","ellipse","increasing",500,2,2,0
+"A",7,"N0",300,"","HWW-3R selected","ellipse","boundary",500,0,0,0
+"A",8,"N1",300,"","HWW-3R selected","ellipse","intermediate minimum",500,418,418,0
+"B",25,"N1",300,"","HWW-3R selected","ellipse","intermediate minimum",200,176,176,0
+"B",26,"N1_tM3",300,"","HWW-3R selected","ellipse","intermediate minimum",200,163,163,0
+"B",27,"N1_tM9",300,"","HWW-3R selected","ellipse","intermediate minimum",200,179,179,0
+"A",9,"N2",300,"","HWW-3R selected","ellipse","intermediate maximum",500,82,82,0
+"A",10,"N3",300,"","HWW-3R selected","ellipse","intermediate minimum",500,477,477,0
+"B",28,"N3",300,"","HWW-3R selected","ellipse","intermediate minimum",200,190,190,0
+"F",47,"N3",300,"","HWW-3R selected","ellipse","intermediate minimum",500,472,472,0
+"F",49,"N3_llogis",300,"","HWW-3R selected","ellipse","intermediate minimum",500,404,404,0
+"F",48,"N3_lnorm",300,"","HWW-3R selected","ellipse","intermediate minimum",500,466,466,0
+"G",60,"N3_mild",300,"","HWW-3R selected","ellipse","intermediate minimum",500,25,25,0
+"B",29,"N3_tM3",300,"","HWW-3R selected","ellipse","intermediate minimum",200,171,171,0
+"B",30,"N3_tM9",300,"","HWW-3R selected","ellipse","intermediate minimum",200,197,197,0
+"F",50,"N3_weib",300,"","HWW-3R selected","ellipse","intermediate minimum",500,480,480,0
+"A",11,"N4",300,"","HWW-3R selected","ellipse","intermediate minimum",500,33,32,1
+"A",12,"N5",300,"","HWW-3R selected","ellipse","intermediate minimum",500,42,41,1
+"D",41,"PH_llogis",300,"","HWW-3R selected","ellipse","boundary",500,2,0,2
+"D",40,"PH_lnorm",300,"","HWW-3R selected","ellipse","boundary",500,2,0,2
+"D",42,"PH_weib",300,"","HWW-3R selected","ellipse","boundary",500,2,0,2
+"A",1,"S1",300,"","HWW-3R selected","ellipse","boundary",500,0,0,0
+"A",2,"S2",300,"","HWW-3R selected","ellipse","decreasing",500,51,51,0
+"A",3,"S3",300,"","HWW-3R selected","ellipse","decreasing",500,8,8,0
+"A",4,"S4",300,"","HWW-3R selected","ellipse","increasing",500,6,6,0
+"A",5,"S5",300,"","HWW-3R selected","ellipse","decreasing",500,66,66,0
+"A",6,"S6",300,"","HWW-3R selected","ellipse","decreasing",500,26,25,1
+"G",57,"T_miss",300,"","HWW-3R selected","ellipse","intermediate maximum",500,10,9,1
+"G",56,"T_pair",300,"","HWW-3R selected","ellipse","intermediate maximum",500,10,10,0
+"G",55,"T_tangent",300,"","HWW-3R selected","ellipse","intermediate maximum",500,3,3,0
+"G",64,"E_early",600,"","HWW-3R selected","ellipse","decreasing",500,3,1,2
+"G",65,"E_late",600,"","HWW-3R selected","ellipse","increasing",500,5,3,2
+"A",19,"N0",600,"","HWW-3R selected","ellipse","boundary",500,0,0,0
+"A",20,"N1",600,"","HWW-3R selected","ellipse","intermediate minimum",500,500,500,0
+"A",21,"N2",600,"","HWW-3R selected","ellipse","intermediate maximum",500,299,299,0
+"A",22,"N3",600,"","HWW-3R selected","ellipse","intermediate minimum",500,499,499,0
+"F",51,"N3",600,"","HWW-3R selected","ellipse","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","HWW-3R selected","ellipse","intermediate minimum",500,498,498,0
+"F",52,"N3_lnorm",600,"","HWW-3R selected","ellipse","intermediate minimum",500,500,500,0
+"G",66,"N3_mild",600,"","HWW-3R selected","ellipse","intermediate minimum",500,102,100,2
+"F",54,"N3_weib",600,"","HWW-3R selected","ellipse","intermediate minimum",500,500,500,0
+"A",23,"N4",600,"","HWW-3R selected","ellipse","intermediate minimum",500,126,123,3
+"A",24,"N5",600,"","HWW-3R selected","ellipse","intermediate minimum",500,133,133,0
+"D",44,"PH_llogis",600,"","HWW-3R selected","ellipse","boundary",500,0,0,0
+"D",43,"PH_lnorm",600,"","HWW-3R selected","ellipse","boundary",500,0,0,0
+"D",45,"PH_weib",600,"","HWW-3R selected","ellipse","boundary",500,1,0,1
+"A",13,"S1",600,"","HWW-3R selected","ellipse","boundary",500,3,0,3
+"A",14,"S2",600,"","HWW-3R selected","ellipse","decreasing",500,118,117,1
+"A",15,"S3",600,"","HWW-3R selected","ellipse","decreasing",500,37,36,1
+"A",16,"S4",600,"","HWW-3R selected","ellipse","increasing",500,24,24,0
+"A",17,"S5",600,"","HWW-3R selected","ellipse","decreasing",500,144,144,0
+"A",18,"S6",600,"","HWW-3R selected","ellipse","decreasing",500,43,43,0
+"G",63,"T_miss",600,"","HWW-3R selected","ellipse","intermediate maximum",500,29,29,0
+"G",62,"T_pair",600,"","HWW-3R selected","ellipse","intermediate maximum",500,38,38,0
+"G",61,"T_tangent",600,"","HWW-3R selected","ellipse","intermediate maximum",500,29,29,0
+"C",36,"N1",300,"2:1 allocation","HWW-3R selected","ellipse","intermediate minimum",500,412,412,0
+"C",39,"N3",300,"2:1 allocation","HWW-3R selected","ellipse","intermediate minimum",500,466,466,0
+"C",33,"S2",300,"2:1 allocation","HWW-3R selected","ellipse","decreasing",500,51,49,2
+"C",34,"N1_cure",300,"cure fraction 30%","HWW-3R selected","ellipse","intermediate minimum",500,198,198,0
+"C",37,"N3_cure",300,"cure fraction 30%","HWW-3R selected","ellipse","intermediate minimum",500,323,323,0
+"C",31,"S2_cure",300,"cure fraction 30%","HWW-3R selected","ellipse","decreasing",500,130,130,0
+"C",35,"N1",300,"heavy censoring","HWW-3R selected","ellipse","intermediate minimum",500,284,284,0
+"C",38,"N3",300,"heavy censoring","HWW-3R selected","ellipse","intermediate minimum",500,329,329,0
+"C",32,"S2",300,"heavy censoring","HWW-3R selected","ellipse","decreasing",500,44,39,5
+"A",7,"N0",300,"","QuadLog","ellipse","boundary",500,0,0,0
+"A",8,"N1",300,"","QuadLog","ellipse","intermediate minimum",500,6,0,6
+"A",9,"N2",300,"","QuadLog","ellipse","intermediate maximum",500,17,17,0
+"A",10,"N3",300,"","QuadLog","ellipse","intermediate minimum",500,6,0,6
+"A",11,"N4",300,"","QuadLog","ellipse","intermediate minimum",500,4,0,4
+"A",12,"N5",300,"","QuadLog","ellipse","intermediate minimum",500,4,0,4
+"A",1,"S1",300,"","QuadLog","ellipse","boundary",500,0,0,0
+"A",2,"S2",300,"","QuadLog","ellipse","decreasing",500,95,95,0
+"A",3,"S3",300,"","QuadLog","ellipse","decreasing",500,7,7,0
+"A",4,"S4",300,"","QuadLog","ellipse","increasing",500,11,11,0
+"A",5,"S5",300,"","QuadLog","ellipse","decreasing",500,162,162,0
+"A",6,"S6",300,"","QuadLog","ellipse","decreasing",500,35,35,0
+"A",19,"N0",600,"","QuadLog","ellipse","boundary",500,0,0,0
+"A",20,"N1",600,"","QuadLog","ellipse","intermediate minimum",500,2,0,2
+"A",21,"N2",600,"","QuadLog","ellipse","intermediate maximum",500,68,68,0
+"A",22,"N3",600,"","QuadLog","ellipse","intermediate minimum",500,11,0,11
+"A",23,"N4",600,"","QuadLog","ellipse","intermediate minimum",500,1,0,1
+"A",24,"N5",600,"","QuadLog","ellipse","intermediate minimum",500,1,0,1
+"A",13,"S1",600,"","QuadLog","ellipse","boundary",500,1,0,1
+"A",14,"S2",600,"","QuadLog","ellipse","decreasing",500,208,208,0
+"A",15,"S3",600,"","QuadLog","ellipse","decreasing",500,52,52,0
+"A",16,"S4",600,"","QuadLog","ellipse","increasing",500,28,28,0
+"A",17,"S5",600,"","QuadLog","ellipse","decreasing",500,339,339,0
+"A",18,"S6",600,"","QuadLog","ellipse","decreasing",500,89,89,0
+"C",36,"N1",300,"2:1 allocation","QuadLog","ellipse","intermediate minimum",500,1,0,1
+"C",39,"N3",300,"2:1 allocation","QuadLog","ellipse","intermediate minimum",500,19,0,19
+"C",33,"S2",300,"2:1 allocation","QuadLog","ellipse","decreasing",500,94,94,0
+"C",34,"N1_cure",300,"cure fraction 30%","QuadLog","ellipse","intermediate minimum",500,5,0,5
+"C",37,"N3_cure",300,"cure fraction 30%","QuadLog","ellipse","intermediate minimum",500,3,0,3
+"C",31,"S2_cure",300,"cure fraction 30%","QuadLog","ellipse","decreasing",500,198,198,0
+"C",35,"N1",300,"heavy censoring","QuadLog","ellipse","intermediate minimum",500,11,0,11
+"C",38,"N3",300,"heavy censoring","QuadLog","ellipse","intermediate minimum",500,89,0,89
+"C",32,"S2",300,"heavy censoring","QuadLog","ellipse","decreasing",500,80,80,0
+"F",47,"N3",300,"","base AIC-average","ellipse","intermediate minimum",500,471,471,0
+"F",49,"N3_llogis",300,"","base AIC-average","ellipse","intermediate minimum",500,389,389,0
+"F",48,"N3_lnorm",300,"","base AIC-average","ellipse","intermediate minimum",500,449,449,0
+"F",50,"N3_weib",300,"","base AIC-average","ellipse","intermediate minimum",500,491,491,0
+"F",51,"N3",600,"","base AIC-average","ellipse","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","base AIC-average","ellipse","intermediate minimum",500,498,498,0
+"F",52,"N3_lnorm",600,"","base AIC-average","ellipse","intermediate minimum",500,500,500,0
+"F",54,"N3_weib",600,"","base AIC-average","ellipse","intermediate minimum",500,499,499,0
+"F",47,"N3",300,"","base AIC-selected","ellipse","intermediate minimum",500,486,486,0
+"F",49,"N3_llogis",300,"","base AIC-selected","ellipse","intermediate minimum",500,439,439,0
+"F",48,"N3_lnorm",300,"","base AIC-selected","ellipse","intermediate minimum",500,453,453,0
+"F",50,"N3_weib",300,"","base AIC-selected","ellipse","intermediate minimum",500,492,492,0
+"F",51,"N3",600,"","base AIC-selected","ellipse","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","base AIC-selected","ellipse","intermediate minimum",500,498,498,0
+"F",52,"N3_lnorm",600,"","base AIC-selected","ellipse","intermediate minimum",500,500,500,0
+"F",54,"N3_weib",600,"","base AIC-selected","ellipse","intermediate minimum",500,499,499,0
+"F",47,"N3",300,"","base HWW","ellipse","intermediate minimum",500,476,476,0
+"F",49,"N3_llogis",300,"","base HWW","ellipse","intermediate minimum",500,410,410,0
+"F",48,"N3_lnorm",300,"","base HWW","ellipse","intermediate minimum",500,474,474,0
+"F",50,"N3_weib",300,"","base HWW","ellipse","intermediate minimum",500,487,487,0
+"F",51,"N3",600,"","base HWW","ellipse","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","base HWW","ellipse","intermediate minimum",500,498,498,0
+"F",52,"N3_lnorm",600,"","base HWW","ellipse","intermediate minimum",500,500,500,0
+"F",54,"N3_weib",600,"","base HWW","ellipse","intermediate minimum",500,500,500,0
+"F",47,"N3",300,"","base gamma","ellipse","intermediate minimum",500,456,456,0
+"F",49,"N3_llogis",300,"","base gamma","ellipse","intermediate minimum",500,357,357,0
+"F",48,"N3_lnorm",300,"","base gamma","ellipse","intermediate minimum",500,317,317,0
+"F",50,"N3_weib",300,"","base gamma","ellipse","intermediate minimum",500,499,499,0
+"F",51,"N3",600,"","base gamma","ellipse","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","base gamma","ellipse","intermediate minimum",500,493,493,0
+"F",52,"N3_lnorm",600,"","base gamma","ellipse","intermediate minimum",500,487,487,0
+"F",54,"N3_weib",600,"","base gamma","ellipse","intermediate minimum",500,500,500,0
+"F",47,"N3",300,"","base gengamma","ellipse","intermediate minimum",500,466,466,0
+"F",49,"N3_llogis",300,"","base gengamma","ellipse","intermediate minimum",500,381,381,0
+"F",48,"N3_lnorm",300,"","base gengamma","ellipse","intermediate minimum",500,450,450,0
+"F",50,"N3_weib",300,"","base gengamma","ellipse","intermediate minimum",500,483,483,0
+"F",51,"N3",600,"","base gengamma","ellipse","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","base gengamma","ellipse","intermediate minimum",500,496,496,0
+"F",52,"N3_lnorm",600,"","base gengamma","ellipse","intermediate minimum",499,499,499,0
+"F",54,"N3_weib",600,"","base gengamma","ellipse","intermediate minimum",500,499,499,0
+"F",47,"N3",300,"","base llogis","ellipse","intermediate minimum",500,491,491,0
+"F",49,"N3_llogis",300,"","base llogis","ellipse","intermediate minimum",500,453,453,0
+"F",48,"N3_lnorm",300,"","base llogis","ellipse","intermediate minimum",500,437,437,0
+"F",50,"N3_weib",300,"","base llogis","ellipse","intermediate minimum",500,499,499,0
+"F",51,"N3",600,"","base llogis","ellipse","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","base llogis","ellipse","intermediate minimum",500,499,499,0
+"F",52,"N3_lnorm",600,"","base llogis","ellipse","intermediate minimum",500,500,500,0
+"F",54,"N3_weib",600,"","base llogis","ellipse","intermediate minimum",500,500,500,0
+"F",47,"N3",300,"","base lnorm","ellipse","intermediate minimum",500,441,441,0
+"F",49,"N3_llogis",300,"","base lnorm","ellipse","intermediate minimum",500,378,378,0
+"F",48,"N3_lnorm",300,"","base lnorm","ellipse","intermediate minimum",500,450,450,0
+"F",50,"N3_weib",300,"","base lnorm","ellipse","intermediate minimum",500,447,447,0
+"F",51,"N3",600,"","base lnorm","ellipse","intermediate minimum",500,498,498,0
+"F",53,"N3_llogis",600,"","base lnorm","ellipse","intermediate minimum",500,486,486,0
+"F",52,"N3_lnorm",600,"","base lnorm","ellipse","intermediate minimum",500,500,500,0
+"F",54,"N3_weib",600,"","base lnorm","ellipse","intermediate minimum",500,498,498,0
+"F",47,"N3",300,"","base weibull","ellipse","intermediate minimum",500,383,383,0
+"F",49,"N3_llogis",300,"","base weibull","ellipse","intermediate minimum",500,253,253,0
+"F",48,"N3_lnorm",300,"","base weibull","ellipse","intermediate minimum",500,162,162,0
+"F",50,"N3_weib",300,"","base weibull","ellipse","intermediate minimum",500,498,498,0
+"F",51,"N3",600,"","base weibull","ellipse","intermediate minimum",500,498,498,0
+"F",53,"N3_llogis",600,"","base weibull","ellipse","intermediate minimum",500,454,454,0
+"F",52,"N3_lnorm",600,"","base weibull","ellipse","intermediate minimum",500,424,424,0
+"F",54,"N3_weib",600,"","base weibull","ellipse","intermediate minimum",500,500,500,0
+"D",41,"PH_llogis",300,"","gengamma-3R","ellipse","boundary",500,0,0,0
+"D",40,"PH_lnorm",300,"","gengamma-3R","ellipse","boundary",500,0,0,0
+"D",42,"PH_weib",300,"","gengamma-3R","ellipse","boundary",500,0,0,0
+"D",44,"PH_llogis",600,"","gengamma-3R","ellipse","boundary",500,1,0,1
+"D",43,"PH_lnorm",600,"","gengamma-3R","ellipse","boundary",500,0,0,0
+"D",45,"PH_weib",600,"","gengamma-3R","ellipse","boundary",500,0,0,0
+"D",41,"PH_llogis",300,"","llogis-3R","ellipse","boundary",500,0,0,0
+"D",40,"PH_lnorm",300,"","llogis-3R","ellipse","boundary",500,0,0,0
+"D",42,"PH_weib",300,"","llogis-3R","ellipse","boundary",500,5,0,5
+"D",44,"PH_llogis",600,"","llogis-3R","ellipse","boundary",500,0,0,0
+"D",43,"PH_lnorm",600,"","llogis-3R","ellipse","boundary",500,0,0,0
+"D",45,"PH_weib",600,"","llogis-3R","ellipse","boundary",500,18,0,18
+"D",41,"PH_llogis",300,"","lnorm-3R","ellipse","boundary",500,0,0,0
+"D",40,"PH_lnorm",300,"","lnorm-3R","ellipse","boundary",500,0,0,0
+"D",42,"PH_weib",300,"","lnorm-3R","ellipse","boundary",500,9,0,9
+"D",44,"PH_llogis",600,"","lnorm-3R","ellipse","boundary",500,1,0,1
+"D",43,"PH_lnorm",600,"","lnorm-3R","ellipse","boundary",500,0,0,0
+"D",45,"PH_weib",600,"","lnorm-3R","ellipse","boundary",500,29,0,29
+"D",41,"PH_llogis",300,"","weibull-3R","ellipse","boundary",500,3,0,3
+"D",40,"PH_lnorm",300,"","weibull-3R","ellipse","boundary",500,5,0,5
+"D",42,"PH_weib",300,"","weibull-3R","ellipse","boundary",500,0,0,0
+"D",44,"PH_llogis",600,"","weibull-3R","ellipse","boundary",500,31,0,31
+"D",43,"PH_lnorm",600,"","weibull-3R","ellipse","boundary",500,30,0,30
+"D",45,"PH_weib",600,"","weibull-3R","ellipse","boundary",500,0,0,0
+"G",58,"E_early",300,"","HWW-3R","holm","decreasing",500,1,0,1
+"G",59,"E_late",300,"","HWW-3R","holm","increasing",500,4,0,4
+"A",7,"N0",300,"","HWW-3R","holm","boundary",500,1,0,1
+"A",8,"N1",300,"","HWW-3R","holm","intermediate minimum",500,469,469,0
+"B",25,"N1",300,"","HWW-3R","holm","intermediate minimum",200,191,191,0
+"B",26,"N1_tM3",300,"","HWW-3R","holm","intermediate minimum",200,151,151,0
+"B",27,"N1_tM9",300,"","HWW-3R","holm","intermediate minimum",200,190,190,0
+"A",9,"N2",300,"","HWW-3R","holm","intermediate maximum",500,185,185,0
+"A",10,"N3",300,"","HWW-3R","holm","intermediate minimum",500,496,496,0
+"B",28,"N3",300,"","HWW-3R","holm","intermediate minimum",200,199,199,0
+"F",47,"N3",300,"","HWW-3R","holm","intermediate minimum",500,493,493,0
+"F",49,"N3_llogis",300,"","HWW-3R","holm","intermediate minimum",500,463,463,0
+"F",48,"N3_lnorm",300,"","HWW-3R","holm","intermediate minimum",500,490,490,0
+"G",60,"N3_mild",300,"","HWW-3R","holm","intermediate minimum",500,65,65,0
+"B",29,"N3_tM3",300,"","HWW-3R","holm","intermediate minimum",200,183,183,0
+"B",30,"N3_tM9",300,"","HWW-3R","holm","intermediate minimum",200,198,198,0
+"F",50,"N3_weib",300,"","HWW-3R","holm","intermediate minimum",500,494,494,0
+"A",11,"N4",300,"","HWW-3R","holm","intermediate minimum",500,72,72,0
+"A",12,"N5",300,"","HWW-3R","holm","intermediate minimum",500,71,71,0
+"D",41,"PH_llogis",300,"","HWW-3R","holm","boundary",500,3,0,3
+"D",40,"PH_lnorm",300,"","HWW-3R","holm","boundary",500,3,0,3
+"D",42,"PH_weib",300,"","HWW-3R","holm","boundary",500,2,0,2
+"A",1,"S1",300,"","HWW-3R","holm","boundary",500,1,0,1
+"A",2,"S2",300,"","HWW-3R","holm","decreasing",500,19,16,3
+"A",3,"S3",300,"","HWW-3R","holm","decreasing",500,1,1,0
+"A",4,"S4",300,"","HWW-3R","holm","increasing",500,6,6,0
+"A",5,"S5",300,"","HWW-3R","holm","decreasing",500,24,22,2
+"A",6,"S6",300,"","HWW-3R","holm","decreasing",500,12,12,0
+"G",57,"T_miss",300,"","HWW-3R","holm","intermediate maximum",500,22,21,1
+"G",56,"T_pair",300,"","HWW-3R","holm","intermediate maximum",500,29,29,0
+"G",55,"T_tangent",300,"","HWW-3R","holm","intermediate maximum",500,19,19,0
+"G",64,"E_early",600,"","HWW-3R","holm","decreasing",500,5,1,4
+"G",65,"E_late",600,"","HWW-3R","holm","increasing",500,7,4,3
+"A",19,"N0",600,"","HWW-3R","holm","boundary",500,0,0,0
+"A",20,"N1",600,"","HWW-3R","holm","intermediate minimum",500,500,500,0
+"A",21,"N2",600,"","HWW-3R","holm","intermediate maximum",500,396,396,0
+"A",22,"N3",600,"","HWW-3R","holm","intermediate minimum",500,500,500,0
+"F",51,"N3",600,"","HWW-3R","holm","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","HWW-3R","holm","intermediate minimum",500,500,500,0
+"F",52,"N3_lnorm",600,"","HWW-3R","holm","intermediate minimum",500,500,500,0
+"G",66,"N3_mild",600,"","HWW-3R","holm","intermediate minimum",500,175,175,0
+"F",54,"N3_weib",600,"","HWW-3R","holm","intermediate minimum",500,500,500,0
+"A",23,"N4",600,"","HWW-3R","holm","intermediate minimum",500,199,199,0
+"A",24,"N5",600,"","HWW-3R","holm","intermediate minimum",500,199,199,0
+"D",44,"PH_llogis",600,"","HWW-3R","holm","boundary",500,2,0,2
+"D",43,"PH_lnorm",600,"","HWW-3R","holm","boundary",500,6,0,6
+"D",45,"PH_weib",600,"","HWW-3R","holm","boundary",500,1,0,1
+"A",13,"S1",600,"","HWW-3R","holm","boundary",500,1,0,1
+"A",14,"S2",600,"","HWW-3R","holm","decreasing",500,42,42,0
+"A",15,"S3",600,"","HWW-3R","holm","decreasing",500,24,21,3
+"A",16,"S4",600,"","HWW-3R","holm","increasing",500,17,17,0
+"A",17,"S5",600,"","HWW-3R","holm","decreasing",500,41,41,0
+"A",18,"S6",600,"","HWW-3R","holm","decreasing",500,38,38,0
+"G",63,"T_miss",600,"","HWW-3R","holm","intermediate maximum",500,81,81,0
+"G",62,"T_pair",600,"","HWW-3R","holm","intermediate maximum",500,78,78,0
+"G",61,"T_tangent",600,"","HWW-3R","holm","intermediate maximum",500,76,76,0
+"C",36,"N1",300,"2:1 allocation","HWW-3R","holm","intermediate minimum",500,467,467,0
+"C",39,"N3",300,"2:1 allocation","HWW-3R","holm","intermediate minimum",500,493,493,0
+"C",33,"S2",300,"2:1 allocation","HWW-3R","holm","decreasing",500,22,19,3
+"C",34,"N1_cure",300,"cure fraction 30%","HWW-3R","holm","intermediate minimum",500,332,332,0
+"C",37,"N3_cure",300,"cure fraction 30%","HWW-3R","holm","intermediate minimum",500,421,421,0
+"C",31,"S2_cure",300,"cure fraction 30%","HWW-3R","holm","decreasing",500,82,82,0
+"C",35,"N1",300,"heavy censoring","HWW-3R","holm","intermediate minimum",500,385,385,0
+"C",38,"N3",300,"heavy censoring","HWW-3R","holm","intermediate minimum",500,423,423,0
+"C",32,"S2",300,"heavy censoring","HWW-3R","holm","decreasing",500,22,10,12
+"G",58,"E_early",300,"","HWW-3R (s = 3)","holm","decreasing",500,1,1,0
+"G",59,"E_late",300,"","HWW-3R (s = 3)","holm","increasing",500,2,1,1
+"A",7,"N0",300,"","HWW-3R (s = 3)","holm","boundary",500,1,0,1
+"A",8,"N1",300,"","HWW-3R (s = 3)","holm","intermediate minimum",500,189,189,0
+"B",25,"N1",300,"","HWW-3R (s = 3)","holm","intermediate minimum",200,70,70,0
+"B",26,"N1_tM3",300,"","HWW-3R (s = 3)","holm","intermediate minimum",200,191,191,0
+"B",27,"N1_tM9",300,"","HWW-3R (s = 3)","holm","intermediate minimum",200,34,34,0
+"A",9,"N2",300,"","HWW-3R (s = 3)","holm","intermediate maximum",500,84,83,1
+"A",10,"N3",300,"","HWW-3R (s = 3)","holm","intermediate minimum",500,300,300,0
+"B",28,"N3",300,"","HWW-3R (s = 3)","holm","intermediate minimum",200,110,110,0
+"F",47,"N3",300,"","HWW-3R (s = 3)","holm","intermediate minimum",500,273,273,0
+"F",49,"N3_llogis",300,"","HWW-3R (s = 3)","holm","intermediate minimum",500,211,211,0
+"F",48,"N3_lnorm",300,"","HWW-3R (s = 3)","holm","intermediate minimum",500,281,281,0
+"G",60,"N3_mild",300,"","HWW-3R (s = 3)","holm","intermediate minimum",500,13,13,0
+"B",29,"N3_tM3",300,"","HWW-3R (s = 3)","holm","intermediate minimum",200,196,196,0
+"B",30,"N3_tM9",300,"","HWW-3R (s = 3)","holm","intermediate minimum",200,66,66,0
+"F",50,"N3_weib",300,"","HWW-3R (s = 3)","holm","intermediate minimum",500,300,300,0
+"A",11,"N4",300,"","HWW-3R (s = 3)","holm","intermediate minimum",500,13,13,0
+"A",12,"N5",300,"","HWW-3R (s = 3)","holm","intermediate minimum",500,33,33,0
+"D",41,"PH_llogis",300,"","HWW-3R (s = 3)","holm","boundary",500,3,0,3
+"D",40,"PH_lnorm",300,"","HWW-3R (s = 3)","holm","boundary",500,1,0,1
+"D",42,"PH_weib",300,"","HWW-3R (s = 3)","holm","boundary",500,0,0,0
+"A",1,"S1",300,"","HWW-3R (s = 3)","holm","boundary",500,0,0,0
+"A",2,"S2",300,"","HWW-3R (s = 3)","holm","decreasing",500,42,41,1
+"A",3,"S3",300,"","HWW-3R (s = 3)","holm","decreasing",500,5,5,0
+"A",4,"S4",300,"","HWW-3R (s = 3)","holm","increasing",500,8,7,1
+"A",5,"S5",300,"","HWW-3R (s = 3)","holm","decreasing",500,58,57,1
+"A",6,"S6",300,"","HWW-3R (s = 3)","holm","decreasing",500,19,15,4
+"G",57,"T_miss",300,"","HWW-3R (s = 3)","holm","intermediate maximum",500,7,7,0
+"G",56,"T_pair",300,"","HWW-3R (s = 3)","holm","intermediate maximum",500,14,14,0
+"G",55,"T_tangent",300,"","HWW-3R (s = 3)","holm","intermediate maximum",500,2,2,0
+"G",64,"E_early",600,"","HWW-3R (s = 3)","holm","decreasing",500,9,1,8
+"G",65,"E_late",600,"","HWW-3R (s = 3)","holm","increasing",500,6,6,0
+"A",19,"N0",600,"","HWW-3R (s = 3)","holm","boundary",500,2,0,2
+"A",20,"N1",600,"","HWW-3R (s = 3)","holm","intermediate minimum",500,386,386,0
+"A",21,"N2",600,"","HWW-3R (s = 3)","holm","intermediate maximum",500,251,251,0
+"A",22,"N3",600,"","HWW-3R (s = 3)","holm","intermediate minimum",500,475,475,0
+"F",51,"N3",600,"","HWW-3R (s = 3)","holm","intermediate minimum",500,481,481,0
+"F",53,"N3_llogis",600,"","HWW-3R (s = 3)","holm","intermediate minimum",500,412,412,0
+"F",52,"N3_lnorm",600,"","HWW-3R (s = 3)","holm","intermediate minimum",500,448,448,0
+"G",66,"N3_mild",600,"","HWW-3R (s = 3)","holm","intermediate minimum",500,38,38,0
+"F",54,"N3_weib",600,"","HWW-3R (s = 3)","holm","intermediate minimum",500,482,482,0
+"A",23,"N4",600,"","HWW-3R (s = 3)","holm","intermediate minimum",500,49,49,0
+"A",24,"N5",600,"","HWW-3R (s = 3)","holm","intermediate minimum",500,92,92,0
+"D",44,"PH_llogis",600,"","HWW-3R (s = 3)","holm","boundary",500,1,0,1
+"D",43,"PH_lnorm",600,"","HWW-3R (s = 3)","holm","boundary",500,2,0,2
+"D",45,"PH_weib",600,"","HWW-3R (s = 3)","holm","boundary",500,1,0,1
+"A",13,"S1",600,"","HWW-3R (s = 3)","holm","boundary",500,0,0,0
+"A",14,"S2",600,"","HWW-3R (s = 3)","holm","decreasing",500,76,73,3
+"A",15,"S3",600,"","HWW-3R (s = 3)","holm","decreasing",500,25,24,1
+"A",16,"S4",600,"","HWW-3R (s = 3)","holm","increasing",500,22,22,0
+"A",17,"S5",600,"","HWW-3R (s = 3)","holm","decreasing",500,104,104,0
+"A",18,"S6",600,"","HWW-3R (s = 3)","holm","decreasing",500,36,35,1
+"G",63,"T_miss",600,"","HWW-3R (s = 3)","holm","intermediate maximum",500,32,32,0
+"G",62,"T_pair",600,"","HWW-3R (s = 3)","holm","intermediate maximum",500,29,29,0
+"G",61,"T_tangent",600,"","HWW-3R (s = 3)","holm","intermediate maximum",500,30,30,0
+"C",36,"N1",300,"2:1 allocation","HWW-3R (s = 3)","holm","intermediate minimum",500,125,125,0
+"C",39,"N3",300,"2:1 allocation","HWW-3R (s = 3)","holm","intermediate minimum",500,239,239,0
+"C",33,"S2",300,"2:1 allocation","HWW-3R (s = 3)","holm","decreasing",500,38,35,3
+"C",34,"N1_cure",300,"cure fraction 30%","HWW-3R (s = 3)","holm","intermediate minimum",500,92,92,0
+"C",37,"N3_cure",300,"cure fraction 30%","HWW-3R (s = 3)","holm","intermediate minimum",500,158,158,0
+"C",31,"S2_cure",300,"cure fraction 30%","HWW-3R (s = 3)","holm","decreasing",500,169,169,0
+"C",35,"N1",300,"heavy censoring","HWW-3R (s = 3)","holm","intermediate minimum",500,79,79,0
+"C",38,"N3",300,"heavy censoring","HWW-3R (s = 3)","holm","intermediate minimum",500,138,138,0
+"C",32,"S2",300,"heavy censoring","HWW-3R (s = 3)","holm","decreasing",500,34,33,1
+"G",58,"E_early",300,"","HWW-3R (s = 9)","holm","decreasing",500,2,2,0
+"G",59,"E_late",300,"","HWW-3R (s = 9)","holm","increasing",500,3,2,1
+"A",7,"N0",300,"","HWW-3R (s = 9)","holm","boundary",500,0,0,0
+"A",8,"N1",300,"","HWW-3R (s = 9)","holm","intermediate minimum",500,416,416,0
+"B",25,"N1",300,"","HWW-3R (s = 9)","holm","intermediate minimum",200,178,178,0
+"B",26,"N1_tM3",300,"","HWW-3R (s = 9)","holm","intermediate minimum",200,27,27,0
+"B",27,"N1_tM9",300,"","HWW-3R (s = 9)","holm","intermediate minimum",200,188,188,0
+"A",9,"N2",300,"","HWW-3R (s = 9)","holm","intermediate maximum",500,130,130,0
+"A",10,"N3",300,"","HWW-3R (s = 9)","holm","intermediate minimum",500,471,471,0
+"B",28,"N3",300,"","HWW-3R (s = 9)","holm","intermediate minimum",200,186,186,0
+"F",47,"N3",300,"","HWW-3R (s = 9)","holm","intermediate minimum",500,476,476,0
+"F",49,"N3_llogis",300,"","HWW-3R (s = 9)","holm","intermediate minimum",500,398,398,0
+"F",48,"N3_lnorm",300,"","HWW-3R (s = 9)","holm","intermediate minimum",500,476,476,0
+"G",60,"N3_mild",300,"","HWW-3R (s = 9)","holm","intermediate minimum",500,31,31,0
+"B",29,"N3_tM3",300,"","HWW-3R (s = 9)","holm","intermediate minimum",200,54,54,0
+"B",30,"N3_tM9",300,"","HWW-3R (s = 9)","holm","intermediate minimum",200,198,198,0
+"F",50,"N3_weib",300,"","HWW-3R (s = 9)","holm","intermediate minimum",500,479,479,0
+"A",11,"N4",300,"","HWW-3R (s = 9)","holm","intermediate minimum",500,22,22,0
+"A",12,"N5",300,"","HWW-3R (s = 9)","holm","intermediate minimum",500,26,26,0
+"D",41,"PH_llogis",300,"","HWW-3R (s = 9)","holm","boundary",500,3,0,3
+"D",40,"PH_lnorm",300,"","HWW-3R (s = 9)","holm","boundary",500,1,0,1
+"D",42,"PH_weib",300,"","HWW-3R (s = 9)","holm","boundary",500,1,0,1
+"A",1,"S1",300,"","HWW-3R (s = 9)","holm","boundary",500,1,0,1
+"A",2,"S2",300,"","HWW-3R (s = 9)","holm","decreasing",500,40,40,0
+"A",3,"S3",300,"","HWW-3R (s = 9)","holm","decreasing",500,9,9,0
+"A",4,"S4",300,"","HWW-3R (s = 9)","holm","increasing",500,12,12,0
+"A",5,"S5",300,"","HWW-3R (s = 9)","holm","decreasing",500,55,55,0
+"A",6,"S6",300,"","HWW-3R (s = 9)","holm","decreasing",500,39,39,0
+"G",57,"T_miss",300,"","HWW-3R (s = 9)","holm","intermediate maximum",500,17,15,2
+"G",56,"T_pair",300,"","HWW-3R (s = 9)","holm","intermediate maximum",500,12,12,0
+"G",55,"T_tangent",300,"","HWW-3R (s = 9)","holm","intermediate maximum",500,9,8,1
+"G",64,"E_early",600,"","HWW-3R (s = 9)","holm","decreasing",500,3,2,1
+"G",65,"E_late",600,"","HWW-3R (s = 9)","holm","increasing",500,6,6,0
+"A",19,"N0",600,"","HWW-3R (s = 9)","holm","boundary",500,0,0,0
+"A",20,"N1",600,"","HWW-3R (s = 9)","holm","intermediate minimum",500,499,499,0
+"A",21,"N2",600,"","HWW-3R (s = 9)","holm","intermediate maximum",500,338,338,0
+"A",22,"N3",600,"","HWW-3R (s = 9)","holm","intermediate minimum",500,500,500,0
+"F",51,"N3",600,"","HWW-3R (s = 9)","holm","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","HWW-3R (s = 9)","holm","intermediate minimum",500,499,499,0
+"F",52,"N3_lnorm",600,"","HWW-3R (s = 9)","holm","intermediate minimum",500,500,500,0
+"G",66,"N3_mild",600,"","HWW-3R (s = 9)","holm","intermediate minimum",500,111,111,0
+"F",54,"N3_weib",600,"","HWW-3R (s = 9)","holm","intermediate minimum",500,499,499,0
+"A",23,"N4",600,"","HWW-3R (s = 9)","holm","intermediate minimum",500,72,72,0
+"A",24,"N5",600,"","HWW-3R (s = 9)","holm","intermediate minimum",500,85,85,0
+"D",44,"PH_llogis",600,"","HWW-3R (s = 9)","holm","boundary",500,3,0,3
+"D",43,"PH_lnorm",600,"","HWW-3R (s = 9)","holm","boundary",500,3,0,3
+"D",45,"PH_weib",600,"","HWW-3R (s = 9)","holm","boundary",500,0,0,0
+"A",13,"S1",600,"","HWW-3R (s = 9)","holm","boundary",500,1,0,1
+"A",14,"S2",600,"","HWW-3R (s = 9)","holm","decreasing",500,117,117,0
+"A",15,"S3",600,"","HWW-3R (s = 9)","holm","decreasing",500,44,44,0
+"A",16,"S4",600,"","HWW-3R (s = 9)","holm","increasing",500,40,40,0
+"A",17,"S5",600,"","HWW-3R (s = 9)","holm","decreasing",500,118,118,0
+"A",18,"S6",600,"","HWW-3R (s = 9)","holm","decreasing",500,113,113,0
+"G",63,"T_miss",600,"","HWW-3R (s = 9)","holm","intermediate maximum",500,36,36,0
+"G",62,"T_pair",600,"","HWW-3R (s = 9)","holm","intermediate maximum",500,46,46,0
+"G",61,"T_tangent",600,"","HWW-3R (s = 9)","holm","intermediate maximum",500,38,38,0
+"C",36,"N1",300,"2:1 allocation","HWW-3R (s = 9)","holm","intermediate minimum",500,412,412,0
+"C",39,"N3",300,"2:1 allocation","HWW-3R (s = 9)","holm","intermediate minimum",500,463,463,0
+"C",33,"S2",300,"2:1 allocation","HWW-3R (s = 9)","holm","decreasing",500,51,49,2
+"C",34,"N1_cure",300,"cure fraction 30%","HWW-3R (s = 9)","holm","intermediate minimum",500,200,200,0
+"C",37,"N3_cure",300,"cure fraction 30%","HWW-3R (s = 9)","holm","intermediate minimum",500,302,302,0
+"C",31,"S2_cure",300,"cure fraction 30%","HWW-3R (s = 9)","holm","decreasing",500,128,128,0
+"C",35,"N1",300,"heavy censoring","HWW-3R (s = 9)","holm","intermediate minimum",500,342,342,0
+"C",38,"N3",300,"heavy censoring","HWW-3R (s = 9)","holm","intermediate minimum",500,383,383,0
+"C",32,"S2",300,"heavy censoring","HWW-3R (s = 9)","holm","decreasing",500,28,18,10
+"G",58,"E_early",300,"","HWW-3R MA","holm","decreasing",500,0,0,0
+"G",59,"E_late",300,"","HWW-3R MA","holm","increasing",500,2,1,1
+"A",7,"N0",300,"","HWW-3R MA","holm","boundary",500,0,0,0
+"A",8,"N1",300,"","HWW-3R MA","holm","intermediate minimum",500,443,443,0
+"B",25,"N1",300,"","HWW-3R MA","holm","intermediate minimum",200,186,186,0
+"B",26,"N1_tM3",300,"","HWW-3R MA","holm","intermediate minimum",200,137,137,0
+"B",27,"N1_tM9",300,"","HWW-3R MA","holm","intermediate minimum",200,188,188,0
+"A",9,"N2",300,"","HWW-3R MA","holm","intermediate maximum",500,150,150,0
+"A",10,"N3",300,"","HWW-3R MA","holm","intermediate minimum",500,485,485,0
+"B",28,"N3",300,"","HWW-3R MA","holm","intermediate minimum",200,194,194,0
+"F",47,"N3",300,"","HWW-3R MA","holm","intermediate minimum",500,485,485,0
+"F",49,"N3_llogis",300,"","HWW-3R MA","holm","intermediate minimum",500,447,447,0
+"F",48,"N3_lnorm",300,"","HWW-3R MA","holm","intermediate minimum",500,486,486,0
+"G",60,"N3_mild",300,"","HWW-3R MA","holm","intermediate minimum",500,42,42,0
+"B",29,"N3_tM3",300,"","HWW-3R MA","holm","intermediate minimum",200,152,152,0
+"B",30,"N3_tM9",300,"","HWW-3R MA","holm","intermediate minimum",200,199,199,0
+"F",50,"N3_weib",300,"","HWW-3R MA","holm","intermediate minimum",500,486,486,0
+"A",11,"N4",300,"","HWW-3R MA","holm","intermediate minimum",500,37,37,0
+"A",12,"N5",300,"","HWW-3R MA","holm","intermediate minimum",500,48,48,0
+"D",41,"PH_llogis",300,"","HWW-3R MA","holm","boundary",500,3,0,3
+"D",40,"PH_lnorm",300,"","HWW-3R MA","holm","boundary",500,1,0,1
+"D",42,"PH_weib",300,"","HWW-3R MA","holm","boundary",500,0,0,0
+"A",1,"S1",300,"","HWW-3R MA","holm","boundary",500,0,0,0
+"A",2,"S2",300,"","HWW-3R MA","holm","decreasing",500,27,27,0
+"A",3,"S3",300,"","HWW-3R MA","holm","decreasing",500,5,5,0
+"A",4,"S4",300,"","HWW-3R MA","holm","increasing",500,7,7,0
+"A",5,"S5",300,"","HWW-3R MA","holm","decreasing",500,31,30,1
+"A",6,"S6",300,"","HWW-3R MA","holm","decreasing",500,12,12,0
+"G",57,"T_miss",300,"","HWW-3R MA","holm","intermediate maximum",500,20,19,1
+"G",56,"T_pair",300,"","HWW-3R MA","holm","intermediate maximum",500,16,16,0
+"G",55,"T_tangent",300,"","HWW-3R MA","holm","intermediate maximum",500,10,10,0
+"G",64,"E_early",600,"","HWW-3R MA","holm","decreasing",500,3,1,2
+"G",65,"E_late",600,"","HWW-3R MA","holm","increasing",500,6,3,3
+"A",19,"N0",600,"","HWW-3R MA","holm","boundary",500,0,0,0
+"A",20,"N1",600,"","HWW-3R MA","holm","intermediate minimum",500,500,500,0
+"A",21,"N2",600,"","HWW-3R MA","holm","intermediate maximum",500,370,370,0
+"A",22,"N3",600,"","HWW-3R MA","holm","intermediate minimum",500,500,500,0
+"F",51,"N3",600,"","HWW-3R MA","holm","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","HWW-3R MA","holm","intermediate minimum",500,500,500,0
+"F",52,"N3_lnorm",600,"","HWW-3R MA","holm","intermediate minimum",500,500,500,0
+"G",66,"N3_mild",600,"","HWW-3R MA","holm","intermediate minimum",500,129,129,0
+"F",54,"N3_weib",600,"","HWW-3R MA","holm","intermediate minimum",500,500,500,0
+"A",23,"N4",600,"","HWW-3R MA","holm","intermediate minimum",500,134,134,0
+"A",24,"N5",600,"","HWW-3R MA","holm","intermediate minimum",500,157,157,0
+"D",44,"PH_llogis",600,"","HWW-3R MA","holm","boundary",500,3,0,3
+"D",43,"PH_lnorm",600,"","HWW-3R MA","holm","boundary",500,1,0,1
+"D",45,"PH_weib",600,"","HWW-3R MA","holm","boundary",500,1,0,1
+"A",13,"S1",600,"","HWW-3R MA","holm","boundary",500,0,0,0
+"A",14,"S2",600,"","HWW-3R MA","holm","decreasing",500,61,61,0
+"A",15,"S3",600,"","HWW-3R MA","holm","decreasing",500,22,21,1
+"A",16,"S4",600,"","HWW-3R MA","holm","increasing",500,21,21,0
+"A",17,"S5",600,"","HWW-3R MA","holm","decreasing",500,70,70,0
+"A",18,"S6",600,"","HWW-3R MA","holm","decreasing",500,28,28,0
+"G",63,"T_miss",600,"","HWW-3R MA","holm","intermediate maximum",500,52,52,0
+"G",62,"T_pair",600,"","HWW-3R MA","holm","intermediate maximum",500,56,56,0
+"G",61,"T_tangent",600,"","HWW-3R MA","holm","intermediate maximum",500,47,47,0
+"C",36,"N1",300,"2:1 allocation","HWW-3R MA","holm","intermediate minimum",500,444,444,0
+"C",39,"N3",300,"2:1 allocation","HWW-3R MA","holm","intermediate minimum",500,484,484,0
+"C",33,"S2",300,"2:1 allocation","HWW-3R MA","holm","decreasing",500,24,21,3
+"C",34,"N1_cure",300,"cure fraction 30%","HWW-3R MA","holm","intermediate minimum",500,239,239,0
+"C",37,"N3_cure",300,"cure fraction 30%","HWW-3R MA","holm","intermediate minimum",500,354,354,0
+"C",31,"S2_cure",300,"cure fraction 30%","HWW-3R MA","holm","decreasing",500,109,109,0
+"C",35,"N1",300,"heavy censoring","HWW-3R MA","holm","intermediate minimum",500,328,328,0
+"C",38,"N3",300,"heavy censoring","HWW-3R MA","holm","intermediate minimum",500,366,366,0
+"C",32,"S2",300,"heavy censoring","HWW-3R MA","holm","decreasing",500,19,14,5
+"G",58,"E_early",300,"","HWW-3R selected","holm","decreasing",500,4,2,2
+"G",59,"E_late",300,"","HWW-3R selected","holm","increasing",500,5,3,2
+"A",7,"N0",300,"","HWW-3R selected","holm","boundary",500,2,0,2
+"A",8,"N1",300,"","HWW-3R selected","holm","intermediate minimum",500,460,460,0
+"B",25,"N1",300,"","HWW-3R selected","holm","intermediate minimum",200,190,190,0
+"B",26,"N1_tM3",300,"","HWW-3R selected","holm","intermediate minimum",200,175,175,0
+"B",27,"N1_tM9",300,"","HWW-3R selected","holm","intermediate minimum",200,188,188,0
+"A",9,"N2",300,"","HWW-3R selected","holm","intermediate maximum",500,187,187,0
+"A",10,"N3",300,"","HWW-3R selected","holm","intermediate minimum",500,495,495,0
+"B",28,"N3",300,"","HWW-3R selected","holm","intermediate minimum",200,198,198,0
+"F",47,"N3",300,"","HWW-3R selected","holm","intermediate minimum",500,493,493,0
+"F",49,"N3_llogis",300,"","HWW-3R selected","holm","intermediate minimum",500,463,463,0
+"F",48,"N3_lnorm",300,"","HWW-3R selected","holm","intermediate minimum",500,491,491,0
+"G",60,"N3_mild",300,"","HWW-3R selected","holm","intermediate minimum",500,59,59,0
+"B",29,"N3_tM3",300,"","HWW-3R selected","holm","intermediate minimum",200,182,182,0
+"B",30,"N3_tM9",300,"","HWW-3R selected","holm","intermediate minimum",200,199,199,0
+"F",50,"N3_weib",300,"","HWW-3R selected","holm","intermediate minimum",500,493,493,0
+"A",11,"N4",300,"","HWW-3R selected","holm","intermediate minimum",500,96,86,10
+"A",12,"N5",300,"","HWW-3R selected","holm","intermediate minimum",500,94,90,4
+"D",41,"PH_llogis",300,"","HWW-3R selected","holm","boundary",500,4,0,4
+"D",40,"PH_lnorm",300,"","HWW-3R selected","holm","boundary",500,5,0,5
+"D",42,"PH_weib",300,"","HWW-3R selected","holm","boundary",500,10,0,10
+"A",1,"S1",300,"","HWW-3R selected","holm","boundary",500,2,0,2
+"A",2,"S2",300,"","HWW-3R selected","holm","decreasing",500,98,94,4
+"A",3,"S3",300,"","HWW-3R selected","holm","decreasing",500,28,26,2
+"A",4,"S4",300,"","HWW-3R selected","holm","increasing",500,22,21,1
+"A",5,"S5",300,"","HWW-3R selected","holm","decreasing",500,119,118,1
+"A",6,"S6",300,"","HWW-3R selected","holm","decreasing",500,49,44,5
+"G",57,"T_miss",300,"","HWW-3R selected","holm","intermediate maximum",500,30,27,3
+"G",56,"T_pair",300,"","HWW-3R selected","holm","intermediate maximum",500,30,29,1
+"G",55,"T_tangent",300,"","HWW-3R selected","holm","intermediate maximum",500,21,19,2
+"G",64,"E_early",600,"","HWW-3R selected","holm","decreasing",500,16,4,12
+"G",65,"E_late",600,"","HWW-3R selected","holm","increasing",500,12,9,3
+"A",19,"N0",600,"","HWW-3R selected","holm","boundary",500,4,0,4
+"A",20,"N1",600,"","HWW-3R selected","holm","intermediate minimum",500,500,500,0
+"A",21,"N2",600,"","HWW-3R selected","holm","intermediate maximum",500,398,398,0
+"A",22,"N3",600,"","HWW-3R selected","holm","intermediate minimum",500,500,500,0
+"F",51,"N3",600,"","HWW-3R selected","holm","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","HWW-3R selected","holm","intermediate minimum",500,500,500,0
+"F",52,"N3_lnorm",600,"","HWW-3R selected","holm","intermediate minimum",500,500,500,0
+"G",66,"N3_mild",600,"","HWW-3R selected","holm","intermediate minimum",500,182,180,2
+"F",54,"N3_weib",600,"","HWW-3R selected","holm","intermediate minimum",500,500,500,0
+"A",23,"N4",600,"","HWW-3R selected","holm","intermediate minimum",500,208,202,6
+"A",24,"N5",600,"","HWW-3R selected","holm","intermediate minimum",500,241,241,0
+"D",44,"PH_llogis",600,"","HWW-3R selected","holm","boundary",500,4,0,4
+"D",43,"PH_lnorm",600,"","HWW-3R selected","holm","boundary",500,6,0,6
+"D",45,"PH_weib",600,"","HWW-3R selected","holm","boundary",500,6,0,6
+"A",13,"S1",600,"","HWW-3R selected","holm","boundary",500,7,0,7
+"A",14,"S2",600,"","HWW-3R selected","holm","decreasing",500,168,165,3
+"A",15,"S3",600,"","HWW-3R selected","holm","decreasing",500,71,69,2
+"A",16,"S4",600,"","HWW-3R selected","holm","increasing",500,46,46,0
+"A",17,"S5",600,"","HWW-3R selected","holm","decreasing",500,199,197,2
+"A",18,"S6",600,"","HWW-3R selected","holm","decreasing",500,91,91,0
+"G",63,"T_miss",600,"","HWW-3R selected","holm","intermediate maximum",500,83,83,0
+"G",62,"T_pair",600,"","HWW-3R selected","holm","intermediate maximum",500,76,76,0
+"G",61,"T_tangent",600,"","HWW-3R selected","holm","intermediate maximum",500,78,77,1
+"C",36,"N1",300,"2:1 allocation","HWW-3R selected","holm","intermediate minimum",500,462,462,0
+"C",39,"N3",300,"2:1 allocation","HWW-3R selected","holm","intermediate minimum",500,493,493,0
+"C",33,"S2",300,"2:1 allocation","HWW-3R selected","holm","decreasing",500,99,93,6
+"C",34,"N1_cure",300,"cure fraction 30%","HWW-3R selected","holm","intermediate minimum",500,308,308,0
+"C",37,"N3_cure",300,"cure fraction 30%","HWW-3R selected","holm","intermediate minimum",500,407,407,0
+"C",31,"S2_cure",300,"cure fraction 30%","HWW-3R selected","holm","decreasing",500,208,208,0
+"C",35,"N1",300,"heavy censoring","HWW-3R selected","holm","intermediate minimum",500,382,382,0
+"C",38,"N3",300,"heavy censoring","HWW-3R selected","holm","intermediate minimum",500,421,421,0
+"C",32,"S2",300,"heavy censoring","HWW-3R selected","holm","decreasing",500,101,89,12
+"A",7,"N0",300,"","QuadLog","holm","boundary",500,3,0,3
+"A",8,"N1",300,"","QuadLog","holm","intermediate minimum",500,21,0,21
+"A",9,"N2",300,"","QuadLog","holm","intermediate maximum",500,57,56,1
+"A",10,"N3",300,"","QuadLog","holm","intermediate minimum",500,20,0,20
+"A",11,"N4",300,"","QuadLog","holm","intermediate minimum",500,8,0,8
+"A",12,"N5",300,"","QuadLog","holm","intermediate minimum",500,15,0,15
+"A",1,"S1",300,"","QuadLog","holm","boundary",500,1,0,1
+"A",2,"S2",300,"","QuadLog","holm","decreasing",500,169,169,0
+"A",3,"S3",300,"","QuadLog","holm","decreasing",500,38,38,0
+"A",4,"S4",300,"","QuadLog","holm","increasing",500,30,30,0
+"A",5,"S5",300,"","QuadLog","holm","decreasing",500,235,235,0
+"A",6,"S6",300,"","QuadLog","holm","decreasing",500,76,76,0
+"A",19,"N0",600,"","QuadLog","holm","boundary",500,5,0,5
+"A",20,"N1",600,"","QuadLog","holm","intermediate minimum",500,14,0,14
+"A",21,"N2",600,"","QuadLog","holm","intermediate maximum",500,148,147,1
+"A",22,"N3",600,"","QuadLog","holm","intermediate minimum",500,28,0,28
+"A",23,"N4",600,"","QuadLog","holm","intermediate minimum",500,6,0,6
+"A",24,"N5",600,"","QuadLog","holm","intermediate minimum",500,8,0,8
+"A",13,"S1",600,"","QuadLog","holm","boundary",500,5,0,5
+"A",14,"S2",600,"","QuadLog","holm","decreasing",500,306,306,0
+"A",15,"S3",600,"","QuadLog","holm","decreasing",500,95,95,0
+"A",16,"S4",600,"","QuadLog","holm","increasing",500,67,67,0
+"A",17,"S5",600,"","QuadLog","holm","decreasing",500,415,415,0
+"A",18,"S6",600,"","QuadLog","holm","decreasing",500,176,176,0
+"C",36,"N1",300,"2:1 allocation","QuadLog","holm","intermediate minimum",500,11,0,11
+"C",39,"N3",300,"2:1 allocation","QuadLog","holm","intermediate minimum",500,46,0,46
+"C",33,"S2",300,"2:1 allocation","QuadLog","holm","decreasing",500,180,180,0
+"C",34,"N1_cure",300,"cure fraction 30%","QuadLog","holm","intermediate minimum",500,12,0,12
+"C",37,"N3_cure",300,"cure fraction 30%","QuadLog","holm","intermediate minimum",500,12,0,12
+"C",31,"S2_cure",300,"cure fraction 30%","QuadLog","holm","decreasing",500,295,295,0
+"C",35,"N1",300,"heavy censoring","QuadLog","holm","intermediate minimum",500,43,0,43
+"C",38,"N3",300,"heavy censoring","QuadLog","holm","intermediate minimum",500,172,0,172
+"C",32,"S2",300,"heavy censoring","QuadLog","holm","decreasing",500,165,165,0
+"F",47,"N3",300,"","base AIC-average","holm","intermediate minimum",500,493,493,0
+"F",49,"N3_llogis",300,"","base AIC-average","holm","intermediate minimum",500,457,457,0
+"F",48,"N3_lnorm",300,"","base AIC-average","holm","intermediate minimum",500,482,482,0
+"F",50,"N3_weib",300,"","base AIC-average","holm","intermediate minimum",500,497,497,0
+"F",51,"N3",600,"","base AIC-average","holm","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","base AIC-average","holm","intermediate minimum",500,500,500,0
+"F",52,"N3_lnorm",600,"","base AIC-average","holm","intermediate minimum",500,500,500,0
+"F",54,"N3_weib",600,"","base AIC-average","holm","intermediate minimum",500,500,500,0
+"F",47,"N3",300,"","base AIC-selected","holm","intermediate minimum",500,498,498,0
+"F",49,"N3_llogis",300,"","base AIC-selected","holm","intermediate minimum",500,469,469,0
+"F",48,"N3_lnorm",300,"","base AIC-selected","holm","intermediate minimum",500,483,483,0
+"F",50,"N3_weib",300,"","base AIC-selected","holm","intermediate minimum",500,496,496,0
+"F",51,"N3",600,"","base AIC-selected","holm","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","base AIC-selected","holm","intermediate minimum",500,500,500,0
+"F",52,"N3_lnorm",600,"","base AIC-selected","holm","intermediate minimum",500,500,500,0
+"F",54,"N3_weib",600,"","base AIC-selected","holm","intermediate minimum",500,500,500,0
+"F",47,"N3",300,"","base HWW","holm","intermediate minimum",500,493,493,0
+"F",49,"N3_llogis",300,"","base HWW","holm","intermediate minimum",500,463,463,0
+"F",48,"N3_lnorm",300,"","base HWW","holm","intermediate minimum",500,490,490,0
+"F",50,"N3_weib",300,"","base HWW","holm","intermediate minimum",500,494,494,0
+"F",51,"N3",600,"","base HWW","holm","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","base HWW","holm","intermediate minimum",500,500,500,0
+"F",52,"N3_lnorm",600,"","base HWW","holm","intermediate minimum",500,500,500,0
+"F",54,"N3_weib",600,"","base HWW","holm","intermediate minimum",500,500,500,0
+"F",47,"N3",300,"","base gamma","holm","intermediate minimum",500,488,488,0
+"F",49,"N3_llogis",300,"","base gamma","holm","intermediate minimum",500,438,438,0
+"F",48,"N3_lnorm",300,"","base gamma","holm","intermediate minimum",500,418,418,0
+"F",50,"N3_weib",300,"","base gamma","holm","intermediate minimum",500,500,500,0
+"F",51,"N3",600,"","base gamma","holm","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","base gamma","holm","intermediate minimum",500,498,498,0
+"F",52,"N3_lnorm",600,"","base gamma","holm","intermediate minimum",500,498,498,0
+"F",54,"N3_weib",600,"","base gamma","holm","intermediate minimum",500,500,500,0
+"F",47,"N3",300,"","base gengamma","holm","intermediate minimum",500,493,493,0
+"F",49,"N3_llogis",300,"","base gengamma","holm","intermediate minimum",500,448,448,0
+"F",48,"N3_lnorm",300,"","base gengamma","holm","intermediate minimum",500,482,482,0
+"F",50,"N3_weib",300,"","base gengamma","holm","intermediate minimum",500,492,492,0
+"F",51,"N3",600,"","base gengamma","holm","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","base gengamma","holm","intermediate minimum",500,499,499,0
+"F",52,"N3_lnorm",600,"","base gengamma","holm","intermediate minimum",499,499,499,0
+"F",54,"N3_weib",600,"","base gengamma","holm","intermediate minimum",500,500,500,0
+"F",47,"N3",300,"","base llogis","holm","intermediate minimum",500,500,500,0
+"F",49,"N3_llogis",300,"","base llogis","holm","intermediate minimum",500,483,483,0
+"F",48,"N3_lnorm",300,"","base llogis","holm","intermediate minimum",500,479,479,0
+"F",50,"N3_weib",300,"","base llogis","holm","intermediate minimum",500,500,500,0
+"F",51,"N3",600,"","base llogis","holm","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","base llogis","holm","intermediate minimum",500,500,500,0
+"F",52,"N3_lnorm",600,"","base llogis","holm","intermediate minimum",500,500,500,0
+"F",54,"N3_weib",600,"","base llogis","holm","intermediate minimum",500,500,500,0
+"F",47,"N3",300,"","base lnorm","holm","intermediate minimum",500,477,477,0
+"F",49,"N3_llogis",300,"","base lnorm","holm","intermediate minimum",500,434,434,0
+"F",48,"N3_lnorm",300,"","base lnorm","holm","intermediate minimum",500,482,482,0
+"F",50,"N3_weib",300,"","base lnorm","holm","intermediate minimum",500,482,482,0
+"F",51,"N3",600,"","base lnorm","holm","intermediate minimum",500,500,500,0
+"F",53,"N3_llogis",600,"","base lnorm","holm","intermediate minimum",500,499,499,0
+"F",52,"N3_lnorm",600,"","base lnorm","holm","intermediate minimum",500,500,500,0
+"F",54,"N3_weib",600,"","base lnorm","holm","intermediate minimum",500,500,500,0
+"F",47,"N3",300,"","base weibull","holm","intermediate minimum",500,451,451,0
+"F",49,"N3_llogis",300,"","base weibull","holm","intermediate minimum",500,341,341,0
+"F",48,"N3_lnorm",300,"","base weibull","holm","intermediate minimum",500,274,274,0
+"F",50,"N3_weib",300,"","base weibull","holm","intermediate minimum",500,500,500,0
+"F",51,"N3",600,"","base weibull","holm","intermediate minimum",500,499,499,0
+"F",53,"N3_llogis",600,"","base weibull","holm","intermediate minimum",500,485,485,0
+"F",52,"N3_lnorm",600,"","base weibull","holm","intermediate minimum",500,471,471,0
+"F",54,"N3_weib",600,"","base weibull","holm","intermediate minimum",500,500,500,0
+"D",41,"PH_llogis",300,"","gengamma-3R","holm","boundary",500,3,0,3
+"D",40,"PH_lnorm",300,"","gengamma-3R","holm","boundary",500,0,0,0
+"D",42,"PH_weib",300,"","gengamma-3R","holm","boundary",500,2,0,2
+"D",44,"PH_llogis",600,"","gengamma-3R","holm","boundary",500,5,0,5
+"D",43,"PH_lnorm",600,"","gengamma-3R","holm","boundary",500,2,0,2
+"D",45,"PH_weib",600,"","gengamma-3R","holm","boundary",500,1,0,1
+"D",41,"PH_llogis",300,"","llogis-3R","holm","boundary",500,2,0,2
+"D",40,"PH_lnorm",300,"","llogis-3R","holm","boundary",500,2,0,2
+"D",42,"PH_weib",300,"","llogis-3R","holm","boundary",500,25,0,25
+"D",44,"PH_llogis",600,"","llogis-3R","holm","boundary",500,3,0,3
+"D",43,"PH_lnorm",600,"","llogis-3R","holm","boundary",500,0,0,0
+"D",45,"PH_weib",600,"","llogis-3R","holm","boundary",500,47,0,47
+"D",41,"PH_llogis",300,"","lnorm-3R","holm","boundary",500,5,0,5
+"D",40,"PH_lnorm",300,"","lnorm-3R","holm","boundary",500,0,0,0
+"D",42,"PH_weib",300,"","lnorm-3R","holm","boundary",500,33,0,33
+"D",44,"PH_llogis",600,"","lnorm-3R","holm","boundary",500,2,0,2
+"D",43,"PH_lnorm",600,"","lnorm-3R","holm","boundary",500,1,0,1
+"D",45,"PH_weib",600,"","lnorm-3R","holm","boundary",500,58,0,58
+"D",41,"PH_llogis",300,"","weibull-3R","holm","boundary",500,14,0,14
+"D",40,"PH_lnorm",300,"","weibull-3R","holm","boundary",500,30,0,30
+"D",42,"PH_weib",300,"","weibull-3R","holm","boundary",500,1,0,1
+"D",44,"PH_llogis",600,"","weibull-3R","holm","boundary",500,113,0,113
+"D",43,"PH_lnorm",600,"","weibull-3R","holm","boundary",500,99,0,99
+"D",45,"PH_weib",600,"","weibull-3R","holm","boundary",500,0,0,0
