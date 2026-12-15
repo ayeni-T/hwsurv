@@ -1,5 +1,7 @@
 # hwsurv
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25217867.svg)](https://doi.org/10.5281/zenodo.25217867)
+
 Hazard-weighted Weibull (HWW) regression for non-proportional hazards in R.
 
 The HWW baseline hazard is
@@ -53,6 +55,12 @@ The `analysis/` folder holds the scripts that reproduce every table and figure o
 Scripts `01`–`06` produce the original analyses (hwsurv 0.2.0); scripts `07`–`11` and `run_rev_*.slurm` produce the revision simulations (Experiments 1–5 additions), the companion and sensitivity analyses of the applications, and the v9 figures (hwsurv 0.3.0).
 
 See `analysis/README.md`.
+
+## Citation
+
+If you use hwsurv, please cite the archived release:
+
+> Ayeni, T. M. (2026). hwsurv: Hazard-Weighted Weibull Regression for Non-Proportional Hazards (R package), version 0.3.0. Zenodo. https://doi.org/10.5281/zenodo.25217867
 
 ## Data
 

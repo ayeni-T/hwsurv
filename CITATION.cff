@@ -4,6 +4,7 @@ title: "hwsurv: Hazard-Weighted Weibull Regression for Non-Proportional Hazards"
 version: 0.3.0
 date-released: 2026-12-15
 license: GPL-3.0-or-later
+doi: "10.5281/zenodo.25217867"
 repository-code: "https://github.com/ayeni-T/hwsurv"
 authors:
   - family-names: Ayeni
