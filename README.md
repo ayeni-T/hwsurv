@@ -60,7 +60,7 @@ See `analysis/README.md`.
 
 If you use hwsurv, please cite the archived release:
 
-> Ayeni, T. M. (2026). hwsurv: Hazard-Weighted Weibull Regression for Non-Proportional Hazards (R package), version 0.3.0. Zenodo. https://doi.org/10.5281/zenodo.25217867
+> Ayeni, T. M., Zhao, Y. and Nadarajah, S. (2026). hwsurv: Hazard-Weighted Weibull Regression for Non-Proportional Hazards (R package), version 0.3.0. Zenodo. https://doi.org/10.5281/zenodo.25217867
 
 ## Data
 

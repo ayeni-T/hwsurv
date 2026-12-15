@@ -11,6 +11,14 @@ authors:
     given-names: Taiwo M.
     orcid: "https://orcid.org/0000-0002-6823-1417"
     affiliation: "Department of Mathematics and Statistics, Georgia State University"
+  - family-names: Zhao
+    given-names: Yichuan
+    orcid: "https://orcid.org/0000-0002-5069-1968"
+    affiliation: "Department of Mathematics and Statistics, Georgia State University"
+  - family-names: Nadarajah
+    given-names: Saralees
+    orcid: "https://orcid.org/0000-0002-0481-0372"
+    affiliation: "Department of Mathematics, University of Manchester"
 keywords:
   - survival analysis
   - non-proportional hazards

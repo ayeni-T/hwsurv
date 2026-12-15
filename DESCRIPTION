@@ -2,8 +2,13 @@ Package: hwsurv
 Type: Package
 Title: Hazard-Weighted Weibull Regression for Non-Proportional Hazards
 Version: 0.3.0
-Authors@R: person("Taiwo", "Ayeni", email = "ayenitaiwomichael24@gmail.com",
-    role = c("aut", "cre"), comment = c(ORCID = "0000-0002-6823-1417"))
+Authors@R: c(
+    person("Taiwo M.", "Ayeni", email = "ayenitaiwomichael24@gmail.com",
+           role = c("aut", "cre"), comment = c(ORCID = "0000-0002-6823-1417")),
+    person("Yichuan", "Zhao", role = "aut",
+           comment = c(ORCID = "0000-0002-5069-1968")),
+    person("Saralees", "Nadarajah", role = "aut",
+           comment = c(ORCID = "0000-0002-0481-0372")))
 Description: The hazard-weighted Weibull (HWW) model, with baseline hazard
     h0(t) = lambda (lambda t)^b (1 - exp(-lambda t))^(a - b), lambda > 0,
     a, b > -1, where a and b are the early- and late-time log-hazard slopes
