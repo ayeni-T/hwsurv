@@ -1,7 +1,7 @@
 Package: hwsurv
 Type: Package
 Title: Hazard-Weighted Weibull Regression for Non-Proportional Hazards
-Version: 0.3.0
+Version: 0.3.1
 Authors@R: c(
     person("Taiwo M.", "Ayeni", email = "ayenitaiwomichael24@gmail.com",
            role = c("aut", "cre"), comment = c(ORCID = "0000-0002-6823-1417")),
@@ -33,3 +33,4 @@ Depends: R (>= 4.0.0)
 Suggests: testthat (>= 3.0.0), flexsurv, YPmodel
 Config/testthat/edition: 3
 NeedsCompilation: no
+RoxygenNote: 7.3.1

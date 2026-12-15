@@ -7,3 +7,4 @@
 ^CITATION\.cff$
 ^\.zenodo\.json$
 ^NEWS\.md$
+^cran-comments\.md$

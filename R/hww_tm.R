@@ -6,6 +6,43 @@
 ##                   selection of t_M inside every resample
 ## =====================================================================
 
+#' Uncertainty in the transition time
+#'
+#' \code{hww_tm_profile} fits the three-regime model over a grid of transition
+#' times. \code{hww_tm_average} averages the anchor log hazard ratios over the
+#' grid with Akaike (likelihood) weights and a mixture covariance.
+#' \code{hww_tm_boot} is a stratified nonparametric bootstrap that re-selects
+#' the transition time by profile likelihood in each resample and returns
+#' percentile and simultaneous (max-|t|) intervals. These companion analyses are
+#' supported by simulation evidence rather than asymptotic theory.
+#'
+#' @param time,status,z Follow-up times, event and treatment indicators.
+#' @param x Optional covariate matrix.
+#' @param grid Grid of transition times.
+#' @param effect Effect form passed to \code{\link{hww_reg}}.
+#' @param starts Optional list of starting values, one per grid point.
+#' @param multistart Logical; passed to \code{\link{hww_reg}}.
+#' @param ... Further arguments passed to \code{\link{hww_reg}}.
+#' @param prof Output of \code{hww_tm_profile}.
+#' @param anchors Anchor times.
+#' @param level Confidence level.
+#' @param B Number of bootstrap resamples.
+#' @param seed Random seed (the user's random-number stream is restored).
+#' @return \code{hww_tm_profile}: list with \code{grid}, \code{fits},
+#'   \code{logLik} and the index \code{best}. \code{hww_tm_average}: list with
+#'   \code{table}, \code{vcov}, \code{weights} and \code{level}.
+#'   \code{hww_tm_boot}: list with the selected transition time \code{tM},
+#'   \code{estimate}, bootstrap \code{sd}, \code{percentile} and
+#'   \code{simultaneous} intervals (log scale), the selection counts and draws.
+#' @examples
+#' d <- read.csv(system.file("extdata", "checkmate057_os.csv", package = "hwsurv"))
+#' prof <- hww_tm_profile(d$time, d$status, d$z, grid = c(3, 6))
+#' hww_tm_average(prof, c(2, 6, 12))$table
+#' \donttest{
+#' bt <- hww_tm_boot(d$time, d$status, d$z, c(2, 6, 12), grid = c(3, 6), B = 20)
+#' exp(bt$percentile)
+#' }
+#' @export
 hww_tm_profile <- function(time, status, z, x = NULL, grid = c(2, 3, 4.5, 6, 9),
                            effect = "smooth", starts = NULL, multistart = TRUE, ...) {
   fits <- lapply(seq_along(grid), function(k) {
@@ -21,6 +58,8 @@ hww_tm_profile <- function(time, status, z, x = NULL, grid = c(2, 3, 4.5, 6, 9),
 
 ## AIC weights are likelihood weights here (same number of parameters at every t_M).
 ## Covariance: mixture covariance  sum_k w_k [V_k + (th_k - th_bar)(th_k - th_bar)'].
+#' @rdname hww_tm_profile
+#' @export
 hww_tm_average <- function(prof, anchors, level = 0.95) {
   ok <- vapply(prof$fits, function(f) !is.null(f), TRUE) & is.finite(prof$logLik)
   if (!any(ok)) stop("no usable fit on the t_M grid")
@@ -40,6 +79,8 @@ hww_tm_average <- function(prof, anchors, level = 0.95) {
 ## Bootstrap with re-selection of t_M. Resampling is stratified by arm.
 ## Returns the selected t_M, the anchor estimates at the selected t_M, percentile
 ## intervals, and simultaneous intervals from the bootstrap max-|t| statistic.
+#' @rdname hww_tm_profile
+#' @export
 hww_tm_boot <- function(time, status, z, anchors, grid = c(2, 3, 4.5, 6, 9), B = 200,
                         level = 0.95, seed = 1, x = NULL) {
   prof <- hww_tm_profile(time, status, z, x = x, grid = grid)
@@ -75,6 +116,28 @@ hww_tm_boot <- function(time, status, z, anchors, grid = c(2, 3, 4.5, 6, 9), B =
 ## AIC-weighted averaging of the anchor log hazard ratios over baselines, each fitted
 ## with the same effect form and transition time. `fit` is the HWW fit; the other
 ## baselines are refitted with tv_reg(). Mixture covariance as in hww_tm_average().
+#' Averaging over baselines
+#'
+#' Refits the treatment effect of an HWW fit on other parametric baselines with
+#' \code{\link{tv_reg}} and averages the anchor log hazard ratios with Akaike
+#' weights and a mixture covariance. Averaging over candidate baselines that are
+#' all misspecified does not remove approximation bias.
+#'
+#' @param fit A fit from \code{\link{hww_reg}}.
+#' @param anchors Anchor times.
+#' @param baselines Baselines to include in addition to HWW.
+#' @param level Confidence level.
+#' @return List with \code{table}, \code{vcov}, \code{weights}, \code{AIC},
+#'   the individual \code{fits} and \code{level}.
+#' @examples
+#' \donttest{
+#' d <- read.csv(system.file("extdata", "checkmate057_os.csv", package = "hwsurv"))
+#' fit <- hww_reg(d$time, d$status, d$z, effect = "smooth", tM = 6)
+#' ba <- hww_baseline_average(fit, c(2, 6, 12), baselines = c("weibull", "lnorm"))
+#' ba$weights
+#' ba$table
+#' }
+#' @export
 hww_baseline_average <- function(fit, anchors,
                                  baselines = c("weibull", "gamma", "lnorm", "llogis", "gengamma", "gompertz"),
                                  level = 0.95) {

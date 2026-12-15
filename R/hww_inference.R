@@ -4,6 +4,8 @@
 ## =====================================================================
 
 ## ---- Lambert W, lower branch W_{-1}(x), x in [-1/e, 0) ---------------
+#' @rdname hww_q
+#' @export
 lambertWm1 <- function(x) {
   vapply(x, function(xx) {
     if (!is.finite(xx) || xx < -exp(-1) - 1e-15 || xx >= 0) return(NA_real_)
@@ -22,6 +24,8 @@ lambertWm1 <- function(x) {
 }
 
 ## solve q(z) = r for z > 0, r in (0, 1): z = -W_{-1}(-r e^{-r}) - r
+#' @rdname hww_q
+#' @export
 hww_qinv <- function(r) {
   out <- rep(NA_real_, length(r)); ok <- is.finite(r) & r > 0 & r < 1
   out[ok] <- -lambertWm1(-r[ok] * exp(-r[ok])) - r[ok]
@@ -29,6 +33,20 @@ hww_qinv <- function(r) {
 }
 
 ## ---- baseline turning point with delta-method SE ----------------------
+#' Turning point of the fitted baseline hazard
+#'
+#' Delta-method interval for the turning point of a bathtub or unimodal HWW
+#' baseline hazard, computed for the log turning point and back-transformed.
+#'
+#' @param fit A fit from \code{\link{hww_reg}}.
+#' @param level Confidence level.
+#' @return Data frame with the shape, turning time \code{t}, standard error on
+#'   the log scale and limits.
+#' @examples
+#' d <- read.csv(system.file("extdata", "checkmate057_os.csv", package = "hwsurv"))
+#' fit <- hww_reg(d$time, d$status, d$z, effect = "smooth", tM = 6)
+#' hww_turning_ci(fit)
+#' @export
 hww_turning_ci <- function(fit, level = 0.95) {
   f <- function(par) {
     th <- .unpack(par, fit$p, fit$spec)
@@ -47,6 +65,8 @@ hww_turning_ci <- function(fit, level = 0.95) {
 
 ## ---- shape of the smooth (three-regime) log hazard ratio ---------------
 ## eta = beta0 + D q + 4K q(1 - q); interior extremum iff K != 0 and |D| < 4|K|
+#' @rdname hww_crossing
+#' @export
 hww_effect_shape <- function(psi, kappa, tol = 1e-10) {
   b0 <- psi[1]; D <- psi[2]; K <- if (length(psi) > 2) psi[3] else 0
   if (abs(D) < tol && abs(K) < tol) return(list(shape = "constant", t_ext = NA, eta_ext = NA))
@@ -60,6 +80,8 @@ hww_effect_shape <- function(psi, kappa, tol = 1e-10) {
 }
 
 ## ---- analytic crossing roots (two- and three-regime models) ------------
+#' @rdname hww_crossing
+#' @export
 hww_cross_analytic <- function(psi, kappa, window = c(0, Inf), tol = 1e-10) {
   b0 <- psi[1]; D <- psi[2]; K <- if (length(psi) > 2) psi[3] else 0
   qr <- if (abs(K) < tol) {
@@ -78,6 +100,8 @@ hww_cross_analytic <- function(psi, kappa, window = c(0, Inf), tol = 1e-10) {
 }
 
 ## ---- finite-time anchors: theta = A psi and the inverse map -------------
+#' @rdname hww_theta
+#' @export
 hww_anchor <- function(fit, anchors, level = 0.95) {
   th <- hww_theta(fit, anchors, level)
   A <- th$A
@@ -123,6 +147,8 @@ hww_anchor <- function(fit, anchors, level = 0.95) {
   stats::quantile(apply(M, 1, max), level, names = FALSE)
 }
 
+#' @rdname hww_theta
+#' @export
 hww_simultaneous <- function(theta, level = 0.95, nsim = 2e5) {
   est <- theta$table$log_hr; V <- theta$vcov; se <- sqrt(diag(V))
   R <- stats::cov2cor(V)
@@ -145,6 +171,36 @@ hww_simultaneous <- function(theta, level = 0.95, nsim = 2e5) {
 ## rule "box": simultaneous max-|Z| intervals for the two contrasts.
 ## rule "holm": step-down (Holm) directional claims; the larger |Z| is compared with
 ## z_{1-alpha/4}, the other with z_{1-alpha/2}; a pattern needs both claims.
+#' Classification of the ordering of anchor hazard ratios
+#'
+#' Classifies the ordering of three anchor hazard ratios as decreasing,
+#' increasing, intermediate minimum or intermediate maximum from the contrasts
+#' \eqn{C_{EM} = \theta_M - \theta_E} and \eqn{C_{ML} = \theta_L - \theta_M}, or
+#' reports it as inconclusive. The \code{"ellipse"} rule declares an ordering
+#' when the \eqn{\chi^2_2} confidence ellipse lies in one open quadrant; the
+#' \code{"box"} rule uses max-|Z| simultaneous intervals for the two contrasts;
+#' and the \code{"holm"} rule applies Holm's procedure. The ellipse and box rules
+#' asymptotically control the unconditional probability of an incorrect
+#' definitive classification; for the Holm rule the control is pointwise.
+#' \code{hww_true_pattern} gives the ordering of known log hazard ratios.
+#'
+#' @param theta For \code{hww_classify}, output of \code{\link{hww_theta}} with
+#'   three anchors; for \code{hww_true_pattern}, a numeric vector of three log
+#'   hazard ratios.
+#' @param level Confidence level.
+#' @param rule Classification rule.
+#' @param tol Tolerance for equality.
+#' @return \code{hww_classify}: list with \code{pattern}, the contrast table,
+#'   their covariance, critical values, \code{rule} and \code{level}.
+#'   \code{hww_true_pattern}: a character string.
+#' @examples
+#' d <- read.csv(system.file("extdata", "checkmate057_os.csv", package = "hwsurv"))
+#' fit <- hww_reg(d$time, d$status, d$z, effect = "smooth", tM = 6)
+#' th <- hww_theta(fit, c(2, 6, 12))
+#' hww_classify(th, rule = "ellipse")$pattern
+#' hww_classify(th, rule = "holm")$pattern
+#' hww_true_pattern(log(c(1.4, 0.5, 1.3)))
+#' @export
 hww_classify <- function(theta, level = 0.95, rule = c("ellipse", "box", "holm")) {
   rule <- match.arg(rule)
   stopifnot(length(theta$table$log_hr) == 3)
@@ -169,6 +225,8 @@ hww_classify <- function(theta, level = 0.95, rule = c("ellipse", "box", "holm")
 }
 
 ## the true pattern of three anchor values (for simulation)
+#' @rdname hww_classify
+#' @export
 hww_true_pattern <- function(theta, tol = 1e-8) {
   C <- diff(theta)
   if (any(abs(C) < tol)) return("boundary")
@@ -182,6 +240,37 @@ hww_true_pattern <- function(theta, tol = 1e-8) {
 ## critical value sqrt(chi^2_k) covers eta(.) simultaneously over all t.
 ## type "supz": critical value of sup_t |Z(t)| over the supplied grid of times,
 ## simulated from N(0, V) of psi (narrower than Scheffe on a bounded window).
+#' Simultaneous bands and zero-location sets for the log hazard ratio
+#'
+#' \code{hww_band} gives pointwise intervals, the Scheffe band, which covers the
+#' log hazard ratio over all times, or the narrower sup-|Z| band, whose critical
+#' value is simulated on the supplied times. \code{hww_crossing_set} evaluates a
+#' band on a log-spaced grid in \code{window} and returns the zero-location set
+#' (times at which the band contains 0) and whether a sign change is supported,
+#' that is whether the band lies wholly above 0 at one time and wholly below 0 at
+#' a later time, or the reverse.
+#'
+#' @param fit A fit from \code{\link{hww_reg}} or \code{\link{tv_reg}} with a
+#'   time-varying effect.
+#' @param times Times at which the band is evaluated.
+#' @param window Crossing window \code{c(t_min, tau)}.
+#' @param level Confidence level.
+#' @param type Band type.
+#' @param nsim Monte Carlo draws for the sup-|Z| critical value.
+#' @param ngrid Number of grid points in the window.
+#' @return \code{hww_band}: data frame with time, log hazard ratio, standard
+#'   error, limits and critical value. \code{hww_crossing_set}: list with the
+#'   set's \code{intervals}, \code{covers_window}, \code{any_set},
+#'   \code{crossing_supported}, \code{direction}, the evaluated \code{band},
+#'   \code{window} and \code{level}.
+#' @examples
+#' d <- read.csv(system.file("extdata", "checkmate057_os.csv", package = "hwsurv"))
+#' fit <- hww_reg(d$time, d$status, d$z, effect = "smooth", tM = 6)
+#' hww_band(fit, c(2, 6, 12))
+#' cs <- hww_crossing_set(fit, window = c(1, 18))
+#' cs$intervals
+#' cs$crossing_supported
+#' @export
 hww_band <- function(fit, times, level = 0.95, type = c("scheffe", "pointwise", "supz"),
                      nsim = 1e4) {
   type <- match.arg(type)
@@ -210,6 +299,8 @@ hww_band <- function(fit, times, level = 0.95, type = c("scheffe", "pointwise", 
 ## every true zero of eta in the window with probability >= level. A sign-changing
 ## crossing is supported when the band is wholly above 0 at one time and wholly
 ## below 0 at a later time.
+#' @rdname hww_band
+#' @export
 hww_crossing_set <- function(fit, window = c(1, fit$tmax), level = 0.95,
                              ngrid = 2000, type = c("scheffe", "supz")) {
   type <- match.arg(type)
@@ -227,6 +318,33 @@ hww_crossing_set <- function(fit, window = c(1, fit$tmax), level = 0.95,
 }
 
 ## ---- survival differences and interval RMST ----------------------------
+#' Survival and restricted mean survival time summaries
+#'
+#' \code{hww_surv} returns the fitted survival functions of the two arms;
+#' \code{hww_survdiff} the survival differences (treated minus control) with
+#' delta-method intervals; \code{hww_rmst} the restricted mean survival times
+#' and their difference up to \code{tau}; and \code{hww_rmst_intervals} the
+#' decomposition of the RMST difference over the intervals defined by
+#' \code{breaks}, with the total. With covariates the summaries are computed at
+#' \code{x0}.
+#'
+#' @param fit A fit from \code{\link{hww_reg}}.
+#' @param t,times Times.
+#' @param x0 Covariate values at which to evaluate (default: zero).
+#' @param par Parameter vector (default: the estimates).
+#' @param tau RMST horizon.
+#' @param breaks Interval end points; the last is the horizon.
+#' @param level Confidence level.
+#' @param ngrid Number of integration points.
+#' @return \code{hww_surv}: matrix with columns \code{S0} and \code{S1}.
+#'   The others: data frames with estimates, standard errors and limits.
+#' @examples
+#' d <- read.csv(system.file("extdata", "checkmate057_os.csv", package = "hwsurv"))
+#' fit <- hww_reg(d$time, d$status, d$z, effect = "smooth", tM = 6)
+#' hww_survdiff(fit, c(2, 6, 12))
+#' hww_rmst(fit, tau = 18)
+#' hww_rmst_intervals(fit, breaks = c(3, 9, 18))
+#' @export
 hww_survdiff <- function(fit, times, x0 = NULL, level = 0.95) {
   f <- function(par) { S <- hww_surv(fit, times, x0, par); c(S[, 1], S[, 2], S[, 2] - S[, 1]) }
   d <- .delta(f, fit$par, fit$vcov); k <- length(times)
@@ -238,6 +356,8 @@ hww_survdiff <- function(fit, times, x0 = NULL, level = 0.95) {
 }
 
 ## Delta R_j = integral over (tau_{j-1}, tau_j] of S1 - S0; they sum to the RMST difference
+#' @rdname hww_survdiff
+#' @export
 hww_rmst_intervals <- function(fit, breaks, x0 = NULL, level = 0.95, ngrid = 4001) {
   breaks <- sort(unique(c(0, breaks)))
   tau <- max(breaks)
@@ -259,6 +379,20 @@ hww_rmst_intervals <- function(fit, breaks, x0 = NULL, level = 0.95, ngrid = 400
 ## ---- follow-up support at each anchor ----------------------------------
 ## numbers at risk by arm at t_k and events by arm in the log-symmetric window
 ## (t_k / w, t_k * w], default w = sqrt(2)
+#' Follow-up support at anchor times
+#'
+#' Numbers at risk by arm at each anchor time \eqn{t}, and events by arm in
+#' \eqn{(t/w, tw]}, to accompany anchor hazard ratios.
+#'
+#' @param time,status,z Follow-up times, event indicator and treatment indicator.
+#' @param anchors Anchor times.
+#' @param w Width factor of the event window.
+#' @return Data frame with at-risk counts, event counts by arm and the number of
+#'   events after each anchor.
+#' @examples
+#' d <- read.csv(system.file("extdata", "checkmate057_os.csv", package = "hwsurv"))
+#' hww_support(d$time, d$status, d$z, c(2, 6, 12))
+#' @export
 hww_support <- function(time, status, z, anchors, w = sqrt(2)) {
   do.call(rbind, lapply(anchors, function(tk) {
     win <- time > tk / w & time <= tk * w & status == 1
@@ -270,6 +404,20 @@ hww_support <- function(time, status, z, anchors, w = sqrt(2)) {
 }
 
 ## ---- Wald test that the intermediate component K is zero ---------------
+#' Wald test of curvature in the three-regime effect
+#'
+#' Tests \eqn{K = 0}, that is whether the three-regime effect departs at the
+#' transition time from a path that is linear in \eqn{q}. Constancy of the
+#' anchor hazard ratios is tested by \code{\link{hww_contrast}}.
+#'
+#' @param fit A fit from \code{\link{hww_reg}} with \code{effect = "smooth"}.
+#' @return Data frame with the estimate of \eqn{K}, its standard error, the Wald
+#'   statistic and p-value.
+#' @examples
+#' d <- read.csv(system.file("extdata", "checkmate057_os.csv", package = "hwsurv"))
+#' fit <- hww_reg(d$time, d$status, d$z, effect = "smooth", tM = 6)
+#' hww_test_K(fit)
+#' @export
 hww_test_K <- function(fit) {
   stopifnot(fit$spec$effect == "smooth")
   idx <- .psi_idx(fit)[3]

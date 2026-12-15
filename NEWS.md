@@ -1,3 +1,8 @@
+# hwsurv 0.3.1
+
+* Help pages with runnable examples for all exported functions, and a package overview (`?hwsurv`).
+* No changes to computations; results are identical to 0.3.0.
+
 # hwsurv 0.3.0
 
 * New effect forms: quadratic in log time (`effect = "quadlog"`) and a steepness generalization of the transition (`effect = "smoothrho"`).

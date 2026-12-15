@@ -15,20 +15,42 @@
   invisible(TRUE)
 }
 
-#' q(z) = z / (exp(z) - 1), with q(0) = 1. Strictly decreasing from 1 to 0.
+## q(z) = z / (exp(z) - 1), with q(0) = 1. Strictly decreasing from 1 to 0.
+#' Transition function and Lambert W helper
+#'
+#' \code{hww_q} evaluates the transition function \eqn{q(u) = u/(e^u - 1)},
+#' which decreases from 1 to 0 and governs both the HWW log-hazard slope and the
+#' three-regime treatment effect. \code{hww_qinv} solves \eqn{q(z) = r}, and
+#' \code{lambertWm1} evaluates the lower branch \eqn{W_{-1}} of the Lambert W
+#' function, through which the inverse has the closed form
+#' \eqn{z = -W_{-1}(-r e^{-r}) - r}.
+#'
+#' @param z Nonnegative numeric vector.
+#' @param r Value in (0, 1).
+#' @param x Value in \eqn{[-e^{-1}, 0)}.
+#' @return A numeric vector.
+#' @examples
+#' hww_q(c(0.5, 1.2564, 3))
+#' hww_qinv(0.5)          # about 1.2564
+#' lambertWm1(-0.2)
+#' @export
 hww_q <- function(z) {
   out <- z / expm1(z)
   out[z == 0] <- 1
   out
 }
 
-#' Local log-hazard slope d log h0 / d log t.
+## Local log-hazard slope d log h0 / d log t.
+#' @rdname hww_shape
+#' @export
 hww_slope <- function(t, lambda, a, b) {
   .check_par(lambda, a, b)
   b + (a - b) * hww_q(lambda * t)
 }
 
-#' Hazard function.
+## Hazard function.
+#' @rdname dhww
+#' @export
 hhww <- function(t, lambda, a, b, log = FALSE) {
   .check_par(lambda, a, b)
   z <- lambda * t
@@ -58,7 +80,9 @@ hhww <- function(t, lambda, a, b, log = FALSE) {
   val
 }
 
-#' Cumulative hazard H0(t) = integral_0^{lambda t} u^b (1 - e^{-u})^(a - b) du.
+## Cumulative hazard H0(t) = integral_0^{lambda t} u^b (1 - e^{-u})^(a - b) du.
+#' @rdname dhww
+#' @export
 Hhww <- function(t, lambda, a, b) {
   .check_par(lambda, a, b)
   z <- lambda * t
@@ -76,13 +100,17 @@ Hhww <- function(t, lambda, a, b) {
   out
 }
 
-#' Survival function.
+## Survival function.
+#' @rdname dhww
+#' @export
 shww <- function(t, lambda, a, b, log = FALSE) {
   lS <- -Hhww(t, lambda, a, b)
   if (log) lS else exp(lS)
 }
 
-#' Distribution function.
+## Distribution function.
+#' @rdname dhww
+#' @export
 phww <- function(q, lambda, a, b, lower.tail = TRUE, log.p = FALSE) {
   H <- Hhww(q, lambda, a, b)
   if (lower.tail) {
@@ -92,7 +120,37 @@ phww <- function(q, lambda, a, b, lower.tail = TRUE, log.p = FALSE) {
   }
 }
 
-#' Density function.
+## Density function.
+#' The hazard-weighted Weibull (HWW) distribution
+#'
+#' Density, distribution function, quantile function, random generation,
+#' hazard, cumulative hazard and survival function of the HWW distribution with
+#' hazard \eqn{h_0(t) = \lambda(\lambda t)^b (1 - e^{-\lambda t})^{a-b}}.
+#'
+#' The parameters \code{a} and \code{b} are the limiting early- and late-time
+#' slopes of the log hazard against log time; \code{a = b} gives the Weibull
+#' distribution. The cumulative hazard is computed by quadrature and inverted by
+#' root finding.
+#'
+#' @param x,q,t Vector of times (positive).
+#' @param p Vector of probabilities.
+#' @param n Number of observations.
+#' @param lambda Rate parameter (> 0).
+#' @param a Limiting early-time log-hazard slope (> -1).
+#' @param b Limiting late-time log-hazard slope (> -1).
+#' @param log,log.p Logical; return values on the log scale.
+#' @param lower.tail Logical; if \code{TRUE}, probabilities are \eqn{P(T \le q)}.
+#' @return \code{dhww} gives the density, \code{phww} the distribution function,
+#'   \code{qhww} the quantile function, \code{rhww} random variates,
+#'   \code{hhww} the hazard, \code{Hhww} the cumulative hazard and \code{shww}
+#'   the survival function.
+#' @examples
+#' t <- c(1, 6, 12)
+#' hhww(t, lambda = 0.2, a = 0.9, b = -0.6)
+#' shww(t, lambda = 0.2, a = 0.9, b = -0.6)
+#' qhww(0.5, lambda = 0.2, a = 0.9, b = -0.6)
+#' set.seed(1); rhww(3, lambda = 0.2, a = 0.9, b = -0.6)
+#' @export
 dhww <- function(x, lambda, a, b, log = FALSE) {
   ld <- hhww(x, lambda, a, b, log = TRUE) - Hhww(x, lambda, a, b)
   ld[x <= 0] <- -Inf
@@ -112,7 +170,9 @@ dhww <- function(x, lambda, a, b, log = FALSE) {
   exp(stats::uniroot(fn, c(lo, hi), tol = 1e-13)$root)
 }
 
-#' Quantile function (numerical inversion of H0).
+## Quantile function (numerical inversion of H0).
+#' @rdname dhww
+#' @export
 qhww <- function(p, lambda, a, b, lower.tail = TRUE, log.p = FALSE) {
   .check_par(lambda, a, b)
   if (log.p) p <- exp(p)
@@ -122,13 +182,39 @@ qhww <- function(p, lambda, a, b, lower.tail = TRUE, log.p = FALSE) {
   vapply(Hstar, .invH, numeric(1), lambda = lambda, a = a, b = b)
 }
 
-#' Random generation: T = H0^{-1}(E), E ~ Exp(1).
+## Random generation: T = H0^{-1}(E), E ~ Exp(1).
+#' @rdname dhww
+#' @export
 rhww <- function(n, lambda, a, b) {
   .check_par(lambda, a, b)
   vapply(stats::rexp(n), .invH, numeric(1), lambda = lambda, a = a, b = b)
 }
 
-#' Hazard shape from the slope parameters (shape theorem).
+## Hazard shape from the slope parameters (shape theorem).
+#' Shape of the HWW hazard
+#'
+#' \code{hww_shape} classifies the hazard as constant, increasing, decreasing,
+#' bathtub-shaped or unimodal from the signs of \code{a} and \code{b};
+#' \code{hww_slope} gives the local slope of the log hazard against log time;
+#' \code{hww_turning} gives the closed-form turning point of a bathtub or
+#' unimodal hazard; \code{hww_tailconst} gives the constant \eqn{C(a,b)} in the
+#' tail expansion of the cumulative hazard; and \code{hww_weibull_equiv} gives
+#' the Weibull shape and scale (R's parameterization) when \code{a = b}.
+#'
+#' @inheritParams dhww
+#' @param t Vector of times.
+#' @return \code{hww_shape}: a character string. \code{hww_slope}: numeric
+#'   vector. \code{hww_turning}: list with \code{shape}, turning time \code{t}
+#'   and \code{type} (minimum or maximum; \code{NA} for monotone hazards).
+#'   \code{hww_tailconst}: a number. \code{hww_weibull_equiv}: list with
+#'   \code{shape} and \code{scale}.
+#' @examples
+#' hww_shape(0.9, -0.6)
+#' hww_turning(lambda = 0.2, a = 0.9, b = -0.6)
+#' hww_slope(c(1, 10), lambda = 0.2, a = 0.9, b = -0.6)
+#' hww_tailconst(0.9, -0.6)
+#' hww_weibull_equiv(lambda = 0.2, b = 0.5)
+#' @export
 hww_shape <- function(a, b) {
   if (a == 0 && b == 0) return("constant")
   if (a >= 0 && b >= 0) return("increasing")
@@ -137,8 +223,10 @@ hww_shape <- function(a, b) {
   "unimodal"
 }
 
-#' Interior turning point of the hazard (bathtub minimum or unimodal maximum).
-#' Solves b + (a - b) q(lambda t) = 0, i.e. q(lambda t) = b / (b - a).
+## Interior turning point of the hazard (bathtub minimum or unimodal maximum).
+## Solves b + (a - b) q(lambda t) = 0, i.e. q(lambda t) = b / (b - a).
+#' @rdname hww_shape
+#' @export
 hww_turning <- function(lambda, a, b) {
   .check_par(lambda, a, b)
   shape <- hww_shape(a, b)
@@ -152,8 +240,10 @@ hww_turning <- function(lambda, a, b) {
        type = if (shape == "bathtub") "minimum" else "maximum")
 }
 
-#' Tail constant C(a, b) = integral_0^Inf u^b [(1 - e^{-u})^(a - b) - 1] du,
-#' so that S0(t) ~ exp(-C) exp{-(lambda t)^(b + 1) / (b + 1)} as t -> Inf.
+## Tail constant C(a, b) = integral_0^Inf u^b [(1 - e^{-u})^(a - b) - 1] du,
+## so that S0(t) ~ exp(-C) exp{-(lambda t)^(b + 1) / (b + 1)} as t -> Inf.
+#' @rdname hww_shape
+#' @export
 hww_tailconst <- function(a, b) {
   if (a <= -1 || b <= -1) stop("a, b must be > -1")
   if (a == b) return(0)
@@ -162,7 +252,9 @@ hww_tailconst <- function(a, b) {
     stats::integrate(f, 1, Inf, rel.tol = 1e-11, subdivisions = 500L)$value
 }
 
-#' Weibull parameters (R's shape/scale) equivalent to HWW when a = b.
+## Weibull parameters (R's shape/scale) equivalent to HWW when a = b.
+#' @rdname hww_shape
+#' @export
 hww_weibull_equiv <- function(lambda, b) {
   k <- b + 1
   list(shape = k, scale = (b + 1)^(1 / k) / lambda)

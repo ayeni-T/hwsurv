@@ -85,7 +85,7 @@
              cbind(1, q, 4 * q * (1 - q))
            })
     },
-    ## quadratic in log time (Quantin et al. 1996), centred at tM: a comparator basis
+    ## quadratic in log time (degree-2 fractional polynomial, Royston and Altman 1994), centred at tM: a comparator basis
     quadlog = {
       if (is.null(tM)) stop("effect = 'quadlog' needs tM (centring time)")
       list(effect = "quadlog", npsi = 3, tM = tM,
@@ -165,12 +165,75 @@
   status * (.logh0(time, th$lambda, th$a, th$b) + lp + eta_t) - exp(lp) * H
 }
 
+#' Log-likelihood of the HWW regression model
+#'
+#' Evaluates the right-censored log-likelihood at a parameter vector on the
+#' optimization scale used by \code{\link{hww_reg}}.
+#'
+#' @inheritParams hww_reg
+#' @param par Parameter vector, ordered as in \code{hww_reg()$par}.
+#' @param spec Effect specification, as in \code{hww_reg()$spec}.
+#' @return The log-likelihood value.
+#' @examples
+#' d <- read.csv(system.file("extdata", "checkmate057_os.csv", package = "hwsurv"))
+#' fit <- hww_reg(d$time, d$status, d$z, effect = "smooth", tM = 6)
+#' hww_loglik(fit$par, d$time, d$status, d$z, spec = fit$spec)
+#' fit$logLik
+#' @export
 hww_loglik <- function(par, time, status, z = NULL, x = NULL, spec = NULL) {
   ll <- sum(.loglik_i(par, time, status, z, x, spec))
   if (!is.finite(ll)) -1e300 else ll
 }
 
 ## ---- fitting ------------------------------------------------------------
+#' HWW regression with a time-varying treatment effect
+#'
+#' Fits \eqn{h(t \mid Z, X) = h_0(t) \exp\{X^\top\gamma + Z\eta(t)\}} by maximum
+#' likelihood for right-censored data, with an HWW baseline \eqn{h_0} and one of
+#' several treatment-effect forms \eqn{\eta(t)}.
+#'
+#' Effect forms: \code{"ph"}, constant; \code{"pw"}, piecewise constant with
+#' cut points \code{cuts}; \code{"tworegime"},
+#' \eqn{\beta_0 + D q(\kappa t)}; \code{"smooth"}, the three-regime effect
+#' \eqn{\beta_0 + D q_t + 4K q_t(1-q_t)} with \eqn{q_t = q(\kappa t)} and
+#' \eqn{\kappa = z_{1/2}/t_M}, so that the transition time is \code{tM};
+#' \code{"quadlog"}, \eqn{\beta_0 + \beta_1 L + \beta_2 L^2} with
+#' \eqn{L = \log(t/t_M)}; \code{"smoothrho"}, the three-regime effect with a
+#' steepness parameter \eqn{\rho}; and \code{"logistic"}, a logistic switch on
+#' log time with bounded steepness. The baseline parameters are estimated on the
+#' scale \eqn{(\log\lambda, \log(1+a), \log(1+b))}. Each fit records numerical
+#' diagnostics, and \code{diagnostics$usable} flags fits with a positive-definite
+#' information matrix, small gradient, no parameter at a bound and finite
+#' standard errors.
+#'
+#' @param time Follow-up times (positive).
+#' @param status Event indicator (1 = event, 0 = censored).
+#' @param z Treatment indicator (0/1), or \code{NULL} for a one-sample fit.
+#' @param x Optional matrix of baseline covariates.
+#' @param effect Treatment-effect form; see Details.
+#' @param cuts Cut points for \code{effect = "pw"}.
+#' @param tM Transition time for \code{"tworegime"}, \code{"smooth"} and
+#'   \code{"smoothrho"}, and centring time for \code{"quadlog"}.
+#' @param times Optional times at which hazard ratios are reported by the print
+#'   method.
+#' @param start Optional starting values.
+#' @param control List of control arguments passed to the optimizer.
+#' @param vcov_type \code{"model"} (inverse observed information) or
+#'   \code{"sandwich"}.
+#' @param multistart Logical; try several starting values.
+#' @return An object of class \code{"hwwreg"}: a list with the estimates
+#'   \code{par}, covariance \code{vcov}, \code{logLik}, \code{AIC}, \code{BIC},
+#'   \code{diagnostics}, the effect specification \code{spec}, the largest
+#'   follow-up time \code{tmax} and the data.
+#' @seealso \code{\link{hww_theta}}, \code{\link{hww_classify}},
+#'   \code{\link{hww_crossing_set}}, \code{\link{hww_survdiff}},
+#'   \code{\link{tv_reg}}.
+#' @examples
+#' d <- read.csv(system.file("extdata", "checkmate057_os.csv", package = "hwsurv"))
+#' fit <- hww_reg(d$time, d$status, d$z, effect = "smooth", tM = 6)
+#' fit
+#' hww_theta(fit, c(2, 6, 12))$table
+#' @export
 hww_reg <- function(time, status, z = NULL, x = NULL,
                    effect = c("ph", "pw", "tworegime", "smooth", "quadlog", "smoothrho", "logistic"),
                    cuts = NULL, tM = NULL,
@@ -247,12 +310,53 @@ MASS_ginv <- function(X, tol = sqrt(.Machine$double.eps)) {
 }
 
 ## baseline parameters on the natural scale
+#' Baseline parameters of a fitted HWW model
+#'
+#' @param fit A fit from \code{\link{hww_reg}}.
+#' @return Named vector \code{c(lambda, a, b)}.
+#' @examples
+#' d <- read.csv(system.file("extdata", "checkmate057_os.csv", package = "hwsurv"))
+#' fit <- hww_reg(d$time, d$status, d$z, effect = "smooth", tM = 6)
+#' hww_baseline(fit)
+#' @export
 hww_baseline <- function(fit) {
   th <- .unpack(fit$par, fit$p, if (is.null(fit$spec)) list(npsi = 0) else fit$spec)
   c(lambda = unname(th$lambda), a = unname(th$a), b = unname(th$b))
 }
 
 ## ---- finite-time log hazard ratios theta = A psi -----------------------
+#' Hazard ratios at anchor times
+#'
+#' \code{hww_theta} returns the log hazard ratios at the anchor times with their
+#' covariance and pointwise intervals. \code{hww_anchor} adds the anchor matrix
+#' \eqn{A} with \eqn{\theta = A\psi}, its inverse and condition number.
+#' \code{hww_simultaneous} gives simultaneous intervals from the max-|Z|
+#' quantile under the estimated correlation, and \code{hww_contrast} gives a
+#' Wald test of linear contrasts (by default equality of the anchor hazard
+#' ratios, a test of constancy).
+#'
+#' @param fit A fit from \code{\link{hww_reg}} or \code{\link{tv_reg}}.
+#' @param times,anchors Anchor times.
+#' @param level Confidence level.
+#' @param theta Output of \code{hww_theta}.
+#' @param nsim Number of Monte Carlo draws for the max-|Z| quantile.
+#' @param L Contrast matrix; by default successive differences.
+#' @return \code{hww_theta}: list with \code{table} (time, log hazard ratio,
+#'   standard error, hazard ratio and limits), \code{vcov}, \code{A} and
+#'   \code{level}. \code{hww_anchor}: the same with \code{Ainv}, \code{cond} and
+#'   \code{eta_from_theta}. \code{hww_simultaneous}: list with \code{table},
+#'   critical values \code{crit} and \code{chisq_crit}. \code{hww_contrast}:
+#'   list with \code{estimate}, \code{vcov}, \code{wald}, \code{df} and
+#'   \code{p.value}.
+#' @examples
+#' d <- read.csv(system.file("extdata", "checkmate057_os.csv", package = "hwsurv"))
+#' fit <- hww_reg(d$time, d$status, d$z, effect = "smooth", tM = 6)
+#' th <- hww_theta(fit, c(2, 6, 12))
+#' th$table
+#' hww_simultaneous(th)$table
+#' hww_contrast(th)$p.value      # constancy of the anchor hazard ratios
+#' hww_anchor(fit, c(2, 6, 12))$cond
+#' @export
 hww_theta <- function(fit, times, level = 0.95) {
   spec <- fit$spec
   idx <- .psi_idx(fit)
@@ -267,6 +371,8 @@ hww_theta <- function(fit, times, level = 0.95) {
 }
 
 ## joint Wald test of L theta = 0 (default: theta_2 - theta_1 = theta_3 - theta_1 = 0)
+#' @rdname hww_theta
+#' @export
 hww_contrast <- function(theta, L = NULL) {
   k <- length(theta$table$log_hr)
   if (is.null(L)) L <- cbind(-1, diag(k - 1))
@@ -293,6 +399,8 @@ hww_contrast <- function(theta, L = NULL) {
 }
 
 ## survival for each arm at times t, covariates x0 (vector) or none
+#' @rdname hww_survdiff
+#' @export
 hww_surv <- function(fit, t, x0 = NULL, par = fit$par) {
   if (inherits(fit, "tvreg")) return(tv_surv(fit, t, x0, par))
   th <- .unpack(par, fit$p, fit$spec)
@@ -303,6 +411,8 @@ hww_surv <- function(fit, t, x0 = NULL, par = fit$par) {
 }
 
 ## RMST in each arm and difference (treated - control) up to tau
+#' @rdname hww_survdiff
+#' @export
 hww_rmst <- function(fit, tau, x0 = NULL, ngrid = 2001, level = 0.95) {
   tt <- seq(0, tau, length.out = ngrid); tt[1] <- tau * 1e-9
   w <- rep(tau / (ngrid - 1), ngrid); w[c(1, ngrid)] <- w[1] / 2
@@ -320,6 +430,35 @@ hww_rmst <- function(fit, tau, x0 = NULL, ngrid = 2001, level = 0.95) {
 ## hazard-ratio crossing times: roots of eta(t) = 0 on (0, upper]
 ## the crossing estimand is the first sign-changing root in a prespecified
 ## window [lower, upper] (default lower = 1 time unit, i.e. 1 month)
+#' Crossing times and shape of the treatment effect
+#'
+#' \code{hww_crossing} returns the first estimated crossing of the hazard ratio
+#' with 1 in \code{[lower, upper]} with a delta-method interval, which is
+#' reliable only for an isolated simple root away from the window limits.
+#' \code{hww_cross_analytic} gives all zeros of a three-regime effect in closed
+#' form and \code{hww_effect_shape} its shape (constant, monotone, interior
+#' minimum or maximum) and the location of an interior extremum.
+#'
+#' @param fit A fit from \code{\link{hww_reg}}.
+#' @param upper,lower Window limits.
+#' @param level Confidence level.
+#' @param psi Three-regime coefficients \code{c(beta0, D, K)}.
+#' @param kappa Transition rate (\code{fit$spec$kappa}).
+#' @param window Window for the zeros.
+#' @param tol Numerical tolerance.
+#' @return \code{hww_crossing}: data frame with the crossing time, standard
+#'   error and limits (\code{NA} if there is no root). \code{hww_cross_analytic}:
+#'   list with the zero \code{times}, a \code{tangent} flag and their number
+#'   \code{n}. \code{hww_effect_shape}: list with \code{shape}, \code{t_ext} and
+#'   \code{eta_ext}.
+#' @examples
+#' d <- read.csv(system.file("extdata", "checkmate057_os.csv", package = "hwsurv"))
+#' fit <- hww_reg(d$time, d$status, d$z, effect = "smooth", tM = 6)
+#' hww_crossing(fit, upper = 18)
+#' psi <- fit$par[c("beta0", "D", "K")]
+#' hww_cross_analytic(psi, fit$spec$kappa, window = c(1, 18))
+#' hww_effect_shape(psi, fit$spec$kappa)
+#' @export
 hww_crossing <- function(fit, upper = fit$tmax, level = 0.95, lower = 1) {
   spec <- fit$spec
   idx <- .psi_idx(fit)
@@ -344,6 +483,9 @@ hww_crossing <- function(fit, upper = fit$tmax, level = 0.95, lower = 1) {
   do.call(rbind, out)
 }
 
+#' @rdname hww_reg
+#' @param ... Unused.
+#' @export
 print.hwwreg <- function(x, ...) {
   cat("HWW survival regression, effect =", x$effect, "\n")
   cat("n =", x$n, " events =", x$events, " logLik =", round(x$logLik, 3),

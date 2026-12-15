@@ -77,11 +77,35 @@
 }
 
 ## fit the time-varying effect model on a named baseline
+#' Time-varying treatment effects on other parametric baselines
+#'
+#' Fits the effect forms of \code{\link{hww_reg}} on a Weibull, gamma,
+#' generalized gamma, log-normal, log-logistic, Gompertz or generalized F
+#' baseline; \code{tv_surv} returns the fitted survival functions. The
+#' generalized F baseline requires the \pkg{flexsurv} package.
+#'
+#' @inheritParams hww_reg
+#' @param baseline Baseline distribution.
+#' @param fit A fit from \code{tv_reg}.
+#' @param t Times.
+#' @param x0 Covariate values.
+#' @param par Parameter vector.
+#' @return An object with the same components as \code{\link{hww_reg}}, plus
+#'   \code{baseline}; \code{tv_surv} returns a matrix with columns \code{S0}
+#'   and \code{S1}.
+#' @examples
+#' d <- read.csv(system.file("extdata", "checkmate057_os.csv", package = "hwsurv"))
+#' fl <- tv_reg(d$time, d$status, d$z, baseline = "lnorm", effect = "smooth", tM = 6)
+#' fl$AIC
+#' hww_theta(fl, c(2, 6, 12))$table
+#' @export
 tv_reg <- function(time, status, z, x = NULL,
                    baseline = c("weibull", "gamma", "gengamma", "lnorm", "llogis", "gompertz", "genf"),
                    effect = c("ph", "pw", "tworegime", "smooth", "logistic"),
                    cuts = NULL, tM = NULL, times = NULL, vcov_type = c("model", "sandwich")) {
   baseline <- match.arg(baseline); effect <- match.arg(effect); vcov_type <- match.arg(vcov_type)
+  if (baseline == "genf" && !requireNamespace("flexsurv", quietly = TRUE))
+    stop("baseline = 'genf' requires the 'flexsurv' package")
   base <- .base_defs[[baseline]]; spec <- .effect_spec(effect, cuts, tM)
   if (!is.null(x)) { x <- as.matrix(x); if (is.null(colnames(x))) colnames(x) <- paste0("x", seq_len(ncol(x))) }
   p <- if (is.null(x)) 0 else ncol(x)
@@ -125,6 +149,8 @@ tv_reg <- function(time, status, z, x = NULL,
   fit
 }
 
+#' @rdname tv_reg
+#' @export
 tv_surv <- function(fit, t, x0 = NULL, par = fit$par) {
   base <- fit$base; nb <- base$np; bp <- par[seq_len(nb)]
   psi <- par[nb + fit$p + seq_len(fit$spec$npsi)]
