@@ -5,9 +5,10 @@ Version: 0.3.1
 Authors@R: c(
     person("Taiwo M.", "Ayeni", email = "ayenitaiwomichael24@gmail.com",
            role = c("aut", "cre"), comment = c(ORCID = "0000-0002-6823-1417")),
-    person("Yichuan", "Zhao", role = "aut",
+    person("Yichuan", "Zhao", email = "yichuan@gsu.edu", role = "aut",
            comment = c(ORCID = "0000-0002-5069-1968")),
-    person("Saralees", "Nadarajah", role = "aut",
+    person("Saralees", "Nadarajah", email = "mbbsssn2@manchester.ac.uk",
+           role = "aut",
            comment = c(ORCID = "0000-0002-0481-0372")))
 Description: The hazard-weighted Weibull (HWW) model, with baseline hazard
     h0(t) = lambda (lambda t)^b (1 - exp(-lambda t))^(a - b), lambda > 0,
