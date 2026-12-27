@@ -27,7 +27,7 @@ The package provides:
 
 ```r
 # install.packages("remotes")
-remotes::install_github("GITHUB_USER/hwsurv")
+remotes::install_github("ayeni-T/hwsurv")
 ```
 
 `flexsurv` is needed only for the generalized F baseline; `testthat` for the tests.
